@@ -75,3 +75,7 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E21 | 8.5 | Martech Blackon SS-C replenishment text cites 285 °F vs stated 120–126 °C range — confirm | OPEN |
 | E22 | 10.2 | ASTM B935-20 allows processing up to 590 °C (above the ~570 °C wüstite boundary). Practitioner practice for upper limit? | OPEN |
 | E23 | 10.5 | ASTM B935-20 Appendix X1 (property effects) — obtain licensed copy | OPEN |
+| E24 | 11.8 | HE relief bake after Class 5 (part already at 540–590 °C): do customers waive §3.10? | OPEN |
+| E25 | 11.11 | Gas FNC + post-ox troubleshooting from practitioners (black colour defects, oxalic failures) | OPEN |
+| E26 | 11.12 | Israeli occupational exposure limits and storage rules for anhydrous ammonia | OPEN |
+| E27 | 11.6 | Licensed AMS2759/12C: required coupons, layer classes, K_N/K_C tolerances, test methods | OPEN |
