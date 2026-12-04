@@ -53,3 +53,10 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E3 | 1.3 | Primary copy of Metals Handbook 9th ed. Vol. 4 steam-treatment data (345–650 °C, 1–8 µm) | OPEN |
 | E4 | 1.5 | Practitioner confirmation: solution entrapment in blind holes/assemblies causes bleed-out staining; recommended design/processing limits | OPEN |
 | E5 | 1.2 | AMS2485M §3.2.1 exact wording ("boiling" removed) — check against licensed copy | OPEN |
+| E6 | 2.4.3 | Primary source (ASM Vol. 5 / Freeman / Metal Finishing Guidebook) for the sodium ferrite/ferrate reaction scheme (2.4)–(2.6) | OPEN |
+| E7 | 2.2, 2.4.3 | Retrieve primary papers: (a) hematite/porosity reducing corrosion resistance; (b) NaOH–NaNO3 dual-growth lab study (140 °C, 3 µm) | OPEN |
+| E8 | 2.10.5 | Phase of post-oxidation layer on nitrocarburized steel (magnetite?) — primary source | OPEN |
+| E9 | 2.11 | Dimensional growth from Class 5 nitrocarburizing — quantitative data | OPEN |
+| E10 | 2.14.2 | Practice for very high-strength parts and caustic embrittlement: process alternatives used by primes | OPEN |
+| E11 | 2.8.1 | Primary source for 25–50 % impact-strength loss after P/M steam treatment | OPEN |
+| E12 | 2.1 | Author attribution of *Surfaces* 2019, 2(2), 216–228 (research report says Eckl et al.; page extract says Jacob) — verify | OPEN |
