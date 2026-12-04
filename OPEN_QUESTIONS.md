@@ -32,7 +32,7 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 ## C. Process and equipment
 | # | Question | Status |
 |---|---|---|
-| C1 | Bottom heating under sludge — does the MIL-HDBK-205A phosphate warning apply to black oxide tanks? | OPEN |
+| C1 | Bottom heating under sludge — does the MIL-HDBK-205A phosphate warning apply to black oxide tanks? | PARTLY ANSWERED: Martech states sludge on the bottom of gas-heated tanks can cause overheating and violent eruption. Practitioner confirmation of desludge frequency still needed |
 | C2 | Typical bath life, sludge-removal intervals, titration methods (free caustic, nitrite) used in practice | OPEN |
 | C3 | Tank sizing, heat-load and capital-cost data for a small/medium line | OPEN |
 | C4 | Cold black deposit phase: CuSe or Cu2Se? Local selenium discharge practice | OPEN |
@@ -66,3 +66,6 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | C10 | 4.7.3 | Water-quality limits for make-up and final rinse (conductivity, chloride) | OPEN |
 | E13 | 5.7 | Masking methods/materials that survive hot caustic black oxide | OPEN |
 | E14 | 4.9 | AMS2759/9 maximum time between processing and start of bake — read from licensed copy | OPEN |
+| E15 | 6.3.3 | Wet vs dried parts entering the bath: AMS2485 'immersed while still wet' vs Altmayer 'blow dry' vs MIL-HDBK-205A 'wet OK, tubes careful' — practice? | OPEN |
+| E16 | 6.3.3 | Immersion timing convention: from immersion or from return to boil? | OPEN |
+| E17 | 6.9 | Max number of strip/reprocess cycles; customer approval practice | OPEN |
