@@ -37,7 +37,7 @@ Every requirement, number or procedure carries a tag that tells the reader where
 | `[GOV-CHECKLIST]` | Government audit or surveillance checklist (DCMA, DLA, PDREP) | What auditors will check |
 | `[SUPPLIER: name]` | Technical data sheet or literature from a chemistry or equipment supplier | Typical value; verify against the current TDS |
 | `[LIT]` | Textbook, handbook or peer-reviewed paper | Background and explanation |
-| `[PRACTICE]` | Industrial practice confirmed by practitioners consulted for this handbook | Recommended, not mandatory |
+| `[PRACTICE]` | General industrial practice. **In draft v0.1 these items have not yet been confirmed by practitioners**; each will be confirmed, corrected or removed in the review phase | Recommended, not mandatory |
 | `[UNVERIFIED]` | Value or statement not yet confirmed by a reliable source | Must not be used for production; listed in Appendix G |
 
 ### Call-out boxes
