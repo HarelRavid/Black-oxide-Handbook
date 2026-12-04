@@ -60,3 +60,9 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E10 | 2.14.2 | Practice for very high-strength parts and caustic embrittlement: process alternatives used by primes | OPEN |
 | E11 | 2.8.1 | Primary source for 25–50 % impact-strength loss after P/M steam treatment | OPEN |
 | E12 | 2.1 | Author attribution of *Surfaces* 2019, 2(2), 216–228 (research report says Eckl et al.; page extract says Jacob) — verify | OPEN |
+| C7 | 4.3.2 | Black oxide tank material: Hubbard-Hall says never stainless (galvanic red cast); Du-Lite says stainless or plain steel both fine. Practitioner position? | OPEN |
+| C8 | 4.5.2 | Interlock logic for automatic water feed (no feed below boil, no hot water) — what do practitioners/suppliers install? | OPEN |
+| C9 | 4.6 | MIL-HDBK-205A exhaust rate 200 cfm/ft² — confirm from original; scrubber requirements in Israel | OPEN |
+| C10 | 4.7.3 | Water-quality limits for make-up and final rinse (conductivity, chloride) | OPEN |
+| E13 | 5.7 | Masking methods/materials that survive hot caustic black oxide | OPEN |
+| E14 | 4.9 | AMS2759/9 maximum time between processing and start of bake — read from licensed copy | OPEN |
