@@ -7,8 +7,8 @@ A standards-based engineering handbook for black oxide / nitrate blackening of f
 ## Project phases
 1. Repository ✅
 2. Preliminary research ✅ — `research/`
-3. Table of contents and structure 🟡 draft — `STRUCTURE.md`
-4. Chapter writing
+3. Table of contents and structure ✅ — `STRUCTURE.md` (v0.2, approved 2026-12-04)
+4. Chapter writing 🟡 in progress — `chapters/`
 5. Technical review (consistency, contradictions, duplication)
 6. Proofreading
 7. Illustrations and images
