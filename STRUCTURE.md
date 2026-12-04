@@ -13,7 +13,7 @@ In scope (one family — conversion of the steel surface to dark iron oxide):
 - **Gas / thermal oxidation** — steam treatment (steam blackening) as practised in powder metallurgy and on wrought steel (OPEN_QUESTIONS A2).
 - **Bluing** — rust, nitre (molten nitrate) and heat (temper) bluing.
 
-- **Gas nitrocarburizing with post-oxidation (black nitriding, 13924F Class 5)** — full process chapter, including line set-up and operation (Harel, 2026-12-04). Salt-bath (QPQ/Tenifer/Melonite) and plasma variants at comparison level.
+- **Gas nitrocarburizing with post-oxidation (black nitriding, 13924F Class 5)** — full process chapter, including line set-up and operation (Harel, 2026-12-04). Salt-bath (QPQ/Tenifer/Melonite) in full depth (Chapter 11B); plasma at comparison level.
 
 Boundary only: phosphate, black chrome. Non-ferrous blackening (copper alloys MIL-F-495, zinc) — appendix pointer.
 
@@ -134,7 +134,7 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 **10. Gas / Steam Oxidation — Steam Blackening (≈7 pp)**
 10.1 Applications (P/M parts, tools); 10.2 furnace equipment and atmosphere; 10.3 process cycle (steam entry > 100 °C, air purge); 10.4 effect on properties; 10.5 QC; 10.6 troubleshooting
 
-**11. Gas Nitrocarburizing with Post-Oxidation — Black Nitriding, MIL-DTL-13924F Class 5 (≈16 pp)**
+**11A. Gas Nitrocarburizing with Post-Oxidation — Black Nitriding, MIL-DTL-13924F Class 5 (≈16 pp)**
 11.1 What it is; where it is used (firearms, hydraulics, automotive); comparison with Class 1 `TAB-11-01`
 11.2 Compliance map: what 13924F requires for Class 5 and what comes from heat-treat specs (AMS2759/12 etc.) and the drawing
 11.3 Materials: suitable steels, prior heat treatment, tempering temperature vs. process temperature, distortion and growth
@@ -144,9 +144,11 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 11.7 Operation: loading, recipes, records, AMS2750 pyrometry (TUS, SAT, instrument class)
 11.8 Post-treatment: oil/wax impregnation, polishing (QPQ concept)
 11.9 Quality: metallography (compound layer thickness, porosity, diffusion depth), microhardness profile, surface hardness, colour/smut/oxalic per 13924F, corrosion tests
-11.10 Salt-bath (QPQ/Tenifer/Melonite) and plasma variants — comparison level
+11.10 Salt-bath and plasma comparison (salt bath in full in 11B)
 11.11 Troubleshooting matrix `TAB-11-xx`
 11.12 Safety: ammonia, flammable/toxic atmospheres (H2, CO), N2O, burn-off, explosion protection, gas detection
+
+**11B. Salt-Bath Nitrocarburizing, Oxidizing and QPQ — Tenifer/Tufftride/Melonite (≈8 pp)** — full depth (Harel, 2026-12-05): specs (AMS2753D), sequence, TF1/AB1 chemistry and control, equipment, layer, operation, quality, safety/waste, gas-vs-salt selection
 
 **12. Traditional Bluing — Rust, Nitre and Heat Bluing (≈6 pp)**
 12.1 Rust (slow) bluing; 12.2 nitre (molten nitrate) bluing (overview level); 12.3 heat/temper bluing and colour control; 12.4 where these are and are not acceptable against specs

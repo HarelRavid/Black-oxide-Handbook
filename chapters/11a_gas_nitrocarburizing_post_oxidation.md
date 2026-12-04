@@ -1,4 +1,6 @@
-# Chapter 11 — Gas Nitrocarburizing with Post-Oxidation: Black Nitriding (MIL-DTL-13924F Class 5)
+# Chapter 11A — Gas Nitrocarburizing with Post-Oxidation: Black Nitriding (MIL-DTL-13924F Class 5)
+
+> ℹ **NOTE — Chapter 11 has two parts.** 11A (this file) covers the gas route in full; 11B covers salt-bath nitrocarburizing, oxidizing and QPQ (Tenifer/Tufftride/Melonite) in full. Sections 11.1–11.3 (definition, compliance map, materials) apply to both.
 
 Gas nitrocarburizing with post-oxidation produces a black, wear-resistant surface. It does this by diffusing nitrogen and carbon into the steel to form a hard compound layer, then growing a thin oxide on top. MIL-DTL-13924F added it to the black-coating specification in 2023 as Class 5, "Black nitriding processes as appropriate" [SPEC: MIL-DTL-13924F §1.2]. Unlike Classes 1–4, it is a **thermochemical diffusion treatment** carried out in a furnace with a controlled atmosphere. Setting up and operating such a line is a heat-treating undertaking, with its own specifications, pyrometry requirements and gas hazards.
 
@@ -61,6 +63,7 @@ This chapter assumes the science of Chapter 2.10: ammonia dissociation, the nitr
 MIL-DTL-13924F says nothing about compound-layer thickness or phase, porosity, diffusion-zone depth, surface hardness, hardness profile, pyrometry, atmosphere control or distortion. For these, the drawing or contract must call up a heat-treat specification. The candidates are:
 
 - **SAE AMS2759/12C** (September 2025), *Automated Gaseous Nitrocarburizing Controlled by Potentials*: produces a continuous compound zone (white layer) "with controlled extent of porosity" by a gaseous process. The process is automatically controlled to maintain nitriding and carburizing potentials, so that the nitrogen and carbon content of the compound zone is repeatable. That content influences wear and corrosion resistance, ductility and fatigue strength [SPEC: AMS2759/12C scope].
+- **SAE AMS2753D** (salt-bath route) — see Chapter 11B.
 - **SAE AMS2759/10**: automated gaseous nitriding controlled by nitriding potential; links K_N values to classes of white layer [LIT: gas-nitriding literature citing AMS2759/10 — to verify].
 - **SAE AMS2759** (general heat treatment of steel parts) and **AMS2750** (pyrometry) [to verify current revisions; AMS2750H indicated by an instrument supplier [LIT: Eurotherm]].
 
@@ -317,7 +320,9 @@ Key elements, from supplier summaries of AMS2750 (the current revision must be r
 
 Because metallography and hardness profiling are destructive, the usual practice is to process **test coupons** of the same material and prior condition with each load, and section them [PRACTICE — coupon requirements per AMS2759/12 or customer, to verify]. Coupons also provide the flat surface needed for the oxalic acid test.
 
-## 11.10 Salt-Bath and Plasma Variants (Comparison Level)
+## 11.10 Salt-Bath and Plasma Variants (Comparison)
+
+Salt-bath nitrocarburizing and QPQ are covered in full in **Chapter 11B**. The table below is kept as a quick comparison; plasma (ion) nitrocarburizing remains at comparison level.
 
 **TAB-11-05 — Gas, salt-bath and plasma nitrocarburizing compared**
 
@@ -331,9 +336,9 @@ Because metallography and hardness profiling are destructive, the usual practice
 | Compound layer | Dual-phase ε/γ′ possible | ε, γ′ or mixed [LIT: HEF Durferrit] | Mono-phase white layer possible; can be up to 10 % faster [LIT: Surface Combustion] |
 | Masking | Plating | — | Simple mechanical [LIT: Surface Combustion] |
 | Main hazards | NH₃, H₂, CO, N₂O; flammable atmospheres | Molten salts; cyanate/cyanide chemistry; dry parts only | High voltage; vacuum |
-| Fit with this handbook | **Main Class 5 route (this chapter)** | Comparison only | Comparison only |
+| Fit with this handbook | **Chapter 11A** | **Chapter 11B** | Comparison only |
 
-> ⚠ **WARNING — Salt-bath nitrocarburizing chemistry.** Salt-bath processes use cyanate-based melts, and the carbonate formed is converted back to cyanate [LIT: encyclopaedic — FNC]. Only completely dry parts may enter the bath [LIT: Tufftride/Tenifer process slides]. These processes are licensed, proprietary and subject to strict hazardous-chemical regulation. They are described here for comparison only.
+> ⚠ **WARNING — Salt-bath chemistry.** See Chapter 11B for the cyanate/cyanide hazards and controls.
 
 ## 11.11 Troubleshooting
 
@@ -369,7 +374,7 @@ Israeli occupational exposure limits and storage regulations apply in Israel and
 ### 11.12.2 Other gases
 
 - **Hydrogen** forms from ammonia dissociation (2.10.2) and is flammable.
-- **Endothermic (RX) gas** contains N₂, CO and H₂. The literature cautions that its lower explosive limit relates to about 760 °C (1400 °F), so operation at FNC temperatures, which are below that, requires care [LIT: Surface Combustion].
+- **Endothermic (RX) gas** contains N₂, CO and H₂. The literature lists a "lower explosive limit" temperature of 760 °C (1400 °F) for RX gas and says operation at FNC temperatures, which are below it, requires care [LIT: Surface Combustion]. The exact meaning of this figure (it is a temperature, not a concentration) must be confirmed with the furnace supplier (open question E33).
 - **Carbon monoxide** (RX, CO carriers) is toxic.
 - **Nitrous oxide** (N₂O) is an oxidizer.
 
@@ -385,7 +390,7 @@ Israeli occupational exposure limits and storage regulations apply in Israel and
 - Emergency procedures and escape-respirator provision.
 - Furnace safety design per the furnace manufacturer and applicable combustion and atmosphere-furnace standards (e.g. NFPA 86 is cited by a control supplier [LIT: UPC brochure]).
 
-## Chapter 11 — Key Points
+## Chapter 11A — Key Points
 
 - Class 5 is a furnace diffusion process: nitrocarburizing at about 540–590 °C builds a compound layer and diffusion zone, then post-oxidation makes the surface black.
 - MIL-DTL-13924F governs only appearance, smut, oxalic acid, HE and workmanship for Class 5. Layer requirements come from heat-treat specs (AMS2759/12C) and the drawing. Always clarify them at contract review.
@@ -395,7 +400,7 @@ Israeli occupational exposure limits and storage regulations apply in Israel and
 - Quality rests on metallography and microhardness of coupons, plus the MIL-DTL-13924F tests.
 - Ammonia (REL 25 ppm; IDLH 300 ppm; LEL 15 %) and flammable or toxic process gases demand engineered safety systems.
 
-## Chapter 11 — Sources
+## Chapter 11A — Sources
 
 - MIL-DTL-13924F (2023) §1.2, §3, §4, §6.3.9, Table I.
 - SAE AMS2759/12C (2025) — SAE MOBILUS scope; AMS2750D/F records and excerpts.

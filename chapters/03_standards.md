@@ -48,7 +48,7 @@ The specification covers inorganic black coatings on carbon, low-alloy and corro
 
 Table I is titled "Materials and processing procedures" and its values are labelled "approximate" [SPEC: MIL-DTL-13924F Table I]. §6.3.2 adds class-usage guidance: Class 2 for 4XX series, Class 3 for 3XX and 4XX, Class 4 for 300-series that can meet salt spray and 4XX that have no salt-spray requirement [SPEC: MIL-DTL-13924F §6.3.2].
 
-> ℹ **NOTE — Class 5 is new and incomplete.** Class 5 was added in Revision F. The specification states that "detailed process steps and OQE will be further defined in the future revisions as this specification matures" [SPEC: MIL-DTL-13924F §6.3.9]. Requirements for the nitrocarburized layer itself (compound-layer thickness, case depth, hardness) must therefore come from the drawing, the contract or a heat-treat specification (3.5a). Chapter 11 covers this in detail.
+> ℹ **NOTE — Class 5 is new and incomplete.** Class 5 was added in Revision F. The specification states that "detailed process steps and OQE will be further defined in the future revisions as this specification matures" [SPEC: MIL-DTL-13924F §6.3.9]. Requirements for the nitrocarburized layer itself (compound-layer thickness, case depth, hardness) must therefore come from the drawing, the contract or a heat-treat specification (3.5.4). Chapter 11 covers this in detail.
 
 ### 3.2.2 Requirements (§3)
 
@@ -211,7 +211,7 @@ MIL-STD-171F (*Finishing of Metal and Wood Surfaces*, 31 May 2011), Table III, g
 
 MIL-STD-171D specified a dry Grade 3 film of 275–400 mg/ft² for finish 3.3.1.1. Whether this still applies under 171F is open question B9.
 
-### 3.5a Heat-Treat Specifications for Class 5
+### 3.5.4 Heat-Treat Specifications for Class 5
 
 Because MIL-DTL-13924F defines Class 5 only by appearance, oxalic acid, HE and workmanship, the nitrocarburized layer itself is controlled by heat-treat specifications called up on the drawing:
 
@@ -221,14 +221,16 @@ Because MIL-DTL-13924F defines Class 5 only by appearance, oxalic acid, HE and w
 | SAE AMS2759/12C (Sept 2025) | Automated gaseous nitrocarburizing controlled by potentials: "a continuous compound zone (white layer) with controlled extent of porosity by means of a gaseous process, automatically controlled to maintain nitriding and carburizing potentials" [SPEC: AMS2759/12C scope] |
 | SAE AMS2759/10 | Automated gaseous nitriding controlled by nitriding potential; relates K_N values to white-layer classes [LIT: gas nitriding literature citing AMS2759/10 Table 5 — to verify] |
 | SAE AMS2759/6 | Gas nitriding and heat treatment of low-alloy steel parts [LIT: legacy package — to verify] |
+| SAE AMS2753D (2019, stabilized) | Liquid salt-bath ferritic nitrocarburizing ("non-cyanide bath"): ε-iron-nitride case by immersion in a low-temperature, agitated, fused salt bath [SPEC: AMS2753D record]; Chapter 11B |
 | SAE AMS2750 | Pyrometry — furnace classes, TUS, SAT, instrumentation (to verify current revision) |
 | Nadcap AC7102 | Heat-treating audit criteria (to verify current revision and slash sheets) |
 
-### 3.5b Steam Treatment
+> ℹ **NOTE.** AMS2759/12C was revised in September 2025 [SPEC: AMS2759/12C record]. Earlier revisions (2007, A 2007, B 2018) differ. Chapter 11A will summarize requirements only after a licensed copy of the current revision is reviewed.
+
+### 3.5.5 Steam Treatment
 
 **ASTM B935-20**, *Standard Guide for Steam Treatment of Ferrous Powder Metallurgy (PM) Materials* (approved 1 Oct 2020; first approved 2005) is the only standard found for steam blackening. It is a process guide: batch and continuous procedures, processing at 430–590 °C (typically 540 °C), safety notes and quality checks to be agreed between producer and user [SPEC: ASTM B935-20]. Chapter 10 summarizes it.
 
-> ℹ **NOTE.** AMS2759/12C was revised in September 2025 [SPEC: AMS2759/12C record]. Earlier revisions (2007, A 2007, B 2018) differ. Chapter 11 will summarize requirements only after a licensed copy of the current revision is reviewed.
 
 ## 3.6 Commonly Mis-cited Standards and Known Editorial Issues
 

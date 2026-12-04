@@ -13,7 +13,7 @@ By the end of the handbook the reader should be able to:
 - perform and record every test the governing specifications require;
 - maintain the line, its baths or furnaces and its measuring equipment.
 
-The core subject is hot alkaline nitrate blackening — the "black oxide" of MIL-DTL-13924F Class 1 and SAE AMS2485 — together with the processes that belong to the same family: mid-temperature and stainless steel black oxide, steam blackening, gas nitrocarburizing with post-oxidation (MIL-DTL-13924F Class 5), traditional bluing and room-temperature blackening.
+The core subject is hot alkaline nitrate blackening — the "black oxide" of MIL-DTL-13924F Class 1 and SAE AMS2485 — together with the processes that belong to the same family: mid-temperature and stainless steel black oxide, steam blackening, gas and salt-bath nitrocarburizing with post-oxidation, including QPQ (MIL-DTL-13924F Class 5), traditional bluing and room-temperature blackening.
 
 ## 0.2 What This Handbook Is Not
 
@@ -83,9 +83,12 @@ Temperatures are always given in degrees Celsius. Where a specification states a
 | DIN | Deutsches Institut für Normung |
 | DLA | Defense Logistics Agency (US) |
 | DT / NDT | Destructive test / nondestructive test |
+| FNC | Ferritic nitrocarburizing |
 | HE | Hydrogen embrittlement |
+| HV | Vickers hardness |
 | HRB / HRC | Rockwell hardness, B and C scales |
-| KN / KC | Nitriding potential / carburizing potential |
+| K_N / K_C | Nitriding potential / carburizing potential |
+| MFC | Mass-flow controller |
 | MRB | Material Review Board |
 | NCR | Nonconformance report |
 | NSS | Neutral salt spray |
@@ -93,7 +96,9 @@ Temperatures are always given in degrees Celsius. Where a specification states a
 | P/M | Powder metallurgy |
 | PPE | Personal protective equipment |
 | QPQ | Quench–Polish–Quench (salt-bath nitrocarburizing sequence) |
+| RX / DX | Endothermic / exothermic generated gas |
 | SAT | System accuracy test (pyrometry) |
 | SDS | Safety data sheet |
 | TDS | Technical data sheet |
 | TUS | Temperature uniformity survey (pyrometry) |
+| XRD | X-ray diffraction |

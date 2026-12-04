@@ -79,3 +79,9 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E25 | 11.11 | Gas FNC + post-ox troubleshooting from practitioners (black colour defects, oxalic failures) | OPEN |
 | E26 | 11.12 | Israeli occupational exposure limits and storage rules for anhydrous ammonia | OPEN |
 | E27 | 11.6 | Licensed AMS2759/12C: required coupons, layer classes, K_N/K_C tolerances, test methods | OPEN |
+| E28 | 11B.1 | AMS2753D licensed text: definition of "non-cyanide" vs TF1-type ≤5 % CN⁻; Tables 1–3 values | OPEN |
+| E29 | 11B.3.3 | Is salt-bath nitrocarburizing audited under Nadcap Heat Treating or Chemical Processing? | OPEN |
+| E30 | 11B.4 | Salt pot (crucible) material, heating, pot life — licensor/equipment data | OPEN |
+| E31 | 11B.8 | Cyanide exposure limits and Israeli rules for cyanide-bearing salts and wastes | OPEN |
+| E32 | 6.8 | Green colour: Du-Lite says "temperature too high", Hubbard-Hall says "≤135 °C (too cold)". Which is right in practice? | OPEN |
+| E33 | 11A.12 | Meaning of the RX gas "LEL 1400 °F" statement (Surface Combustion) | OPEN |

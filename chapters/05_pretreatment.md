@@ -133,7 +133,7 @@ Blasting removes scale, rust and old coatings without hydrogen. MIL-DTL-13924F a
 
 ### 5.4.4 Stripping old black oxide
 
-Old oxide left on a part causes a blotchy finish [SUPPLIER: Du-Lite]. Du-Lite strips old black oxide with 50 % hydrochloric acid (20 °Bé) in water at room temperature for about 10 s. It warns that longer exposure etches the part and dulls the new finish [SUPPLIER: Du-Lite]. On hardened parts, the same hydrogen controls apply as for pickling. Stripping and reprocessing nonconforming coated parts is covered in Chapter 6 (6.9).
+Old oxide left on a part causes a blotchy finish [SUPPLIER: Du-Lite]. Du-Lite strips old black oxide with a 50/50 mixture of hydrochloric acid (20 °Bé) and water at room temperature for about 10 s. It warns that longer exposure etches the part and dulls the new finish [SUPPLIER: Du-Lite]. On hardened parts, the same hydrogen controls apply as for pickling. Stripping and reprocessing nonconforming coated parts is covered in Chapter 6 (6.9).
 
 ## 5.5 Verifying Cleanliness — the Water-Break Test
 

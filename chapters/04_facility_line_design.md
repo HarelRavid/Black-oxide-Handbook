@@ -26,6 +26,8 @@ Before drawing a layout, define these inputs and record them in a design basis d
 
 The sequence below combines MIL-HDBK-205A and two supplier process sequences. Optional steps are marked.
 
+**TAB-04-01 — Typical Class 1 process sequence**
+
 | Step | Operation | Typical conditions | Source |
 |---|---|---|---|
 | 1 | Alkaline soak clean (or electro-clean) | Supplier cleaner; e.g. 66–71 °C (150–160 °F), 5–15 min | [SUPPLIER: Du-Lite]; [SUPPLIER: Hubbard-Hall] 5–10 min |
@@ -120,7 +122,7 @@ MIL-HDBK-205A requires the black oxide tank to be installed on a concrete slab, 
 | Method | Sources say | Notes |
 |---|---|---|
 | Gas burners **under** the tank (underfired), insulated | Preferred [SUPPLIER: Hubbard-Hall TDS]; recommended (LP or natural gas) [SUPPLIER: Du-Lite]. MIL-HDBK-205A describes burners beneath the tank with a surrounding second wall that leads combustion gases along the sides before the flue [LIT: MIL-HDBK-205A §5.2.1.1] | Burner safety controls on larger units: pilot, flame safeguard valve, automatic throttling [SUPPLIER: Du-Lite] |
-| Electric immersion heaters | Acceptable; mild or stainless sheath; de-rated heaters burn out less often [SUPPLIER: Hubbard-Hall TDS]. Must heat bath to temperature in reasonable time; protect with grating [LIT: MIL-HDBK-205A §5.2.1.2] | **Stainless sheath + mild steel tank = mixed metals in the bath (4.3.2).** Confirm with supplier. Scorching at the heater surface can cause loose red film; remedy is agitation or more heaters at lower watt density [SUPPLIER: Hubbard-Hall white paper] |
+| Electric immersion heaters | Acceptable; mild or stainless sheath; de-rated heaters burn out less often [SUPPLIER: Hubbard-Hall ABM TDS]. Hubbard-Hall's Black-Magic Infusion TDS instead requires immersion units of **mild steel**, insulated [SUPPLIER: Hubbard-Hall Infusion TDS] — the two TDSs differ. Must heat bath to temperature in reasonable time; protect with grating [LIT: MIL-HDBK-205A §5.2.1.2] | **Stainless sheath + mild steel tank = mixed metals in the bath (4.3.2).** Confirm with supplier. Scorching at the heater surface can cause loose red film; remedy is agitation or more heaters at lower watt density [SUPPLIER: Hubbard-Hall white paper] |
 | Steam plate coils | Workable [SUPPLIER: Du-Lite] | Steam pressure must reach a temperature well above the 141–152 °C bath — check boiler capability [PRACTICE] |
 | Gas immersion tubes (fire tubes) through the solution | "Never use immersion gas pipe heaters" — salts harden on them [SUPPLIER: Du-Lite]. Hot gas flues can scorch the solution; remedy is larger flue area [SUPPLIER: Hubbard-Hall white paper] | Sources disagree on whether this design is acceptable; avoid unless the supplier approves |
 
@@ -276,7 +278,7 @@ City or well water is acceptable for Du-Lite's process, but water with high copp
 
 ### 4.10.2 Laboratory and test equipment
 
-**TAB-04-01 — Minimum laboratory and test equipment**
+**TAB-04-02 — Minimum laboratory and test equipment**
 
 | Item | Purpose | Required by |
 |---|---|---|

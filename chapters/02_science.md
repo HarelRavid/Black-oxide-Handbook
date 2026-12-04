@@ -48,7 +48,7 @@ Magnetite forms the black finish that every specification asks for. The colour r
 
 Over-oxidation to red Fe₂O₃ has been linked to lower corrosion resistance of the coating, together with porosity [LIT: secondary study cited in research report — primary to be retrieved]. That is consistent with the specifications treating red as a quality defect and not only a cosmetic one.
 
-> ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** Teach operators to read colour as chemistry. Black means the bath made magnetite. Red-brown means something pushed the surface to Fe(III): the bath dropped below its boil, the part dried in air between tanks, or local overheating occurred. Green and brown-green usually mean the bath is too cold or the part was not clean. Chapter 6 turns this into a troubleshooting matrix; the chemistry here is why it works.
+> ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** Teach operators to read colour as chemistry. Black means the bath made magnetite. Red-brown means something pushed the surface to Fe(III): the bath dropped below its boil, the part dried in air between tanks, or local overheating occurred. Green usually means the bath is too cold [SUPPLIER: Hubbard-Hall], although one supplier attributes red **or green** work to a bath that is too hot [SUPPLIER: Du-Lite] (see TAB-06-03); brown-green with specks means the part was not clean. Chapter 6 turns this into a troubleshooting matrix; the chemistry here is why it works.
 
 [FIG-02-01] The three iron oxides. Three coloured swatches (black wüstite, black magnetite, red-brown hematite) with formula, Fe(II)/Fe(III) ratio bar under each, and a "target" tick on magnetite and a "defect" cross on hematite.
 <small>AI prompt: "Clean scientific infographic, three vertical cards side by side on white background. Card 1: 'Wüstite FeO', black swatch, bar showing 100% Fe(II). Card 2: 'Magnetite Fe3O4', black swatch, bar 1/3 Fe(II) 2/3 Fe(III), green tick labelled 'Target'. Card 3: 'Hematite Fe2O3', red-brown swatch, bar 100% Fe(III), red cross labelled 'Defect: red smut'. Flat design, sans-serif labels, no decorative elements."</small>
@@ -62,7 +62,7 @@ When iron oxidizes at high temperature in air or steam, which oxide forms depend
 
 The 570 °C boundary is the scientific reason why steam blackening is run below it. A P/M practice source gives 500–570 °C and warns that above 570 °C other oxides can form [SUPPLIER: powdermetallurgy.com]. It is also why the black processes in this handbook — aqueous baths at up to about 150 °C, steam at 300–600 °C, post-oxidation after nitrocarburizing — all aim at magnetite.
 
-> ⚡ **CAUTION — The upper end of the steam window.** The agreed working window for steam blackening in this handbook is 300–600 °C (Chapter 10). The 570–600 °C band lies above the wüstite boundary. Running there risks forming FeO, which then transforms on cooling. The cooling rate influences the final wüstite content [LIT: *Oxidation of Metals* 2024]. Chapter 10 will set operating temperatures from the furnace and chemistry sources, not from this diagram alone.
+> ⚡ **CAUTION — The upper end of the steam window.** The agreed working window for steam blackening in this handbook is 300–600 °C (Chapter 10). The 570–600 °C band lies above the wüstite boundary. Running there risks forming FeO, which then transforms on cooling. The cooling rate influences the final wüstite content [LIT: *Oxidation of Metals* 2024]. Chapter 10 sets the processing window from ASTM B935-20 (430–590 °C, typically 540 °C), not from this diagram alone.
 
 [FIG-02-02] Simplified Fe–O stability diagram, temperature (y-axis, 200–900 °C) vs. oxygen content (x-axis, Fe → Fe₂O₃). Show fields Fe + Fe₃O₄, Fe + FeO, FeO, Fe₃O₄, Fe₂O₃; mark the eutectoid line at ≈570 °C. Overlay shaded bands: steam blackening 300–600 °C, post-oxidation, and aqueous baths (≤150 °C, off the bottom of the diagram, with an arrow).
 <small>AI prompt: "Simplified iron–oxygen phase diagram for engineers, x-axis 'oxygen content' from Fe to Fe2O3, y-axis 'temperature °C' from 200 to 900. Labelled fields: 'Fe + Fe3O4', 'Fe + FeO (wüstite)', 'FeO', 'Fe3O4', 'Fe2O3'. Bold horizontal dashed line at 570 °C labelled 'wüstite unstable below ~570 °C'. Semi-transparent blue band 300–600 °C labelled 'Steam blackening window'. Clean vector style, white background, sans-serif. Note in corner: 'schematic – not to scale'."</small>
@@ -253,7 +253,7 @@ This section gives the scientific basis for Chapter 11. Gas nitrocarburizing is 
 - Classical gas nitriding is performed at 480–530 °C for 20–80 h [LIT: Somers, "Nitriding and Nitrocarburizing: Status and Future Challenges", DTU].
 - Nitrocarburizing is performed at 540–590 °C. Its main objective is a **compound layer** with good wear and tribological performance [LIT: Somers, DTU].
 
-Both temperatures are below the 570–592 °C region where the iron phases change character (2.10.3). They are also near or above the tempering temperatures of many hardened steels, which matters for material selection (Chapter 11).
+The nitrocarburizing range overlaps two boundaries discussed in this chapter: about 570 °C, above which wüstite is stable in the Fe–O system (2.3), and 592 °C, the temperature below which the ε nitride phase appears in the Lehrer diagram (2.10.3) [LIT: Somers, DTU]. They are also near or above the tempering temperatures of many hardened steels, which matters for material selection (Chapter 11).
 
 ### 2.10.2 Ammonia dissociation and nitrogen uptake
 
@@ -353,15 +353,7 @@ Two distinct mechanisms can crack high-strength steel during blackening. The han
 
 Atomic hydrogen generated at the steel surface — mainly during acid pickling and some cleaning operations — can diffuse into the steel. In high-strength steels, it can cause delayed brittle cracking under stress. MIL-HDBK-205A explains that acid pickling releases atomic hydrogen which is absorbed by the steel and must be removed by heating. It also states that black oxide bath temperatures "will normally drive off" hydrogen from most hydrochloric-acid pickles [LIT: MIL-HDBK-205A]. The steam reaction (2.9) also produces hydrogen.
 
-Hydrogen embrittlement susceptibility rises with strength, so the specifications set thresholds by hardness or tensile strength:
-
-| Source | Threshold | Control |
-|---|---|---|
-| MIL-DTL-13924F | ≥ 39 HRC | Stress relief before cleaning; HE relief bake after coating per AMS2759/9 Table 1; test per ASTM F519 [SPEC: §3.2.1, §3.10, §4.4.4] |
-| AMS2485M | ≥ 36 HRC (pre-coat stress relief, if machined, ground, cold-worked or straightened) | 135 ± 14 °C (275 ± 25 °F) or 191 ± 14 °C (375 ± 25 °F) for ≥ 4 h, depending on hardness [SPEC: AMS2485M §3.1.2, as reported] |
-| ISO 11408 | Rm > 1000 MPa (caution) | Pre-treatment ISO 9587; post-treatment ISO 9588 [SPEC: ISO 11408, as reported] |
-
-The thresholds disagree (open question B4). Chapter 5 sets out how to deal with this in practice.
+Hydrogen-embrittlement susceptibility rises with strength, so the specifications set thresholds by hardness or tensile strength: ≥ 39 HRC in MIL-DTL-13924F, ≥ 36 HRC (with conditions) in AMS2485M, and Rm > 1000 MPa in ISO 11408. The thresholds disagree (open question B4). The requirements are tabulated in 5.2.1 (stress relief) and 9.5.1 (HE relief); Chapter 5 sets out how to deal with the conflict in practice.
 
 ### 2.14.2 Caustic embrittlement
 

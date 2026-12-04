@@ -37,7 +37,7 @@ Proprietary salts are mixtures of sodium hydroxide with sodium nitrate and/or ni
 
 ### 6.1.4 Line sequence
 
-The Class 1 sequence is described in Chapter 4 (TAB in 4.2.1). Supplier sequences show the variants:
+The Class 1 sequence is described in Chapter 4 (TAB-04-01, 4.2.1). Supplier sequences show the variants:
 
 | Step | Hubbard-Hall (ABM) | Martech (Blackon-S) | Du-Lite (Oxiblak) |
 |---|---|---|---|
@@ -265,7 +265,7 @@ For parts at 39 HRC and above, the bake follows the final water rinse and preced
 | Splotchy red-brown over thin grey-black | Flash-drying of salts during transfer | Shorten transfer; spray rinse | [SUPPLIER: Hubbard-Hall white paper] |
 | Red or mahogany on high-Cr steels | Immersion too short; entry too hot | ≤ 141 °C, 45–60+ min, or two-bath | [SUPPLIER: Hubbard-Hall white paper] |
 | Red cast, inconsistent load to load | Galvanic couple stainless–mild steel in bath | Mild-steel tank and fixtures; insulate stainless; no mixed-metal fixtures | [SUPPLIER: Hubbard-Hall white paper] |
-| Red or green work | Temperature too high | Lower boiling point 0.5–3 °C (1–5 °F) by water addition | [SUPPLIER: Du-Lite] |
+| Red or green work | Temperature too high | Lower boiling point 0.5–3 °C (1–5 °F) by water addition | [SUPPLIER: Du-Lite] — ⚠ conflicts with the next row: Hubbard-Hall attributes green to a bath that is too **cold**. Check the actual boiling point before acting (open question E32) |
 | Green cast | Operating at or below ≈ 135 °C (275 °F) | Raise boiling point by evaporation or salt | [SUPPLIER: Hubbard-Hall white paper] |
 | Red iron oxide build-up, red smut | Operating near or above 149 °C (300 °F) | Lower boiling point | [SUPPLIER: Hubbard-Hall TDS]; [LIT: MIL-HDBK-205A §5.3.2.2.1] |
 | Reddish haze after cold rinse (new bath) | Temperature too high during break-in | If it wipes off, lower temperature | [SUPPLIER: Du-Lite] |
