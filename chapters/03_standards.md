@@ -224,6 +224,10 @@ Because MIL-DTL-13924F defines Class 5 only by appearance, oxalic acid, HE and w
 | SAE AMS2750 | Pyrometry — furnace classes, TUS, SAT, instrumentation (to verify current revision) |
 | Nadcap AC7102 | Heat-treating audit criteria (to verify current revision and slash sheets) |
 
+### 3.5b Steam Treatment
+
+**ASTM B935-20**, *Standard Guide for Steam Treatment of Ferrous Powder Metallurgy (PM) Materials* (approved 1 Oct 2020; first approved 2005) is the only standard found for steam blackening. It is a process guide: batch and continuous procedures, processing at 430–590 °C (typically 540 °C), safety notes and quality checks to be agreed between producer and user [SPEC: ASTM B935-20]. Chapter 10 summarizes it.
+
 > ℹ **NOTE.** AMS2759/12C was revised in September 2025 [SPEC: AMS2759/12C record]. Earlier revisions (2007, A 2007, B 2018) differ. Chapter 11 will summarize requirements only after a licensed copy of the current revision is reviewed.
 
 ## 3.6 Commonly Mis-cited Standards and Known Editorial Issues
