@@ -85,7 +85,8 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E31 | 11B.8 | Cyanide exposure limits and Israeli rules for cyanide-bearing salts and wastes | OPEN |
 | E32 | 6.8 | Green colour: Du-Lite says "temperature too high", Hubbard-Hall says "≤135 °C (too cold)". Which is right in practice? | OPEN |
 | E33 | 11A.12 | Meaning of the RX gas "LEL 1400 °F" statement (Surface Combustion) | OPEN |
-| E34 | 15 | Israeli occupational exposure limits, Ministry of Labor safety rules, Ministry of Environmental Protection permits (hazardous substances, wastewater) for this line | OPEN |
+| E34 | 15 | Israeli regulations | PARTLY ANSWERED: Hebrew overview added (15.9). Still needed: exact exposure values from the Second Schedule of the 2011 Monitoring Regulations for NaOH, nitrite, Cr(VI), Se, NH₃, cyanide; toxins-permit thresholds (Classification & Exemption Regs 1996) per chemical; wastewater limits (2014 Rules schedules) |
 | E35 | 15.8 | EU REACH status of Cr(VI) compounds if parts are exported to EU customers | OPEN |
 | E36 | 14.4 | Standard sampling plans actually used by customers (Z1.4 / ISO 2859-1 / ISO 4519 / fixed counts) | OPEN (links B5) |
 | E37 | 14.6 | Required record-retention period per customer contracts | OPEN |
+| E38 | 15.9 | Business-licensing item for a metal-finishing/blackening line; whether a uniform specification exists; Clean Air Law emission-permit applicability | OPEN |
