@@ -6,9 +6,10 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | # | Question | Status |
 |---|---|---|
 | A1 | Scope | ANSWERED (Harel, 2026-12-04): focus is nitrate blackening / black oxide as one family — hot alkaline (core), mid-temperature, stainless, cold, gas (steam/thermal) oxidation, bluing. Nitriding/nitrocarburizing (13924F Class 5) = boundary section only |
-| A2 | "Gas" blackening = steam / controlled-atmosphere thermal oxidation (working assumption; confirm) | OPEN — confirm |
+| A2 | "Gas" blackening | ANSWERED (Harel, 2026-12-04): steam treatment / steam blackening as practised in powder metallurgy (ref. powdermetallurgy.com/steam-treatment-in-powder-metallurgy), high-temperature, "below 1000" (unit to confirm: °F ≈ 540 °C fits the 500–570 °C window; 1000 °C would exceed the ~570 °C magnetite limit) |
+| A2b | Class 5 (gas nitrocarburizing + post-oxidation): pending Harel decision after explanation | OPEN |
 | A3 | Language | ANSWERED: professional English (current request supersedes the Hebrew RTL legacy requirement) |
-| A4 | Class 3 (fused dichromate salt, ≤ 900 °F) and traditional nitre bluing (molten nitrate) — full process chapters, or reference level only? | OPEN |
+| A4 | Class 3 (fused salt) and nitre bluing depth | ANSWERED (Harel, 2026-12-04): overview level only |
 
 ## B. Standards and compliance
 | # | Question | Status |

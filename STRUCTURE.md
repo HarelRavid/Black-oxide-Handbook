@@ -10,7 +10,7 @@ In scope (one family — conversion of the steel surface to dark iron oxide):
 - **Mid-temperature** black oxide (~90–120 °C) — as a variant of the core.
 - **Stainless steel blackening** (13924F Classes 2, 3, 4).
 - **Cold (room-temperature) blackening** — a selenium–copper deposit, **not** a true oxide; clearly marked as outside the black-oxide specs.
-- **Gas / thermal oxidation** — steam and controlled-atmosphere oxidation (working assumption, see OPEN_QUESTIONS A2).
+- **Gas / thermal oxidation** — steam treatment (steam blackening) as practised in powder metallurgy and on wrought steel (OPEN_QUESTIONS A2).
 - **Bluing** — rust, nitre (molten nitrate) and heat (temper) bluing.
 
 Boundary only (one section, no process chapter): black nitriding / nitrocarburizing + post-oxidation (13924F Class 5), QPQ. Non-ferrous blackening (copper alloys MIL-F-495, zinc) — appendix pointer.
@@ -122,7 +122,7 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 7.1 Chemistry and supplier systems; 7.2 line differences; 7.3 compliance position (13924F "boiling" vs AMS2485M); 7.4 troubleshooting
 
 **8. Black Oxide on Stainless Steel (Classes 2, 3, 4) (≈9 pp)**
-8.1 Alloy selection per class; 8.2 activation; 8.3 Class 2 alkaline-chromate; 8.4 Class 3 fused salt; 8.5 Class 4 proprietary; 8.6 chromic-acid dip and chrome-free alternatives; 8.7 96 h salt spray compliance; 8.8 troubleshooting
+8.1 Alloy selection per class; 8.2 activation; 8.3 Class 2 alkaline-chromate; 8.4 Class 3 fused salt (overview level); 8.5 Class 4 proprietary; 8.6 chromic-acid dip and chrome-free alternatives; 8.7 96 h salt spray compliance; 8.8 troubleshooting
 
 **9. Post-Treatment (≈7 pp)**
 9.1 Rinsing requirements; 9.2 sealers and chromic/chrome-free dips; 9.3 HE relief bake (AMS2759/9) — timing and records; 9.4 supplementary preservatives (MIL-PRF-16173 grades, oils, waxes); 9.5 drying, handling, packaging
@@ -131,7 +131,7 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 10.1 Applications (P/M parts, tools); 10.2 furnace equipment and atmosphere; 10.3 process cycle (steam entry > 100 °C, air purge); 10.4 effect on properties; 10.5 QC; 10.6 troubleshooting
 
 **11. Traditional Bluing — Rust, Nitre and Heat Bluing (≈6 pp)**
-11.1 Rust (slow) bluing; 11.2 nitre (molten nitrate) bluing; 11.3 heat/temper bluing and colour control; 11.4 where these are and are not acceptable against specs
+11.1 Rust (slow) bluing; 11.2 nitre (molten nitrate) bluing (overview level); 11.3 heat/temper bluing and colour control; 11.4 where these are and are not acceptable against specs
 
 **12. Cold (Room-Temperature) Blackening (≈5 pp)**
 12.1 Chemistry and products; 12.2 procedure; 12.3 performance limits; 12.4 **compliance notice** — not black oxide under 13924F, AMS2485, DIN 50938; 12.5 touch-up use; 12.6 selenium safety
