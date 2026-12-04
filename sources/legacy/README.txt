@@ -1,0 +1,1 @@
+חבילת העברה לקלוד — פתח תחילה את 00_Conversation_Handoff_and_Research_Notes.md ואחריו 02_Claude_Starter_Prompt.md. קובץ 01 הוא טקסט מה־Word המקורי. קבצי Word/PDF מצורפים כמקורות קודמים. זוהי חבילת עבודה, לא תמליל מערכת מילה במילה.

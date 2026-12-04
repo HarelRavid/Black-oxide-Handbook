@@ -1,0 +1,43 @@
+# Open Questions Log
+
+Questions that cannot be answered from sources in hand. Each needs a practitioner answer or a primary document. Status: OPEN / ANSWERED (with source) / DROPPED.
+
+## A. Scope decisions (owner: Harel)
+| # | Question | Status |
+|---|---|---|
+| A1 | Scope | ANSWERED (Harel, 2026-12-04): focus is nitrate blackening / black oxide as one family — hot alkaline (core), mid-temperature, stainless, cold, gas (steam/thermal) oxidation, bluing. Nitriding/nitrocarburizing (13924F Class 5) = boundary section only |
+| A2 | "Gas" blackening = steam / controlled-atmosphere thermal oxidation (working assumption; confirm) | OPEN — confirm |
+| A3 | Language | ANSWERED: professional English (current request supersedes the Hebrew RTL legacy requirement) |
+| A4 | Class 3 (fused dichromate salt, ≤ 900 °F) and traditional nitre bluing (molten nitrate) — full process chapters, or reference level only? | OPEN |
+
+## B. Standards and compliance
+| # | Question | Status |
+|---|---|---|
+| B1 | MIL-DTL-13924F Class 5 definition | ANSWERED: "Black nitriding processes as appropriate" (13924F §1.2; details deferred, §6.3.9) |
+| B2 | Does an Amendment 1 to 13924F exist (Cleveland Black Oxide cites one)? | OPEN |
+| B3 | Can 200–210 °F mid-temperature baths meet the 13924F Class 1 "boiling" wording (§3.4; Table I 285–305 °F)? How do primes/DCMA treat supplier compliance claims? (Note: AMS2485M dropped "boiling".) | OPEN |
+| B4 | HE thresholds: 13924F ≥ 39 HRC vs AMS2485M ≥ 36 HRC vs ISO Rm > 1000 MPa. Does AMS2485M require a post-coat bake? | OPEN |
+| B5 | Sample sizes that primes actually specify under 13924F §4.2.2 (Z1.4? MIL-STD-1916? fixed counts?) | OPEN |
+| B6 | Which DCMA/DLA checklist requires SAT on bath controllers (PDREP 24A-MPR-MPS Addendum 1 mentions SAT twice/month), and does AMS2750 apply to aqueous tanks in practice? | OPEN |
+| B7 | Is there a Nadcap black-oxide-specific checklist beyond AC7108/11? | OPEN |
+| B8 | Accepted non-chromated Class 1 sealers; MIL-PRF-16173 Grade 3 vs Grade 4 practice | OPEN |
+| B9 | Is the 275–400 mg/ft² Grade 3 film weight (MIL-STD-171D) still applied? | OPEN |
+| B10 | Full text of AMS2485M (test table, sampling, oxalic clause 3.3.3), ISO 11408, DIN 50938:2025 — who can supply copies? | OPEN |
+| B11 | Do Israeli specs exist (SII, IDF, IMI/Elbit/Rafael process specs) for black oxide? | OPEN |
+| B12 | Class 5 (black nitriding): which heat-treat specs govern case/compound layer (AMS2759/6, /10, /12)? 13924F does not | OPEN |
+
+## C. Process and equipment
+| # | Question | Status |
+|---|---|---|
+| C1 | Bottom heating under sludge — does the MIL-HDBK-205A phosphate warning apply to black oxide tanks? | OPEN |
+| C2 | Typical bath life, sludge-removal intervals, titration methods (free caustic, nitrite) used in practice | OPEN |
+| C3 | Tank sizing, heat-load and capital-cost data for a small/medium line | OPEN |
+| C4 | Cold black deposit phase: CuSe or Cu2Se? Local selenium discharge practice | OPEN |
+| C5 | Authoritative source for traditional bluing (rust/nitre/heat) procedures | OPEN |
+| C6 | Mechanism of magnetite formation below 100 °C in mid-temperature baths | OPEN |
+
+## D. Editorial issues found in 13924F (to report, not resolve)
+- §3.2.1 cites "ASTM A519" (apparent typo for F519).
+- §4.4.4.1 cites F519 "table I"; §6.2(e) cites "annex A1".
+- §3.4.1/§3.4.2 headings do not match their text.
+- §4.4.5 water-break text is imported from MIL-DTL-53072 (CARC painting): "immediately prior to painting".
