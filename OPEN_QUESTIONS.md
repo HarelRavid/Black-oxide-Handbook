@@ -73,3 +73,5 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E19 | 7.4 | Obtain Birchwood Tru Temp operating instructions + SDS; control/analysis and troubleshooting for mid-temp | OPEN |
 | E20 | 8.3 | Class 2 alkaline-chromate operating data (make-up, control) — supplier source needed | OPEN |
 | E21 | 8.5 | Martech Blackon SS-C replenishment text cites 285 °F vs stated 120–126 °C range — confirm | OPEN |
+| E22 | 10.2 | ASTM B935-20 allows processing up to 590 °C (above the ~570 °C wüstite boundary). Practitioner practice for upper limit? | OPEN |
+| E23 | 10.5 | ASTM B935-20 Appendix X1 (property effects) — obtain licensed copy | OPEN |
