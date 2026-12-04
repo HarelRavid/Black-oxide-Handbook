@@ -7,7 +7,9 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 |---|---|---|
 | A1 | Scope | ANSWERED (Harel, 2026-12-04): focus is nitrate blackening / black oxide as one family — hot alkaline (core), mid-temperature, stainless, cold, gas (steam/thermal) oxidation, bluing. Nitriding/nitrocarburizing (13924F Class 5) = boundary section only |
 | A2 | "Gas" blackening | ANSWERED (Harel, 2026-12-04): steam treatment / steam blackening as practised in powder metallurgy (ref. powdermetallurgy.com/steam-treatment-in-powder-metallurgy), high-temperature, "below 1000" (unit to confirm: °F ≈ 540 °C fits the 500–570 °C window; 1000 °C would exceed the ~570 °C magnetite limit) |
-| A2b | Class 5 (gas nitrocarburizing + post-oxidation): pending Harel decision after explanation | OPEN |
+| A2b | Class 5 (gas nitrocarburizing + post-oxidation) | ANSWERED (Harel, 2026-12-04): full in-depth chapter incl. line set-up and operation |
+| A2c | Steam treatment temperature: Harel states "high temperature, below 1000 °C". Cited sources give 500–570 °C (powdermetallurgy.com) and 345–650 °C (Metals Handbook 9th ed. Vol. 4, via forum), with ~570 °C as the limit above which non-magnetite oxides form. Which processes run above ~650 °C, and what source supports them? | OPEN |
+| A5 | Units | ANSWERED: °C always (original °F kept in parentheses only where a spec states °F) |
 | A3 | Language | ANSWERED: professional English (current request supersedes the Hebrew RTL legacy requirement) |
 | A4 | Class 3 (fused salt) and nitre bluing depth | ANSWERED (Harel, 2026-12-04): overview level only |
 

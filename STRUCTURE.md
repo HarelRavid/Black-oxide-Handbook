@@ -1,7 +1,7 @@
 # Handbook Structure and Table of Contents — DRAFT v0.1 (Phase 3)
 
 **Working title:** *Black Oxide Handbook — Nitrate Blackening of Ferrous Metals: Science, Line Set-up, Process Control and Compliance*
-**Target:** ~140 pages (A4, 11 pt body). Page budgets are estimates for balancing, not limits.
+**Target:** ~155 pages (A4, 11 pt body). Page budgets are estimates for balancing, not limits.
 **Ratio:** ~20 % science/background, ~80 % practice (from the MIL-HDBK-205A model and the research recommendation).
 
 ## Scope
@@ -13,7 +13,9 @@ In scope (one family — conversion of the steel surface to dark iron oxide):
 - **Gas / thermal oxidation** — steam treatment (steam blackening) as practised in powder metallurgy and on wrought steel (OPEN_QUESTIONS A2).
 - **Bluing** — rust, nitre (molten nitrate) and heat (temper) bluing.
 
-Boundary only (one section, no process chapter): black nitriding / nitrocarburizing + post-oxidation (13924F Class 5), QPQ. Non-ferrous blackening (copper alloys MIL-F-495, zinc) — appendix pointer.
+- **Gas nitrocarburizing with post-oxidation (black nitriding, 13924F Class 5)** — full process chapter, including line set-up and operation (Harel, 2026-12-04). Salt-bath (QPQ/Tenifer/Melonite) and plasma variants at comparison level.
+
+Boundary only: phosphate, black chrome. Non-ferrous blackening (copper alloys MIL-F-495, zinc) — appendix pointer.
 
 ## Conventions (apply to every chapter)
 
@@ -33,7 +35,7 @@ Boundary only (one section, no process chapter): black nitriding / nitrocarburiz
 ```
 Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 
-**Units:** SI first, US customary in parentheses — °C (°F), g/L (oz/gal), µm (in).
+**Units:** °C always. Where a spec states a value in °F, the original °F value is kept in parentheses after the °C conversion so the requirement can be traced exactly, e.g. "141–152 °C (285–305 °F) [SPEC]". Other units SI (g/L, µm, mm).
 
 **Requirement language:** "shall" is used only when quoting a spec. The handbook's own guidance uses "should" / "recommended".
 
@@ -54,7 +56,7 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 1.3 The process family at a glance — comparison table (temperature, chemistry, layer, thickness, corrosion performance, spec coverage) `TAB-01-01`
 1.4 Typical applications: defense, aerospace, tooling, fasteners, optics
 1.5 Selection guide — which process for which part `FIG-01-01` (decision tree)
-1.6 Boundary processes: black nitriding/nitrocarburizing (13924F Class 5), phosphate, black chrome — what they are and where they sit
+1.6 Boundary processes: phosphate, black chrome — what they are and where they sit
 
 **2. Science of the Process (≈16 pp)**
 2.1 Basics for the newcomer: oxidation–reduction, oxidation states of iron
@@ -66,6 +68,7 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 2.7 Cold blackening: copper displacement + copper selenide — why it is not an oxide
 2.8 Gas/steam oxidation: thermodynamics and kinetics; interference colours of heat bluing (thin-film optics)
 2.9 Rust bluing and nitre bluing chemistry
+2.9a Nitrocarburizing science: ammonia dissociation, nitriding (KN) and carburizing (KC) potentials, Fe–N and Fe–N–C phases (γ′-Fe4N, ε-Fe2-3(N,C)), compound layer and diffusion zone, porosity, post-oxidation to magnetite on the compound layer
 2.10 Coating structure: thickness, porosity, dimensional change, optical properties
 2.11 Corrosion protection mechanism: porous oxide + supplementary preservative as a system
 2.12 Effect of substrate: alloying elements, heat treatment, surface condition, cast iron
@@ -77,6 +80,7 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 3.2 MIL-DTL-13924F — clause-by-clause walkthrough (classes 1–5, Table I, verification)
 3.3 SAE AMS2485M — requirements and differences from MIL
 3.4 ISO 11408 and DIN 50938 — international requirements, coating-mass test
+3.5a Heat-treat specifications for Class 5: AMS2759 (general), AMS2759/12 (gaseous nitrocarburizing), AMS2759/10 (automated gaseous nitriding), AMS2759/6 (gas nitriding) — to be verified; AMS2750 pyrometry; Nadcap AC7102 (heat treating)
 3.5 Supporting standards: MIL-STD-171F finish codes, MIL-PRF-16173, ASTM B117, F519, F22/F21, AMS2759/9, ISO 9587/9588, ASTM G46, ARP4992
 3.6 Standards that are often mis-cited (ASTM D769) and editorial issues in 13924F
 3.7 **Master requirements matrix** — every requirement × every standard `TAB-03-xx`
@@ -127,38 +131,52 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 **9. Post-Treatment (≈7 pp)**
 9.1 Rinsing requirements; 9.2 sealers and chromic/chrome-free dips; 9.3 HE relief bake (AMS2759/9) — timing and records; 9.4 supplementary preservatives (MIL-PRF-16173 grades, oils, waxes); 9.5 drying, handling, packaging
 
-**10. Gas / Steam and Thermal Oxidation (≈7 pp)**
+**10. Gas / Steam Oxidation — Steam Blackening (≈7 pp)**
 10.1 Applications (P/M parts, tools); 10.2 furnace equipment and atmosphere; 10.3 process cycle (steam entry > 100 °C, air purge); 10.4 effect on properties; 10.5 QC; 10.6 troubleshooting
 
-**11. Traditional Bluing — Rust, Nitre and Heat Bluing (≈6 pp)**
-11.1 Rust (slow) bluing; 11.2 nitre (molten nitrate) bluing (overview level); 11.3 heat/temper bluing and colour control; 11.4 where these are and are not acceptable against specs
+**11. Gas Nitrocarburizing with Post-Oxidation — Black Nitriding, MIL-DTL-13924F Class 5 (≈16 pp)**
+11.1 What it is; where it is used (firearms, hydraulics, automotive); comparison with Class 1 `TAB-11-01`
+11.2 Compliance map: what 13924F requires for Class 5 and what comes from heat-treat specs (AMS2759/12 etc.) and the drawing
+11.3 Materials: suitable steels, prior heat treatment, tempering temperature vs. process temperature, distortion and growth
+11.4 Line design: furnace types (sealed-quench, pit/retort, fluidized bed), gas supply (NH3, N2, CO2/endo, N2O, air/steam for oxidation), mass-flow control, atmosphere analysis (H2 probe, NH3 analyzer), KN/KC control, exhaust/burn-off, washing and fixturing `FIG-11-xx`
+11.5 Process cycle step by step: cleaning/pre-oxidation, purge, heat-up, nitrocarburizing, post-oxidation, cool-down `FIG-11-xx` (cycle chart)
+11.6 Process parameters and control windows (from specs and furnace suppliers)
+11.7 Operation: loading, recipes, records, AMS2750 pyrometry (TUS, SAT, instrument class)
+11.8 Post-treatment: oil/wax impregnation, polishing (QPQ concept)
+11.9 Quality: metallography (compound layer thickness, porosity, diffusion depth), microhardness profile, surface hardness, colour/smut/oxalic per 13924F, corrosion tests
+11.10 Salt-bath (QPQ/Tenifer/Melonite) and plasma variants — comparison level
+11.11 Troubleshooting matrix `TAB-11-xx`
+11.12 Safety: ammonia, flammable/toxic atmospheres (H2, CO), N2O, burn-off, explosion protection, gas detection
 
-**12. Cold (Room-Temperature) Blackening (≈5 pp)**
-12.1 Chemistry and products; 12.2 procedure; 12.3 performance limits; 12.4 **compliance notice** — not black oxide under 13924F, AMS2485, DIN 50938; 12.5 touch-up use; 12.6 selenium safety
+**12. Traditional Bluing — Rust, Nitre and Heat Bluing (≈6 pp)**
+12.1 Rust (slow) bluing; 12.2 nitre (molten nitrate) bluing (overview level); 12.3 heat/temper bluing and colour control; 12.4 where these are and are not acceptable against specs
+
+**13. Cold (Room-Temperature) Blackening (≈5 pp)**
+13.1 Chemistry and products; 13.2 procedure; 13.3 performance limits; 13.4 **compliance notice** — not black oxide under 13924F, AMS2485, DIN 50938; 13.5 touch-up use; 13.6 selenium safety
 
 ### Part V — Quality, Safety and Maintenance
-**13. Quality Assurance and Testing (≈14 pp)**
-13.1 Quality system: work instructions, travellers, lot definition (≤ 8 h), traceability, OQE
-13.2 Process control plan: what is measured, how often, limits `TAB-13-xx`
-13.3 Test procedures, step by step: visual/coverage/colour, smut (white cloth / Whatman 40), oxalic acid spot test `FIG-13-xx`, salt spray (ASTM B117 / ISO 9227), water-break, HE relief test (ASTM F519), surface attack at 10×, coating mass (DIN 50938), condensation/acetic acid (DIN)
-13.4 Sampling plans and acceptance/rejection
-13.5 Nonconformance, MRB, reprocessing, CAPA
-13.6 Certificates of conformance and records retention
+**14. Quality Assurance and Testing (≈15 pp)**
+14.1 Quality system: work instructions, travellers, lot definition (≤ 8 h), traceability, OQE
+14.2 Process control plan: what is measured, how often, limits `TAB-15-xx`
+15.3 Test procedures, step by step: visual/coverage/colour, smut (white cloth / Whatman 40), oxalic acid spot test `FIG-14-xx`, salt spray (ASTM B117 / ISO 9227), water-break, HE relief test (ASTM F519), surface attack at 10×, coating mass (DIN 50938), condensation/acetic acid (DIN), metallography and microhardness (Class 5)
+14.4 Sampling plans and acceptance/rejection
+14.5 Nonconformance, MRB, reprocessing, CAPA
+14.6 Certificates of conformance and records retention
 
-**14. Safety, Health and Environment (≈10 pp)**
-14.1 Hazard inventory per process (hot caustic, eruption, oxidizers, molten salts, Cr(VI), selenium, steam, ovens)
-14.2 Engineering controls and PPE matrix `TAB-14-xx`
-14.3 Safe make-up and water-addition procedures
-14.4 Emergency response: caustic burns, eruption, spills, fire with oxidizers
-14.5 Training and qualification of operators
-14.6 Waste water and sludge: treatment, segregation (selenium, chromium, nickel), permits
-14.7 Regulatory references (OSHA, EU REACH, Israeli regulations — to be researched)
+**15. Safety, Health and Environment (≈11 pp)**
+15.1 Hazard inventory per process (hot caustic, eruption, oxidizers, molten salts, Cr(VI), selenium, steam, ovens, ammonia and furnace atmospheres)
+15.2 Engineering controls and PPE matrix `TAB-15-xx`
+15.3 Safe make-up and water-addition procedures
+15.4 Emergency response: caustic burns, eruption, spills, fire with oxidizers
+15.5 Training and qualification of operators
+15.6 Waste water and sludge: treatment, segregation (selenium, chromium, nickel), permits
+15.7 Regulatory references (OSHA, EU REACH, Israeli regulations — to be researched)
 
-**15. Maintenance and Calibration (≈7 pp)**
-15.1 Daily/weekly/monthly/annual PM schedule `TAB-15-xx`
-15.2 Tank, heater, coil and sensor maintenance; desludging; bath dump and remake
-15.3 Calibration: thermocouples, controllers, SAT, salt-spray cabinet, balances, titration glassware
-15.4 Spare parts and consumables
+**16. Maintenance and Calibration (≈8 pp)**
+16.1 Daily/weekly/monthly/annual PM schedule `TAB-16-xx`
+16.2 Tank, heater, coil and sensor maintenance; desludging; bath dump and remake; furnace, retort, fans, gas train, analyzers
+16.3 Calibration: thermocouples, controllers, SAT, TUS (AMS2750), gas analyzers/H2 probes, salt-spray cabinet, balances, titration glassware
+16.4 Spare parts and consumables
 
 ### Appendices (≈12 pp)
 A. Forms: bath log, titration worksheet, lot traveller, test records (oxalic, smut, salt spray), HE bake record, calibration log, NCR — `FORM-01…`
