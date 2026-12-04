@@ -69,3 +69,7 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E15 | 6.3.3 | Wet vs dried parts entering the bath: AMS2485 'immersed while still wet' vs Altmayer 'blow dry' vs MIL-HDBK-205A 'wet OK, tubes careful' — practice? | OPEN |
 | E16 | 6.3.3 | Immersion timing convention: from immersion or from return to boil? | OPEN |
 | E17 | 6.9 | Max number of strip/reprocess cycles; customer approval practice | OPEN |
+| E18 | 7.1 | Mid-temperature coating thickness: supplier page shows "0.000020 in (1 micron)" (0.000020 in ≈ 0.5 µm) | OPEN |
+| E19 | 7.4 | Obtain Birchwood Tru Temp operating instructions + SDS; control/analysis and troubleshooting for mid-temp | OPEN |
+| E20 | 8.3 | Class 2 alkaline-chromate operating data (make-up, control) — supplier source needed | OPEN |
+| E21 | 8.5 | Martech Blackon SS-C replenishment text cites 285 °F vs stated 120–126 °C range — confirm | OPEN |
