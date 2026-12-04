@@ -165,14 +165,8 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 14.5 Nonconformance, MRB, reprocessing, CAPA
 14.6 Certificates of conformance and records retention
 
-**15. Safety, Health and Environment (≈11 pp)**
-15.1 Hazard inventory per process (hot caustic, eruption, oxidizers, molten salts, Cr(VI), selenium, steam, ovens, ammonia and furnace atmospheres)
-15.2 Engineering controls and PPE matrix `TAB-15-xx`
-15.3 Safe make-up and water-addition procedures
-15.4 Emergency response: caustic burns, eruption, spills, fire with oxidizers
-15.5 Training and qualification of operators
-15.6 Waste water and sludge: treatment, segregation (selenium, chromium, nickel), permits
-15.7 Regulatory references (OSHA, EU REACH, Israeli regulations — to be researched)
+**15. Safety, Health and Environment (≈14 pp)**
+15.1 Hazard inventory · 15.2 Chemical hazard data (US reference values) · 15.3 Engineering controls, PPE matrix, eyewash/shower · 15.4 Safe procedures (make-up, loading, furnaces, segregation) · 15.5 Emergency response, incl. 15.5.1 Diphoterine® first-aid policy (no vinegar) · 15.6 Training · 15.7 Waste water, sludge, spent baths · 15.8 Regulatory references · **15.9 סקירה בעברית: בטיחות ודרישות רגולטוריות בישראל** (RTL)
 
 **16. Maintenance and Calibration (≈8 pp)**
 16.1 Daily/weekly/monthly/annual PM schedule `TAB-16-xx`
@@ -181,6 +175,8 @@ Tables: `TAB-CC-NN`. Forms: `FORM-NN` (Appendix). Equations: `(CC.N)`.
 16.4 Spare parts and consumables
 
 ### Appendices (≈12 pp)
+Form numbering already referenced in the text: FORM-01 contract review · FORM-02 bath log · FORM-03 titration worksheet · FORM-04 onward test records (oxalic, smut, salt spray) · FORM-05 HE bake record · FORM-06 calibration log · FORM-07 traveller · FORM-08 NCR · FORM-09 CAPA
+
 A. Forms: bath log, titration worksheet, lot traveller, test records (oxalic, smut, salt spray), HE bake record, calibration log, NCR — `FORM-01…`
 B. Calculations: bath volume, make-up quantities, water additions, heat load, rinse ratio
 C. Checklists: line commissioning, pre-shift, audit readiness (Nadcap/DCMA)

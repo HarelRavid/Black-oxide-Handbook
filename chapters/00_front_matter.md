@@ -75,6 +75,9 @@ Temperatures are always given in degrees Celsius. Where a specification states a
 | Abbreviation | Meaning |
 |---|---|
 | AISI | American Iron and Steel Institute |
+| ANSI / ASQ | American National Standards Institute / American Society for Quality |
+| CAPA | Corrective and preventive action |
+| CFR | US Code of Federal Regulations |
 | AMS | Aerospace Material Specification (SAE International) |
 | ASTM | ASTM International |
 | CoC | Certificate of Conformance |
@@ -85,15 +88,20 @@ Temperatures are always given in degrees Celsius. Where a specification states a
 | DT / NDT | Destructive test / nondestructive test |
 | FNC | Ferritic nitrocarburizing |
 | HE | Hydrogen embrittlement |
+| IDLH | Immediately dangerous to life or health (NIOSH) |
 | HV | Vickers hardness |
 | HRB / HRC | Rockwell hardness, B and C scales |
 | K_N / K_C | Nitriding potential / carburizing potential |
+| LEL / UEL | Lower / upper explosive limit |
 | MFC | Mass-flow controller |
 | MRB | Material Review Board |
 | NCR | Nonconformance report |
 | NSS | Neutral salt spray |
 | OQE | Objective Quality Evidence [SPEC: MIL-DTL-13924F §4.1] |
+| NIOSH / OSHA | US National Institute for Occupational Safety and Health / Occupational Safety and Health Administration |
 | P/M | Powder metallurgy |
+| PDREP | Product Data Reporting and Evaluation Program (US DoD) |
+| PEL / REL | Permissible exposure limit (OSHA) / recommended exposure limit (NIOSH) |
 | PPE | Personal protective equipment |
 | QPQ | Quench–Polish–Quench (salt-bath nitrocarburizing sequence) |
 | RX / DX | Endothermic / exothermic generated gas |
@@ -101,4 +109,5 @@ Temperatures are always given in degrees Celsius. Where a specification states a
 | SDS | Safety data sheet |
 | TDS | Technical data sheet |
 | TUS | Temperature uniformity survey (pyrometry) |
+| TWA / STEL | Time-weighted average / short-term exposure limit |
 | XRD | X-ray diffraction |

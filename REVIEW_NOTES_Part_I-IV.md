@@ -12,7 +12,7 @@ Prepared for Harel's concentrated review. For each chapter: what it contains, th
    - rinse temperature after the cleaner (warm vs cold);
    - wet vs dry parts entering the bath;
    - gas immersion-tube heating.
-3. **Figure placeholders.** About 35 figures, each with an AI prompt, are numbered FIG-CC-NN. Phase 7 will generate them.
+3. **Figure placeholders.** 28 figures, each with an AI prompt, are numbered FIG-CC-NN. Phase 7 will generate them.
 4. **Units.** °C throughout; the original °F is kept only where a spec or supplier states °F.
 
 ---

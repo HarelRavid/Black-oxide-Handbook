@@ -15,7 +15,7 @@ What black oxide is **not**:
 - **Not a plating.** No metal is added, and no electrical current is used in the standard processes.
 - **Not a paint or organic coating.** The colour is the colour of the oxide itself.
 - **Not a heavy-duty corrosion barrier.** MIL-DTL-13924F notes that the coatings "are not recommended on parts going into long term storage" without a preservative or desiccated packaging [SPEC: MIL-DTL-13924F §6.1].
-- **Not a hardening treatment** — with one exception covered in this handbook. Gas nitrocarburizing with post-oxidation (MIL-DTL-13924F Class 5) does harden the surface; its black colour comes from an oxide formed on top of a hardened nitrocarburized layer (Chapter 11).
+- **Not a hardening treatment** — with one exception covered in this handbook. Nitrocarburizing with post-oxidation, by gas or salt bath (MIL-DTL-13924F Class 5), does harden the surface; its black colour comes from an oxide formed on top of a hardened nitrocarburized layer (Chapters 11A and 11B).
 
 > ℹ **NOTE — Terminology.** The trade uses several names for the same or overlapping processes: black oxide, blackening, hot black, caustic black, gun bluing, nitrate blackening, chemical blackening. In this handbook, **black oxide** means the conversion of the steel surface to magnetite in a hot aqueous alkaline nitrate/nitrite bath, unless another process is named. **Blackening** is used as the umbrella term for the whole family.
 
@@ -74,7 +74,7 @@ The resulting applications fall into four groups:
 | Oil retention and running-in | Porous oxide holds lubricant [LIT] | Moving parts, tooling, fasteners |
 | Appearance | Uniform black colour | Tools, hardware, consumer and decorative items |
 
-Gas nitrocarburizing with post-oxidation (Class 5) adds surface hardness and wear resistance to the black appearance. It is therefore chosen where the part must resist wear as well as look black [LIT: AMS2759/12 scope; Chapter 11].
+Nitrocarburizing with post-oxidation (Class 5, gas or salt bath/QPQ) adds surface hardness and wear resistance to the black appearance. It is therefore chosen where the part must resist wear as well as look black [LIT: AMS2759/12 scope; Chapter 11].
 
 > ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** Before you accept a black oxide job, ask the customer what the finish is *for*. If the answer is "corrosion protection in storage or outdoors", black oxide alone is the wrong finish. The specification itself does not recommend it for long-term storage without a preservative or desiccated packaging [SPEC: MIL-DTL-13924F §6.1]. Say so in writing, and get the preservative and packaging defined on the order.
 
@@ -92,7 +92,7 @@ Selection starts from the drawing. If the drawing or purchase order names a spec
    - Powder-metallurgy iron parts → steam blackening is the established practice [SUPPLIER: powdermetallurgy.com].
 2. **What is the hardness?** At 39 HRC or above, MIL-DTL-13924F requires stress relief before cleaning and hydrogen-embrittlement relief after coating, and warns of caustic embrittlement [SPEC: MIL-DTL-13924F §3.2.1, §3.10, §6.1]. AMS2485M sets its pre-coat stress-relief threshold at 36 HRC for machined, ground, cold-worked or straightened parts [SPEC: SAE AMS2485M §3.1.2, as reported]. Chapter 5 explains how to handle the conflict.
 3. **Can the part tolerate the process temperature?** The process must not reduce hardness or expose the part to its temper-embrittlement range [SPEC: MIL-DTL-13924F §3.3]. This matters most for Class 3 (up to 482 °C), steam blackening and Class 5, where process temperatures can approach or exceed the part's tempering temperature.
-4. **Does the part need wear resistance or surface hardness?** If yes, consider Class 5 (Chapter 11). If no, Class 1–4 black oxide is simpler and cheaper.
+4. **Does the part need wear resistance or surface hardness?** If yes, consider Class 5 (Chapters 11A gas, 11B salt bath/QPQ). If no, Class 1–4 black oxide is simpler and cheaper.
 5. **Are there features that trap solution?** Blind holes, crevices, welded or riveted joints and assemblies can trap caustic bath solution, which then bleeds out and causes staining or corrosion [PRACTICE — to be confirmed]. ISO 11408 accepts non-uniform appearance on locally hardened, welded or riveted parts [SPEC: ISO 11408 §7.1, as reported]. Gas processes avoid liquid entrapment.
 6. **Is the finish only for touch-up or tooling, with no specification?** Cold blackening may be acceptable (Chapter 13).
 

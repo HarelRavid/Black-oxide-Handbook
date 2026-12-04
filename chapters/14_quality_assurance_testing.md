@@ -99,7 +99,7 @@ The procedures below follow the specification text. Where a standard is paid (AS
 1. Test **before** any preservative is applied.
 2. Handle samples with **clean cotton gloves** or equivalent.
 3. Choose **one flat spot** on the coated surface.
-4. Deposit **three drops** (0.2 mL per drop) of the oxalic acid solution on the spot.
+4. Deposit **three drops** (0.2 mL per drop) of the oxalic acid solution on the spot. (The ISO 11408 drop volume is reported as ≈ 0.2 mL; whether that is per drop or in total must be verified — E39. Use the volume of the governing specification.)
 5. Observe the reaction from **30 s** up to **8 min**.
 6. After 8 min, **rinse** with water.
 7. **Compare** with the specification's Figures 1–3:

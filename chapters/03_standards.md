@@ -145,7 +145,7 @@ Table I is titled "Materials and processing procedures" and its values are label
 | Purchaser information | Essential: significant surface, substrate, sampling, appearance sample. Optional: neutral surface reaction, porosity/continuity, preservative and humidity test, heat treatment, oxalic test, wear, friction, salt spray, adhesion |
 | HE | Pre-treatment per ISO 9587 before aqueous cleaning; post-treatment per ISO 9588; surface-hardened parts 190–220 °C ≥ 2 h; caution for Rm > 1000 MPa (caustic embrittlement) |
 | Appearance (7.1) | No red oxide spots or overall reddish-brown; wipe with Whatman No. 40 filter paper before preservative — no reddish-brown or green smut; non-uniformity accepted on locally hardened, welded, riveted parts |
-| Oxalic acid (7.2) | 50 g/L oxalic acid in distilled/deionized water; 3 drops (≈ 0.2 mL); ambient temperature; 30 s to 8 min; compare with Figure 3 |
+| Oxalic acid (7.2) | 50 g/L oxalic acid in distilled/deionized water; 3 drops (≈ 0.2 mL — whether per drop, as in MIL-DTL-13924F, or in total, to verify: E39); ambient temperature; 30 s to 8 min; compare with Figure 3 |
 | Salt spray (7.3) | Austenitic stainless only: 96 h NSS per ISO 9227, no preservative, no rust on the significant surface |
 | Sampling (8) | Random sample per ISO 4519 attribute plans |
 | Annexes | A (informative): processing procedures; B: neutral surface reaction and porosity/continuity tests |

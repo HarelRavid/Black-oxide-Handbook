@@ -90,3 +90,4 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E36 | 14.4 | Standard sampling plans actually used by customers (Z1.4 / ISO 2859-1 / ISO 4519 / fixed counts) | OPEN (links B5) |
 | E37 | 14.6 | Required record-retention period per customer contracts | OPEN |
 | E38 | 15.9 | Business-licensing item for a metal-finishing/blackening line; whether a uniform specification exists; Clean Air Law emission-permit applicability | OPEN |
+| E39 | 3.4.1/14.3.4 | ISO 11408 oxalic test: "3 drops (≈0.2 mL)" — per drop (as MIL) or total? | OPEN |
