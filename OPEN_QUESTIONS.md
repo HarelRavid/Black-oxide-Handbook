@@ -1,6 +1,6 @@
 # Open Questions Log
 
-Questions that cannot be answered from sources in hand. Each needs a practitioner answer or a primary document. Status: OPEN / ANSWERED (with source) / DROPPED.
+Questions that cannot be answered from sources in hand. **An expanded Hebrew guide — background, what to ask, where to look, and what a usable answer looks like, grouped by who can answer — is in `OPEN_QUESTIONS_GUIDE_HE.md`.** Each needs a practitioner answer or a primary document. Status: OPEN / ANSWERED (with source) / DROPPED.
 
 ## A. Scope decisions (owner: Harel)
 | # | Question | Status |
@@ -59,7 +59,7 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E9 | 2.11 | Dimensional growth from Class 5 nitrocarburizing — quantitative data | OPEN |
 | E10 | 2.14.2 | Practice for very high-strength parts and caustic embrittlement: process alternatives used by primes | OPEN |
 | E11 | 2.8.1 | Primary source for 25–50 % impact-strength loss after P/M steam treatment | OPEN |
-| E12 | 2.1 | Author attribution of *Surfaces* 2019, 2(2), 216–228 (research report says Eckl et al.; page extract says Jacob) — verify | OPEN |
+| E12 | 2.1 | Author attribution of *Surfaces* 2019, 2(2), 216–228 (research report says Eckl et al.; page extract says Jacob) — verify | ANSWERED (2026-12-05): both correct — Eckl M., Zaubitzer S., Köntje C., Farkas A., Kibler L. A., Jacob T., "An Electrochemical Route for Hot Alkaline Blackening of Steel: A Nitrite Free Approach"; cite as Eckl et al. 2019 |
 | C7 | 4.3.2 | Black oxide tank material: Hubbard-Hall says never stainless (galvanic red cast); Du-Lite says stainless or plain steel both fine. Practitioner position? | OPEN |
 | C8 | 4.5.2 | Interlock logic for automatic water feed (no feed below boil, no hot water) — what do practitioners/suppliers install? | OPEN |
 | C9 | 4.6 | MIL-HDBK-205A exhaust rate 200 cfm/ft² — confirm from original; scrubber requirements in Israel | OPEN |
