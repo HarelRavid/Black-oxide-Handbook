@@ -1,5 +1,7 @@
 # Chapter 11A — Gas Nitrocarburizing with Post-Oxidation: Black Nitriding (MIL-DTL-13924F Class 5)
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 > ℹ **NOTE — Chapter 11 has two parts.** 11A (this file) covers the gas route in full; 11B covers salt-bath nitrocarburizing, oxidizing and QPQ (Tenifer/Tufftride/Melonite) in full. Sections 11.1–11.3 (definition, compliance map, materials) apply to both.
 
 Gas nitrocarburizing with post-oxidation produces a black, wear-resistant surface. It does this by diffusing nitrogen and carbon into the steel to form a hard compound layer, then growing a thin oxide on top. MIL-DTL-13924F added it to the black-coating specification in 2023 as Class 5, "Black nitriding processes as appropriate" [SPEC: MIL-DTL-13924F §1.2]. Unlike Classes 1–4, it is a **thermochemical diffusion treatment** carried out in a furnace with a controlled atmosphere. Setting up and operating such a line is a heat-treating undertaking, with its own specifications, pyrometry requirements and gas hazards.
@@ -10,13 +12,13 @@ This chapter assumes the science of Chapter 2.10: ammonia dissociation, the nitr
 
 ## 11.1 What It Is and Where It Is Used
 
-**Definition.** Ferritic nitrocarburizing (FNC) is carried out below the A1 temperature (about 760 °C), so the steel does not transform from ferrite to austenite. Nitrogen from dissociated ammonia diffuses into the steel and reacts with nitride-forming elements (Fe, Cr, Al) [LIT: Surface Combustion, *FNC Processes & Applications*]. Nitrocarburizing is performed at 540–590 °C, and its main objective is a compound layer with good wear and tribological performance [LIT: Somers, DTU]. When a post-oxidation step follows, the surface turns black. That combination is what the trade calls "black nitriding" [LIT: Surface Combustion — e.g. N₂ + N₂O "for blackening"].
+**Definition.** "Ferritic" nitrocarburizing (FNC) means the treatment is carried out while the steel's **core** stays ferritic — below the temperature at which that steel begins to transform to austenite. One furnace supplier describes this as "below the A1 temperature (about 760 °C)" [SUPPLIER: Surface Combustion, *FNC Processes & Applications*]; the actual A1 depends on the steel's composition, so that figure is a supplier's round number, not a limit. The **surface** is a separate question: once it is enriched in nitrogen and carbon, its phases are governed by the Fe–N and Fe–N–C systems, whose boundaries lie at lower temperatures than the core's A1 (Ch 2 §2.10.3) [LIT: Somers, DTU; *Acta Materialia* 2013, phase transformations in the nitrocarburizing surface of carbon steels *(metadata only)*]. Which temperature keeps a given steel's surface zone in the intended condition is a question for the metallurgist and the process specification (open question E45). Nitrogen from dissociated ammonia diffuses into the steel and reacts with nitride-forming elements (Fe, Cr, Al) [SUPPLIER: Surface Combustion]. Nitrocarburizing is performed at 540–590 °C, and its main objective is a compound layer with good wear and tribological performance [LIT: Somers, DTU]. When a post-oxidation step follows, the surface turns black. That combination is what the trade calls "black nitriding" [SUPPLIER: Surface Combustion — e.g. N₂ + N₂O "for blackening"].
 
 **Benefits claimed in the literature:**
 
 - Higher surface hardness, wear resistance and anti-galling.
 - Improved lubricity, corrosion resistance and fatigue life.
-- Low distortion, because of the low process temperature [LIT: Surface Combustion].
+- Low distortion, because of the low process temperature [SUPPLIER: Surface Combustion].
 - Better atmospheric corrosion performance from the compound layer, "particularly after post-oxidation" [LIT: Somers, DTU].
 - Fatigue improvement from the diffusion zone, which produces compressive residual stress [LIT: Somers, DTU].
 
@@ -29,7 +31,7 @@ This chapter assumes the science of Chapter 2.10: ammonia dissociation, the nitr
 | Nature | Conversion coating (oxide) | Diffusion treatment (compound layer + diffusion zone) + oxide |
 | Medium | Boiling aqueous caustic–nitrate bath | Furnace atmosphere: NH₃ + carrier gases; then oxidizing gas |
 | Temperature | 141–152 °C [SPEC: Table I] | ≈ 540–590 °C nitrocarburizing [LIT: Somers] |
-| Layer | ≈ 1 µm magnetite [LIT/SUPPLIER] | Compound layer, e.g. ≈ 13–18 µm on carbon steel [LIT: Surface Combustion], + diffusion zone + thin oxide |
+| Layer | ≈ 1 µm magnetite [LIT/SUPPLIER] | Compound layer, e.g. ≈ 13–18 µm on carbon steel [SUPPLIER: Surface Combustion], + diffusion zone + thin oxide |
 | Dimensional change | None appreciable [SPEC: §6.3.1] | Growth possible — must be established per part [UNVERIFIED, E9] |
 | Surface hardness | Unchanged | Increased |
 | Effect on part | Must not reduce hardness [SPEC: §3.3] | Process temperature near or above many tempering temperatures; material selection critical (11.3) |
@@ -86,12 +88,12 @@ Heat treating is a Nadcap special process [LIT: Eurotherm]. Black nitriding for 
 
 | Topic | Guidance | Source |
 |---|---|---|
-| Suitable materials | Carbon steel, ductile iron, cast iron and most ferrous metals | [LIT: Surface Combustion] |
-| Alloy effect | Higher alloy content reduces diffusion-zone depth; nitride formers (Cr, Al, Mo, V, Ti) raise hardness via precipitates | [LIT: Surface Combustion; Somers] |
-| Prior heat treatment | Parts should be hardened and tempered before FNC | [LIT: Surface Combustion] |
-| Stress relief | Stress-relieve **below the FNC temperature** before processing | [LIT: Surface Combustion] |
+| Suitable materials | Carbon steel, ductile iron, cast iron and most ferrous metals | [SUPPLIER: Surface Combustion] |
+| Alloy effect | Higher alloy content reduces diffusion-zone depth; nitride formers (Cr, Al, Mo, V, Ti) raise hardness via precipitates | [SUPPLIER: Surface Combustion; Somers] |
+| Prior heat treatment | Parts should be hardened and tempered before FNC | [SUPPLIER: Surface Combustion] |
+| Stress relief | Stress-relieve **below the FNC temperature** before processing | [SUPPLIER: Surface Combustion] |
 | Tempering temperature | The process must not reduce hardness or reach the temper-embrittlement range [SPEC: MIL-DTL-13924F §3.3]. At ≈ 540–590 °C, the part's tempering temperature must be above the process temperature, or the core will soften | [SPEC]; [PRACTICE — confirm margin with metallurgist] |
-| Distortion and growth | Low distortion is claimed, because of the low temperature [LIT]. The compound layer adds new phases at the surface, and dimensional growth must be measured on qualification parts | [LIT: Surface Combustion]; [UNVERIFIED — E9] |
+| Distortion and growth | Low distortion is claimed, because of the low temperature [LIT]. The compound layer adds new phases at the surface, and dimensional growth must be measured on qualification parts | [SUPPLIER: Surface Combustion]; [UNVERIFIED — E9] |
 | Stainless steels | Nitrocarburizing stainless needs specific activation; low-temperature hardening of stainless below 440 °C is a different process | [LIT: Somers] — out of scope here |
 
 > ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** Get the steel grade, the heat-treat condition **and the tempering temperature** for every Class 5 job before quoting. A part tempered at 200 °C will lose its hardness at 570 °C, whatever the drawing says. If the customer cannot give the tempering temperature, the job cannot be planned safely.
@@ -104,18 +106,18 @@ Heat treating is a Nadcap special process [LIT: Eurotherm]. Black nitriding for 
 
 | Type | Features | Limitations | Source |
 |---|---|---|---|
-| Batch integral quench (BIQ) | FNC, post-oxidation (also carbonitriding, carburizing); cycles of 3–4 h; automated load/unload; oil/polymer quench; atmosphere cooling with top cool | Not recommended for classical gas nitriding (no retort) | [LIT: Surface Combustion] |
-| FNC quench furnace (round design) | Smaller footprint and volume; top cool option; automated load/unload | Cannot run processes above 677 °C (1250 °F) | [LIT: Surface Combustion] |
-| Pit furnace with retort | Nitriding, nitrocarburizing, oxynitriding, pre-oxidation, post-oxidation (bluing and blackening); custom sizes; retort and load removable; top cool option | Atmosphere piping disconnected during load/unload; slower cooling than oil quench; not productive for short cycles | [LIT: Surface Combustion] |
-| Cover-and-base (bell) | Piping, probes and flue stay connected during loading; several bases can share one heating cover | — | [LIT: Surface Combustion] |
-| Horizontal retort ("Metalined") | No pit required; fast atmosphere change; faster cooling than pit; automated loading | Load must stay in the furnace until part temperature is low | [LIT: Surface Combustion] |
-| Continuous furnace | Automated, high productivity for similar parts; quench available | Not designed for large parts | [LIT: Surface Combustion] |
+| Batch integral quench (BIQ) | FNC, post-oxidation (also carbonitriding, carburizing); cycles of 3–4 h; automated load/unload; oil/polymer quench; atmosphere cooling with top cool | Not recommended for classical gas nitriding (no retort) | [SUPPLIER: Surface Combustion] |
+| FNC quench furnace (round design) | Smaller footprint and volume; top cool option; automated load/unload | Cannot run processes above 677 °C (1250 °F) | [SUPPLIER: Surface Combustion] |
+| Pit furnace with retort | Nitriding, nitrocarburizing, oxynitriding, pre-oxidation, post-oxidation (bluing and blackening); custom sizes; retort and load removable; top cool option | Atmosphere piping disconnected during load/unload; slower cooling than oil quench; not productive for short cycles | [SUPPLIER: Surface Combustion] |
+| Cover-and-base (bell) | Piping, probes and flue stay connected during loading; several bases can share one heating cover | — | [SUPPLIER: Surface Combustion] |
+| Horizontal retort ("Metalined") | No pit required; fast atmosphere change; faster cooling than pit; automated loading | Load must stay in the furnace until part temperature is low | [SUPPLIER: Surface Combustion] |
+| Continuous furnace | Automated, high productivity for similar parts; quench available | Not designed for large parts | [SUPPLIER: Surface Combustion] |
 
 **Retort-based convection furnaces.** Retort-based nitriding and FNC is described as a complex process. Convection, and uniform gas exposure across the workload, are crucial [LIT: Seco/Warwick, *Thermal Processing*, Fall 2015].
 
 ### 11.4.2 Gas supply and atmosphere
 
-Process atmospheres are ammonia-based, with carrier or diluent gases. TAB-11-03 shows how much ammonia remains undissociated in a range of systems [LIT: Surface Combustion].
+Process atmospheres are ammonia-based, with carrier or diluent gases. TAB-11-03 shows how much ammonia remains undissociated in a range of systems [SUPPLIER: Surface Combustion].
 
 **TAB-11-03 — Example FNC atmosphere systems and residual NH₃**
 
@@ -134,7 +136,7 @@ For cast iron, the same source lists three atmospheres:
 
 - 40 % endothermic gas + 60 % ammonia;
 - 35 % N₂ + 5 % CH₄ + 60 % ammonia;
-- 40 % ammonia + 55 % N₂ + 5 % CO₂ [LIT: Surface Combustion].
+- 40 % ammonia + 55 % N₂ + 5 % CO₂ [SUPPLIER: Surface Combustion].
 
 Other carbon carriers in use include methanol, endothermic gas, methane, propane, CO and CO₂ [LIT: Seco/Warwick 2015].
 
@@ -142,18 +144,18 @@ Commercial gas processes are associated with particular gas systems, for example
 
 - NH₃ + N₂ + CH₄ (ε or γ′ layers);
 - RX + NH₃ (ε);
-- NH₃ + CO₂ + N₂, with N₂ + N₂O used for blackening (ε with deep diffusion and black oxide) [LIT: Surface Combustion].
+- NH₃ + CO₂ + N₂, with N₂ + N₂O used for blackening (ε with deep diffusion and black oxide) [SUPPLIER: Surface Combustion].
 
-**Oxidizing gases for pre- and post-oxidation:** air, steam (H₂O) or nitrous oxide (N₂O) [LIT: Surface Combustion; *Metals* 2019; core.ac.uk 16MnCr5 study].
+**Oxidizing gases for pre- and post-oxidation:** air, steam (H₂O) or nitrous oxide (N₂O) [SUPPLIER: Surface Combustion; *Metals* 2019; core.ac.uk 16MnCr5 study].
 
 **Gas-train elements** (combine with the furnace manufacturer's design):
 
 - Anhydrous ammonia storage and supply (Chapter 15).
 - Mass-flow controllers for each gas.
-- A nitrogen supply, including an **N₂ emergency flow line** for safe purge on failure [LIT: UPC/Nitrex nitriding control solutions].
-- An ammonia dissociator, where dissociated ammonia is used as a gas source [LIT: UPC/Nitrex; Surface Combustion].
-- An effluent-gas neutralizer, burner or rich-fume incinerator [LIT: UPC/Nitrex; Surface Combustion].
-- Pressure control and power control [LIT: UPC/Nitrex].
+- A nitrogen supply, including an **N₂ emergency flow line** for safe purge on failure [SUPPLIER: UPC/Nitrex nitriding control solutions].
+- An ammonia dissociator, where dissociated ammonia is used as a gas source [SUPPLIER: UPC/Nitrex; Surface Combustion].
+- An effluent-gas neutralizer, burner or rich-fume incinerator [SUPPLIER: UPC/Nitrex; Surface Combustion].
+- Pressure control and power control [SUPPLIER: UPC/Nitrex].
 
 ### 11.4.3 Atmosphere analysis and potential control
 
@@ -161,39 +163,39 @@ Controlling the potentials is the core of the process (2.10.3). The compound lay
 
   K_N = p(NH₃) / p(H₂)^(3/2)          (11.1)
 
-[LIT: Surface Combustion; Somers]
+[SUPPLIER: Surface Combustion; Somers]
 
 | Instrument | Function | Source |
 |---|---|---|
-| Hydrogen analyzer (e.g. thermal-conductivity type with sampling system) | Measures H₂ in the furnace atmosphere, and hence ammonia dissociation; basis for calculating K_N | [LIT: UPC/Nitrex, H2Smart] |
-| Oxygen probe for nitrocarburizing | Used with the H₂ analyzer for nitrocarburizing control, and for pre- and post-oxidation control | [LIT: UPC/Nitrex, Nitrocarb probe] |
+| Hydrogen analyzer (e.g. thermal-conductivity type with sampling system) | Measures H₂ in the furnace atmosphere, and hence ammonia dissociation; basis for calculating K_N | [SUPPLIER: UPC/Nitrex, H2Smart] |
+| Oxygen probe for nitrocarburizing | Used with the H₂ analyzer for nitrocarburizing control, and for pre- and post-oxidation control | [SUPPLIER: UPC/Nitrex, Nitrocarb probe] |
 | Oxygen probe for K_N | Oxygen probes can measure nitriding potential when fully dissociated ammonia is used on the reference side | [LIT: US Patent 6,024,893] |
 | NH₃ analyzer / gas analysis at a sample point | Continuous measurement of K_N variation at the sample point, with automatic adjustment | [LIT: Seco/Warwick 2015] |
-| Controller / SCADA | Recipe execution, K_N and K_C set-points, alarms, records | [LIT: UPC/Nitrex] |
+| Controller / SCADA | Recipe execution, K_N and K_C set-points, alarms, records | [SUPPLIER: UPC/Nitrex] |
 
-Control packages are marketed as configured to meet AMS2759/10, AMS2759/12, AMS2750 and Nadcap [LIT: UPC/Nitrex brochure]. This is a supplier statement; compliance is demonstrated by the shop.
+Control packages are marketed as configured to meet AMS2759/10, AMS2759/12, AMS2750 and Nadcap [SUPPLIER: UPC/Nitrex brochure]. This is a supplier statement; compliance is demonstrated by the shop.
 
 [FIG-11-01] Gas nitrocarburizing line schematic: NH₃ tank → vaporizer → mass-flow controllers (NH₃, N₂, CO₂/endo, N₂O/air) → furnace retort with fan; sample line from furnace to H₂ analyzer and O₂ probe → controller computing K_N/K_C → feedback to MFCs; furnace exhaust → effluent burner/neutralizer → stack; N₂ emergency purge line; gas detectors (NH₃, CO, H₂) in the room; separate washer and quench/cooling station.
 <small>AI prompt: "Engineering P&ID-style schematic of a gas nitrocarburizing furnace installation. Left: 'NH3 storage' tank → 'vaporizer' → manifold of four 'MFC' boxes labelled NH3, N2, CO2/Endo, N2O/air → into a 'Retort furnace (fan, heaters)'. Sample line from furnace to 'H2 analyzer' and 'O2 probe' → 'Controller (KN, KC)' with feedback arrows to MFCs. Furnace exhaust → 'Effluent burner / neutraliser' → stack. Dashed line 'N2 emergency purge'. Room gas detectors labelled NH3, CO, H2. Side boxes 'Pre-wash' and 'Cooling / quench'. Clean technical line drawing, white background, sans-serif."</small>
 
 ### 11.4.4 Exhaust, burn-off and room ventilation
 
-- Furnace effluent contains ammonia, hydrogen and, depending on the carrier, CO. It must be burned or neutralized before discharge. Companion equipment listed in the literature includes a rich-fume incinerator and an effluent-gas neutralizer [LIT: Surface Combustion; UPC/Nitrex].
+- Furnace effluent contains ammonia, hydrogen and, depending on the carrier, CO. It must be burned or neutralized before discharge. Companion equipment listed in the literature includes a rich-fume incinerator and an effluent-gas neutralizer [SUPPLIER: Surface Combustion; UPC/Nitrex].
 - Room ventilation and gas detection for NH₃, CO and H₂, per the risk assessment (11.12).
 
 ### 11.4.5 Washing and fixturing
 
-- **Washer.** Parts must be thoroughly cleaned before treatment [LIT: Surface Combustion]. Use an industrial washer whose cleaning chemistry leaves no residues that interfere with nitriding (chlorinated residues, silicones) [PRACTICE — confirm with furnace supplier].
+- **Washer.** Parts must be thoroughly cleaned before treatment [SUPPLIER: Surface Combustion]. Use an industrial washer whose cleaning chemistry leaves no residues that interfere with nitriding (chlorinated residues, silicones) [PRACTICE — confirm with furnace supplier].
 - **Fixtures.** Heat-resistant alloy baskets and fixtures that allow gas flow to every surface. Nitriding embrittles fixtures over time, so they must be inspected [PRACTICE].
-- **Masking.** In gas nitriding, masking requires plating (e.g. a plated stop-off); in ion nitriding it is mechanical [LIT: Surface Combustion].
+- **Masking.** In gas nitriding, masking requires plating (e.g. a plated stop-off); in ion nitriding it is mechanical [SUPPLIER: Surface Combustion].
 
 ### 11.4.6 Utilities
 
-Electric or gas heating per the furnace design; cooling water for quench or retort cooling; compressed air; nitrogen (bulk or generator — an "NX nitrogen atmosphere generator" is listed as companion equipment [LIT: Surface Combustion]); anhydrous ammonia storage; electrical supply for the analyzers and controls.
+Electric or gas heating per the furnace design; cooling water for quench or retort cooling; compressed air; nitrogen (bulk or generator — an "NX nitrogen atmosphere generator" is listed as companion equipment [SUPPLIER: Surface Combustion]); anhydrous ammonia storage; electrical supply for the analyzers and controls.
 
 ## 11.5 Process Cycle — Step by Step
 
-The generic cycle has five stages [LIT: Surface Combustion]:
+The generic cycle has five stages [SUPPLIER: Surface Combustion]:
 
 1. **Pre-oxidize / pre-heat.**
 2. **Purge in with nitrogen.**
@@ -205,15 +207,15 @@ The generic cycle has five stages [LIT: Surface Combustion]:
 
 | Step | Action | Purpose / control | Source |
 |---|---|---|---|
-| 0. Pre-requisites | Parts hardened and tempered; stress-relieved below FNC temperature; contract requirements known | Avoid distortion and core softening | [LIT: Surface Combustion]; [SPEC: MIL-DTL-13924F §3.2.1, §3.3] |
+| 0. Pre-requisites | Parts hardened and tempered; stress-relieved below FNC temperature; contract requirements known | Avoid distortion and core softening | [SUPPLIER: Surface Combustion]; [SPEC: MIL-DTL-13924F §3.2.1, §3.3] |
 | 1. Clean | Thorough cleaning; water-break where applicable | Uniform nitriding; MIL §3.2 | [LIT]; [SPEC] |
-| 1a. Optional activation | Pre-oxidize (N₂O or H₂O), shot blast, machine, phosphate coat or acid etch | Activates surfaces that resist nitriding | [LIT: Surface Combustion] |
+| 1a. Optional activation | Pre-oxidize (N₂O or H₂O), shot blast, machine, phosphate coat or acid etch | Activates surfaces that resist nitriding | [SUPPLIER: Surface Combustion] |
 | 2. Load | Fixtures allowing gas access; load thermocouples per pyrometry plan | Uniform temperature and gas exposure | [LIT: Seco/Warwick]; AMS2750 |
-| 3. Pre-heat / pre-oxidize | In air or oxidizing gas, as per recipe | Clean and activate surface | [LIT: Surface Combustion] |
-| 4. Purge in | Nitrogen purge of air before flammable process gases | Safety — no flammable mixture | [LIT: Surface Combustion] |
+| 3. Pre-heat / pre-oxidize | In air or oxidizing gas, as per recipe | Clean and activate surface | [SUPPLIER: Surface Combustion] |
+| 4. Purge in | Nitrogen purge of air before flammable process gases | Safety — no flammable mixture | [SUPPLIER: Surface Combustion] |
 | 5. Nitrocarburize | Temperature typically in 540–590 °C range [LIT: Somers]; K_N and K_C controlled to recipe; time per required layer | Compound layer and diffusion zone | [LIT]; [SPEC: AMS2759/12 scope] |
-| 6. Purge out / cool | Nitrogen purge of process gases; cool per recipe | Safety; layer stability | [LIT: Surface Combustion] |
-| 7. Post-oxidize | Oxidizing gas (air, steam, N₂O) at recipe temperature and time | Black oxide on compound layer; corrosion resistance | [LIT: Surface Combustion; *Metals* 2019; 16MnCr5 study] |
+| 6. Purge out / cool | Nitrogen purge of process gases; cool per recipe | Safety; layer stability | [SUPPLIER: Surface Combustion] |
+| 7. Post-oxidize | Oxidizing gas (air, steam, N₂O) at recipe temperature and time | Black oxide on compound layer; corrosion resistance | [SUPPLIER: Surface Combustion; *Metals* 2019; 16MnCr5 study] |
 | 8. Cool and unload | Below safe handling temperature; purged atmosphere | Safety | [PRACTICE] |
 | 9. Post-treatment | Oil or wax impregnation; preservative per end item | Corrosion protection | [SPEC: MIL-DTL-13924F §3.11] |
 | 10. HE relief | If ≥ 39 HRC per MIL §3.10 | Spec requirement | [SPEC] — see 11.8 note |
@@ -223,8 +225,8 @@ The generic cycle has five stages [LIT: Surface Combustion]:
 
 - One study nitrocarburized low-carbon steel at 560 °C, then oxidized it in air or steam [LIT: *Metals* 2019].
 - A study on 16MnCr5 introduced nitrous oxide with ammonia, which cut nitriding time from 3 to 2 h. Raising the nitrocarburizing temperature from 550 to 580 °C cut that phase from 4 to 3 h. Post-oxidation was lengthened from 3 to 4 h to thicken the oxide and improve corrosion resistance [LIT: core.ac.uk 53526477].
-- Pit-furnace cycles of about 590–610 °C appear in one supplier's time-temperature chart [LIT: Surface Combustion].
-- BIQ cycles are 3–4 h [LIT: Surface Combustion].
+- Pit-furnace cycles of about 590–610 °C appear in one supplier's time-temperature chart [SUPPLIER: Surface Combustion].
+- BIQ cycles are 3–4 h [SUPPLIER: Surface Combustion].
 
 [FIG-11-02] Class 5 cycle chart: temperature (y) and gas atmosphere bands (x = time). Segments: pre-heat/pre-oxidize in air (~350–450 °C, label "per recipe"); N₂ purge; ramp to nitrocarburizing temperature (~570 °C) with NH₃ + carrier, K_N set-point band shown on a secondary axis; N₂ purge out; post-oxidation (air/steam/N₂O) at recipe temperature; cool under N₂; unload.
 <small>AI prompt: "Heat-treatment cycle chart with two stacked panels. Top: temperature °C vs time, segments labelled 'pre-heat / pre-oxidize (per recipe)', 'N2 purge', 'nitrocarburize ~570 °C', 'N2 purge out', 'post-oxidize', 'cool under N2', 'unload'. Bottom: coloured horizontal bands showing atmosphere in each segment: 'air', 'N2', 'NH3 + carrier (KN, KC controlled)', 'N2', 'air / steam / N2O', 'N2'. Secondary small line showing 'KN set-point band' during nitrocarburizing. Clean scientific chart style, white background, sans-serif."</small>
@@ -303,9 +305,9 @@ Key elements, from supplier summaries of AMS2750 (the current revision must be r
 
 | Test | What it measures | Notes | Source |
 |---|---|---|---|
-| Metallography (cross-section, etched) | Compound-layer thickness and microstructure; porous-zone extent; oxide layer | Literature examines at 200× and 500× | [LIT: Surface Combustion] |
+| Metallography (cross-section, etched) | Compound-layer thickness and microstructure; porous-zone extent; oxide layer | Literature examines at 200× and 500× | [SUPPLIER: Surface Combustion] |
 | Microhardness profile (HV) | Hardness vs depth; diffusion depth | Method and depth criterion per spec/drawing | [PRACTICE — per AMS2759/12 or drawing] |
-| Surface hardness | Hardness of white layer | One source reports ≈ HV 500 for carbon steel; another (different process) 960 HV at the surface | [LIT: Surface Combustion; US Patent 4,793,871] |
+| Surface hardness | Hardness of white layer | One source reports ≈ HV 500 for carbon steel; another (different process) 960 HV at the surface | [SUPPLIER: Surface Combustion; US Patent 4,793,871] |
 | Phase identification (XRD) | ε vs γ′ in compound layer | If specified | [PRACTICE] |
 | Corrosion test (e.g. ASTM B117) | Corrosion resistance of the system | Only if specified; hours per drawing | [PRACTICE] |
 | Dimensional check | Growth/distortion | On qualification and per sampling plan | [PRACTICE — E9] |
@@ -313,7 +315,7 @@ Key elements, from supplier summaries of AMS2750 (the current revision must be r
 
 **Example layer data from the literature** (for orientation only):
 
-- Carbon steel compound layer 12.7 µm, typically 13–18 µm; ductile iron about 15 µm [LIT: Surface Combustion].
+- Carbon steel compound layer 12.7 µm, typically 13–18 µm; ductile iron about 15 µm [SUPPLIER: Surface Combustion].
 - A patented gas nitrocarburizing process at about 610 °C reported a non-porous compound layer 18 µm deep with 960 HV surface hardness [LIT: US Patent 4,793,871].
 
 ### 11.9.3 Test coupons
@@ -328,13 +330,13 @@ Salt-bath nitrocarburizing and QPQ are covered in full in **Chapter 11B**. The t
 
 | Aspect | Gas FNC + post-oxidation | Salt bath (Tenifer/Tufftride, QPQ; Melonite) | Plasma (ion) |
 |---|---|---|---|
-| Medium | NH₃ + carrier gases; oxidizing gas | Molten cyanate-based salt; oxidizing salt bath (AB1) [LIT: Härtecenter; dlib.si] | N₂ + H₂ (+ CH₄) glow discharge [LIT: Surface Combustion] |
-| Temperature | ≈ 540–590 °C [LIT: Somers] | ≈ 580 °C nitrocarburizing; bath should not drop below 540 °C; preheat in air 350–400 °C; oxidizing bath 350–400 °C [LIT: Tufftride/Tenifer process slides; dlib.si; Härtecenter] | Similar range [PRACTICE] |
+| Medium | NH₃ + carrier gases; oxidizing gas | Molten cyanate-based salt; oxidizing salt bath (AB1) [SUPPLIER: Härtecenter; dlib.si] | N₂ + H₂ (+ CH₄) glow discharge [SUPPLIER: Surface Combustion] |
+| Temperature | ≈ 540–590 °C [LIT: Somers] | ≈ 580 °C nitrocarburizing; bath should not drop below 540 °C; preheat in air 350–400 °C; oxidizing bath 350–400 °C [SUPPLIER: TF-GR slides; Härtecenter]; [LIT: dlib.si] | Similar range [PRACTICE] |
 | Post-oxidation | Gas (air, steam, N₂O) | Oxidizing salt quench; QPQ = nitrocarburize, polish, re-oxidize 20–30 min, oil dip [LIT: Wikipedia QPQ — secondary] | Gas, in some systems |
 | Oxide | Thin; phase to confirm [E8] | ≈ 3–4 µm iron oxide reported for QPQ [LIT: Wikipedia — secondary] | — |
-| Corrosion claims | Improved [LIT] | Up to 1,000 h salt spray, with polishing and impregnation [LIT: trade article, ProQuest — supplier-affiliated] | — |
-| Compound layer | Dual-phase ε/γ′ possible | ε, γ′ or mixed [LIT: HEF Durferrit] | Mono-phase white layer possible; can be up to 10 % faster [LIT: Surface Combustion] |
-| Masking | Plating | — | Simple mechanical [LIT: Surface Combustion] |
+| Corrosion claims | Improved [LIT] | Up to 1,000 h salt spray, with polishing and impregnation [SUPPLIER: trade article, ProQuest — supplier-affiliated] | — |
+| Compound layer | Dual-phase ε/γ′ possible | ε, γ′ or mixed [SUPPLIER: HEF Durferrit] | Mono-phase white layer possible; can be up to 10 % faster [SUPPLIER: Surface Combustion] |
+| Masking | Plating | — | Simple mechanical [SUPPLIER: Surface Combustion] |
 | Main hazards | NH₃, H₂, CO, N₂O; flammable atmospheres | Molten salts; cyanate/cyanide chemistry; dry parts only | High voltage; vacuum |
 | Fit with this handbook | **Chapter 11A** | **Chapter 11B** | Comparison only |
 
@@ -346,14 +348,14 @@ The sources reviewed give limited troubleshooting data for gas FNC. The table be
 
 | Symptom | Possible cause | Action | Source |
 |---|---|---|---|
-| Thin or absent compound layer | K_N too low; passive surface (alloyed/stainless); poor cleaning | Check analyzers and K_N control; activation (pre-oxidation, etch); cleaning | [LIT: Somers; Surface Combustion] |
+| Thin or absent compound layer | K_N too low; passive surface (alloyed/stainless); poor cleaning | Check analyzers and K_N control; activation (pre-oxidation, etch); cleaning | [LIT: Somers]; [SUPPLIER: Surface Combustion] |
 | Excessive compound layer / porosity | K_N too high; time too long | Lower K_N set-point; shorten time; AMS2759/12 limits | [LIT: US Patent 10,570,496; AMS2759/12C scope] |
 | Non-uniform layer across load | Poor gas circulation; temperature non-uniformity; dense loading | Fan; loading plan; TUS | [LIT: Seco/Warwick]; [SPEC: AMS2750] |
-| Spalling of white layer | Dual-phase layer (gas nitriding) | Grinding may be required; consider process with mono-phase layer | [LIT: Surface Combustion] |
+| Spalling of white layer | Dual-phase layer (gas nitriding) | Grinding may be required; consider process with mono-phase layer | [SUPPLIER: Surface Combustion] |
 | Core hardness loss | Process temperature above tempering temperature | Material/temper review before processing | [SPEC: MIL-DTL-13924F §3.3] |
 | Poor or patchy black | Post-oxidation conditions; surface contamination | Review post-ox gas, temperature, time | [UNVERIFIED — E25] |
 | Oxalic acid test fails | Oxide too thin/defective | Review post-oxidation | [SPEC: §3.8]; [UNVERIFIED] |
-| Distortion / growth out of tolerance | Residual stress; layer growth | Stress relief below process temperature; allowance in machining | [LIT: Surface Combustion]; [UNVERIFIED — E9] |
+| Distortion / growth out of tolerance | Residual stress; layer growth | Stress relief below process temperature; allowance in machining | [SUPPLIER: Surface Combustion]; [UNVERIFIED — E9] |
 
 ## 11.12 Safety
 
@@ -374,13 +376,13 @@ Israeli occupational exposure limits and storage regulations apply in Israel and
 ### 11.12.2 Other gases
 
 - **Hydrogen** forms from ammonia dissociation (2.10.2) and is flammable.
-- **Endothermic (RX) gas** contains N₂, CO and H₂. The literature lists a "lower explosive limit" temperature of 760 °C (1400 °F) for RX gas and says operation at FNC temperatures, which are below it, requires care [LIT: Surface Combustion]. The exact meaning of this figure (it is a temperature, not a concentration) must be confirmed with the furnace supplier (open question E33).
+- **Endothermic (RX) gas** contains N₂, CO and H₂. The literature lists a "lower explosive limit" temperature of 760 °C (1400 °F) for RX gas and says operation at FNC temperatures, which are below it, requires care [SUPPLIER: Surface Combustion]. The exact meaning of this figure (it is a temperature, not a concentration) must be confirmed with the furnace supplier (open question E33).
 - **Carbon monoxide** (RX, CO carriers) is toxic.
 - **Nitrous oxide** (N₂O) is an oxidizer.
 
 ### 11.12.3 Engineering controls
 
-[LIT: Surface Combustion; UPC/Nitrex; PRACTICE]
+[SUPPLIER: Surface Combustion; UPC/Nitrex; PRACTICE]
 
 - Nitrogen purge in and purge out of every cycle, plus an emergency N₂ flow line.
 - Effluent burner, incinerator or neutralizer, with flame supervision.
@@ -412,4 +414,4 @@ Israeli occupational exposure limits and storage regulations apply in Israel and
 - *Metals* (Feb 2019), oxi-nitrocarburized low-carbon steel; 16MnCr5 oxy-nitrocarburizing study (2015).
 - US Patents 4,793,871; 6,024,893; 10,570,496.
 - NIOSH Pocket Guide to Chemical Hazards — Ammonia; NIOSH IDLH documentation; OSHA chemical data.
-- Salt-bath references: Tufftride/Tenifer process slides (University of Zagreb host); Härtecenter (Tenifer TF1/Q/QP/QPQ); Cajner et al., *Materiali in Tehnologije* 37 (2003); HEF Durferrit QPQ brochure; Wikipedia articles on QPQ and ferritic nitrocarburizing (secondary); ProQuest trade article on CLIN processes.
+- Salt-bath references: Tufftride/Tenifer licensor slides, TF-GR series (SRC-TFGR; hosted by University of Zagreb; owner, date and page numbers to be identified — E44); Härtecenter (Tenifer TF1/Q/QP/QPQ); Cajner et al., *Materiali in Tehnologije* 37 (2003); HEF Durferrit QPQ brochure; Wikipedia articles on QPQ and ferritic nitrocarburizing (secondary); ProQuest trade article on CLIN processes.

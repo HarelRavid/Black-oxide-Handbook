@@ -18,7 +18,7 @@ Iron occurs in three oxidation states that matter here:
 
 Every blackening process in this handbook oxidizes the steel surface (Fe⁰) to iron in the +2 and +3 states, and tries to stop at a particular **mixture** of the two: magnetite. The one exception is cold blackening, which deposits a copper compound instead (2.7).
 
-**Conversion coating vs. deposited coating.** In a conversion coating the metal of the part becomes part of the coating: iron atoms leave the metal lattice and end up in the oxide. In a deposited coating (plating, paint, cold black) the coating material comes from the solution or the spray. This is the root of black oxide's negligible dimensional change: the oxide grows partly into the original surface and partly above it (FIG-01-01).
+**Conversion coating vs. deposited coating.** In a conversion coating the metal of the part becomes part of the coating: iron atoms leave the metal lattice and end up in the oxide. In a deposited coating (plating, paint, cold black) the coating material comes from the solution or the spray. This is the root of black oxide's small dimensional change: the oxide grows partly into the original surface (metal consumed) and partly above it (outward growth), so the net change is small but not zero (FIG-01-01, 2.11).
 
 **Nomenclature that must not be confused.** The trade uses similar-sounding names for different chemical species:
 
@@ -40,7 +40,7 @@ Three iron oxides matter. Their properties explain both the target finish and th
 
 | Oxide | Formula | Iron states | Colour | Role |
 |---|---|---|---|---|
-| Wüstite | Fe₁₋ₓO (ideally FeO) | Fe(II) only; typically iron-deficient [LIT: Fe–O review, arXiv 2205.08212] | Black | Forms on steel only at high temperature (2.3); not a target in this handbook |
+| Wüstite | Fe₁₋ₓO (ideal formula FeO) | The ideal FeO is all Fe(II). Real wüstite is iron-deficient: the vacancies are charge-compensated by some Fe(III), so it contains both Fe(II) and Fe(III); the proportion depends on x [LIT: Max-Planck-Institut für Eisenforschung, Fe₁₋ₓO defect-structure project; arXiv 2205.08212] | Black | Forms on steel only at high temperature (2.3); not a target in this handbook |
 | Magnetite | Fe₃O₄ = FeO·Fe₂O₃ | One Fe(II) and two Fe(III) per formula unit [LIT: arXiv 2205.08212] | Black | **Target oxide** of hot, mid-temperature and steam blackening, and of post-oxidation |
 | Hematite | α-Fe₂O₃ | Fe(III) only | Red to red-brown | **Defect**: red smut, red cast |
 
@@ -48,10 +48,10 @@ Magnetite forms the black finish that every specification asks for. The colour r
 
 Over-oxidation to red Fe₂O₃ has been linked to lower corrosion resistance of the coating, together with porosity [LIT: secondary study cited in research report — primary to be retrieved]. That is consistent with the specifications treating red as a quality defect and not only a cosmetic one.
 
-> ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** Teach operators to read colour as chemistry. Black means the bath made magnetite. Red-brown means something pushed the surface to Fe(III): the bath dropped below its boil, the part dried in air between tanks, or local overheating occurred. Green usually means the bath is too cold [SUPPLIER: Hubbard-Hall], although one supplier attributes red **or green** work to a bath that is too hot [SUPPLIER: Du-Lite] (see TAB-06-03); brown-green with specks means the part was not clean. Chapter 6 turns this into a troubleshooting matrix; the chemistry here is why it works.
+> ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** Teach operators to use colour as a **diagnostic clue, not an identification**. On a hot black oxide line, a uniform black is consistent with magnetite, but other things also look black — copper selenide from a cold-black solution (2.7), oxide–sulfide films from some stainless baths (Ch 8), thin interference films — and a black part can still fail the oxalic, adhesion or corrosion tests. Colour never proves the phase, the thickness or compliance; the specification's tests do, and phase identification (e.g., XRD) is used only where a requirement justifies it. With that caveat, colour points to likely causes: red-brown suggests something pushed the surface to Fe(III) — the bath dropped below its boil, the part dried in air between tanks, or local overheating occurred. Green usually means the bath is too cold [SUPPLIER: Hubbard-Hall], although one supplier attributes red **or green** work to a bath that is too hot [SUPPLIER: Du-Lite] (see TAB-06-03); brown-green with specks means the part was not clean. Chapter 6 turns this into a troubleshooting matrix; the chemistry here is why it works.
 
-[FIG-02-01] The three iron oxides. Three coloured swatches (black wüstite, black magnetite, red-brown hematite) with formula, Fe(II)/Fe(III) ratio bar under each, and a "target" tick on magnetite and a "defect" cross on hematite.
-<small>AI prompt: "Clean scientific infographic, three vertical cards side by side on white background. Card 1: 'Wüstite FeO', black swatch, bar showing 100% Fe(II). Card 2: 'Magnetite Fe3O4', black swatch, bar 1/3 Fe(II) 2/3 Fe(III), green tick labelled 'Target'. Card 3: 'Hematite Fe2O3', red-brown swatch, bar 100% Fe(III), red cross labelled 'Defect: red smut'. Flat design, sans-serif labels, no decorative elements."</small>
+[FIG-02-01] The three iron oxides. Three cards (wüstite, magnetite, hematite) with formula and oxidation state of iron. Wüstite card: "ideal FeO = Fe(II); real Fe₁₋ₓO also contains some Fe(III) (vacancies)" — no fixed percentage bar. Magnetite: 1 Fe(II) : 2 Fe(III), "target" tick. Hematite: all Fe(III), "red defect" cross.
+<small>AI prompt: "Clean scientific infographic, three vertical cards side by side on white background. Card 1: 'Wüstite Fe1-xO (ideal FeO)', black swatch, text 'ideal: Fe(II); real: Fe(II) + some Fe(III), iron-deficient' with a hatched, unlabelled bar (no percentage). Card 2: 'Magnetite Fe3O4', black swatch, bar 1/3 Fe(II) 2/3 Fe(III), green tick labelled 'Target'. Card 3: 'Hematite Fe2O3', red-brown swatch, bar 100% Fe(III), red cross labelled 'Defect: red smut'. Footer: 'Colour alone does not identify the phase'. Flat design, sans-serif labels."</small>
 
 ## 2.3 The Fe–O System: What Forms at What Temperature
 
@@ -79,7 +79,7 @@ A hot black oxide bath is a very concentrated aqueous solution of sodium hydroxi
 - Patent literature describes the caustic black process as using sodium hydroxide, sodium nitrate and sodium nitrite at about pH 14 and 141–152 °C (285–305 °F), with exposures of about 10–30 min [LIT: US Patent 6,899,769, background].
 - A commercial salt is typically dissolved at very high concentration — supplier make-ups of about 660 g/L [SUPPLIER: Martech, Blackon-S], and a laboratory study used a commercial salt at 1 kg per litre of water [LIT: *Surfaces* 2019, 2(2), 216–228].
 
-The concentration is so high that the bath boils far above 100 °C. **The boiling point is a direct measure of concentration**: adding water lowers it, and evaporation or salt additions raise it. This is why hot black baths are controlled by boiling point rather than by thermostat alone (Chapter 6) [SUPPLIER: Hubbard-Hall; Du-Lite].
+The concentration is so high that the bath boils far above 100 °C. **For a given chemistry, the boiling point tracks the total concentration**: adding water lowers it, and evaporation or salt additions raise it. This is why the suppliers control hot black baths by boiling point rather than by thermostat alone (Chapter 6) [SUPPLIER: Hubbard-Hall; Du-Lite]. It is an operational indicator calibrated for one product, not a full analysis: a single temperature cannot separate caustic, oxidizer, carbonate and dissolved iron, and it shifts with atmospheric pressure. Bath analysis is therefore still needed (6.4.3).
 
 ### 2.4.2 The mechanism
 
@@ -128,7 +128,7 @@ A laboratory study of NaOH–NaNO₃ baths reported a **dual growth mechanism** 
 | Science | What it means on the line |
 |---|---|
 | Magnetite forms fast only well above 100 °C | The bath must be at a **rolling boil** during processing; a bath that drops below its boil under load produces red, loose films [SUPPLIER: Hubbard-Hall white paper] |
-| Boiling point tracks concentration | Control water and salt balance by boiling point, not heater output |
+| Boiling point tracks total concentration (for one chemistry) | Control water and salt balance by boiling point, not heater output; analyse the bath for what boiling point cannot show |
 | Over-oxidation gives Fe(III) | Avoid air-drying of parts between tanks; transfer fast; rinse immediately |
 | Iron dissolves (2.3) | Dissolved and colloidal iron accumulate → sludge; skim and desludge |
 | NH₃ is produced | Exhaust ventilation over the tank |
@@ -253,7 +253,7 @@ This section gives the scientific basis for Chapter 11. Gas nitrocarburizing is 
 - Classical gas nitriding is performed at 480–530 °C for 20–80 h [LIT: Somers, "Nitriding and Nitrocarburizing: Status and Future Challenges", DTU].
 - Nitrocarburizing is performed at 540–590 °C. Its main objective is a **compound layer** with good wear and tribological performance [LIT: Somers, DTU].
 
-The nitrocarburizing range overlaps two boundaries discussed in this chapter: about 570 °C, above which wüstite is stable in the Fe–O system (2.3), and 592 °C, the temperature below which the ε nitride phase appears in the Lehrer diagram (2.10.3) [LIT: Somers, DTU]. They are also near or above the tempering temperatures of many hardened steels, which matters for material selection (Chapter 11).
+The nitrocarburizing range lies close to two temperatures discussed in this chapter: about 570 °C, above which wüstite is stable in the **Fe–O** system (2.3), and 592 °C, which appears in the **Fe–N** (Lehrer) diagram as the upper limit of the regime in which ε forms at nitrogen contents beyond those that stabilize γ′ (2.10.3) [LIT: Somers, DTU, p. 2–3]. Both are boundaries in binary model systems for pure iron. Neither is a universal process limit for an alloy steel, and neither by itself says what happens in the nitrogen- and carbon-enriched surface of a real part. They are also near or above the tempering temperatures of many hardened steels, which matters for material selection (Chapter 11).
 
 ### 2.10.2 Ammonia dissociation and nitrogen uptake
 
@@ -273,22 +273,27 @@ The nitrogen "pressure" that the atmosphere imposes on the steel surface is desc
 
 where p(NH₃) and p(H₂) are the partial pressures of ammonia and hydrogen [LIT: *Metall. Mater. Trans. B* 2020, s11663-020-02029-x; Japanese patent family US 10,570,496]. K_N has units of bar⁻¹ᐟ² (or atm⁻¹ᐟ²). The analogous **carburizing potential**, K_C, describes the carbon activity imposed by the carbon-bearing gases [LIT: Somers, DTU].
 
-At a given temperature, K_N determines the nitrogen activity at the surface and therefore which iron nitride forms. The phase stability of iron nitrides as a function of temperature and nitriding potential is shown in the **Lehrer diagram**, first established experimentally around 1930 for pure iron [LIT: Somers, DTU; gas-nitriding literature]. Its main features are [LIT: Somers, DTU]:
+At a given temperature, K_N determines the nitrogen activity at the surface and therefore which iron nitride forms. For the **binary Fe–N system** (pure iron, nitrogen only), the phase stability of iron nitrides as a function of temperature and nitriding potential is shown in the **Lehrer diagram**, first established experimentally around 1930 [LIT: Somers, DTU, Fig. 1]. Its main features, for Fe–N [LIT: Somers, DTU, p. 2–3]:
 
 - At low K_N, nitrogen dissolves in ferrite (α-Fe); no compound layer forms.
 - At intermediate K_N, γ′-Fe₄N₁₋ₓ is stable. It has a narrow composition range, but forms over a broad range of gas compositions.
-- At higher K_N, ε-Fe₂(N,C)₁₋z is stable, at temperatures below 592 °C.
+- For temperatures below 592 °C, ε-Fe₂N₁₋z is first stabilized at nitrogen contents beyond those needed to stabilize γ′. This does not mean that ε disappears above 592 °C; above that temperature the sequence of phases with increasing nitrogen is different (nitrogen austenite enters the diagram), and that region is outside the scope of this handbook.
+
+**Applicability.** The Lehrer diagram is drawn for pure iron and nitrogen only. Nitrocarburizing adds carbon, so the relevant system is Fe–N–C, in which ε can dissolve carbon (written ε-Fe₂(N,C)₁₋z) and cementite can appear; Somers presents Fe–N–C sections separately from the Lehrer diagram [LIT: Somers, DTU, p. 3–4]. Alloying elements shift all boundaries further. The diagram is used here to explain why K_N must be controlled, not to read operating limits for a steel.
 
 A higher K_N gives a thicker compound layer; for this reason practical processes set an upper limit on K_N [LIT: US Patent 10,570,496]. AMS2759/10 links nitriding-potential values to classes of white layer, and AMS2759/12 covers gaseous nitrocarburizing under automatic control of both potentials [SPEC: AMS2759/10 and /12 scopes, as reported]. Controlling the atmosphere is therefore not a quality refinement. It is the only way to get a defined layer.
 
-[FIG-02-05] Lehrer diagram (schematic). Temperature (y-axis, 450–650 °C) vs. nitriding potential K_N (x-axis, log scale). Fields: α-Fe (ferrite + dissolved N), γ′-Fe₄N, ε-Fe₂₋₃N; boundary at 592 °C marked. Overlay a band for "nitrocarburizing 540–590 °C".
-<small>AI prompt: "Schematic Lehrer diagram for iron nitriding, x-axis 'nitriding potential KN (bar^-1/2), log scale', y-axis 'temperature °C' from 450 to 650. Three regions left to right: 'α-Fe (N in solution)', 'γ′-Fe4N', 'ε-Fe2-3(N,C)'. Dashed horizontal line at 592 °C. Translucent horizontal band 540–590 °C labelled 'Nitrocarburizing'. Clean vector scientific plot, white background, sans-serif, label 'schematic, after Lehrer (1930)'."</small>
+[FIG-02-05] Lehrer diagram — **to be redrawn from the published diagram** (route C, code-drawn from digitized boundaries of a citable source, with permission), not drawn freehand or by an image model. Must state "Fe–N system, pure iron" in the title, show α, γ′ and ε fields and the 592 °C feature as in the source, and carry the note "Nitrocarburizing (Fe–N–C) and alloy steels differ — see text". Hold until a metallurgist has approved the figure and wording (E45).
+<small>No AI prompt — quantitative scientific diagram; produce from source data only.</small>
 
 ### 2.10.4 The compound layer and diffusion zone
 
 A nitrocarburized surface has two zones [LIT: Somers, DTU]:
 
-1. **Compound layer ("white layer")** at the surface. It consists of γ′-Fe₄N₁₋ₓ and/or ε-Fe₂(N,C)₁₋z. Typically γ′ forms first at the surface, ε then nucleates on top, and the ε/γ′ bilayer grows parabolically with time.
+1. **Compound layer ("white layer")** at the surface. It consists of γ′-Fe₄N₁₋ₓ and/or ε-Fe₂(N,C)₁₋z, and in nitrocarburizing it may contain cementite. How it develops depends on the process and the substrate [LIT: Somers, DTU, p. 3–4]:
+   - **Nitriding of pure iron (Fe–N):** γ′ is the first phase at the surface; ε can then nucleate on top, and the ε/γ′ bilayer grows parabolically with time.
+   - **Nitrocarburizing of pure iron (Fe–N–C):** the first phase at the surface is **cementite** (θ-Fe₃C), because ferrite dissolves less carbon than nitrogen; nucleation of γ′ is suppressed. ε appears later — promoted by a high nitriding potential, retarded by a high carburizing activity — and becomes dominant on prolonged treatment, while cementite can disappear if the carburizing potential is low enough. ε has not been observed to nucleate as the first phase.
+   - **Alloy steels:** the sequence also depends on the steel's carbon and alloy content. The two examples above are for pure iron and are not a universal rule. The outcome depends on **both** K_N and K_C, not on K_N alone.
 2. **Diffusion zone** beneath it: nitrogen in solid solution in ferrite, and/or a dispersion of alloying-element nitrides (Cr, Al, Mo, V, Ti). Its growth is controlled by nitrogen diffusion in ferrite. The precipitates raise hardness, and the misfit with the matrix produces compressive residual stress, which improves fatigue performance.
 
 **Porosity.** Iron nitrides are metastable relative to iron and N₂ gas at 1 bar. During prolonged treatment, N₂ forms inside the compound layer, first near the surface at grain boundaries where the nitrogen content is highest. The pores coalesce into channels open to the atmosphere. Carbon can then be taken up along these channels [LIT: Somers, DTU]. AMS2759/12 refers to a continuous compound zone "with controlled extent of porosity" [SPEC: AMS2759/12C scope]. Porosity is therefore a controlled characteristic, not simply a defect.
@@ -299,8 +304,8 @@ After nitrocarburizing, the surface is oxidized in a separate stage, using air, 
 
 The post-oxidation stage is chemically the same family as steam blackening (2.8.1): a controlled gas-phase oxidation aimed at magnetite. The difference is the substrate: the oxide grows on a porous iron nitride/carbonitride layer rather than on ferrite, and the pores of the compound layer can take up the oxide and later the preservative.
 
-[FIG-02-06] Cross-section of a nitrocarburized and post-oxidized surface. From the top: thin black oxide layer; porous ε/γ′ compound layer with pore channels near the surface; diffusion zone with fine nitride precipitates fading into the core; core microstructure. Annotate each zone with its phases.
-<small>AI prompt: "Metallographic-style cross-section illustration, layered from top to bottom: very thin black band labelled 'post-oxidation oxide (Fe3O4)'; white band with small dark pores in its upper part labelled 'compound layer ε-Fe2-3(N,C) / γ′-Fe4N, porous zone'; grey graded zone with tiny dark dots fading downward labelled 'diffusion zone (N in ferrite + alloy nitrides)'; plain grey bottom labelled 'core'. Scale bar placeholder 'µm'. Clean technical illustration, white background, sans-serif labels."</small>
+[FIG-02-06] Cross-section of a nitrocarburized and post-oxidized surface — **explanatory schematic, not a micrograph**. From the top: thin dark oxide layer; compound layer (labelled "ε and/or γ′, possibly cementite — depends on steel and process") with pore channels near the surface; diffusion zone with fine nitride precipitates fading into the core; core microstructure. No layer order inside the compound layer is drawn, and no thickness values. A real micrograph from qualification, when available, is shown beside it as evidence.
+<small>AI prompt: "Metallographic-style cross-section illustration, layered from top to bottom: very thin black band labelled 'post-oxidation oxide'; white band with small dark pores in its upper part labelled 'compound layer (ε and/or γ′; composition depends on steel and process), porous zone'; grey graded zone with tiny dark dots fading downward labelled 'diffusion zone (N in ferrite + alloy nitrides)'; plain grey bottom labelled 'core'. Scale bar placeholder 'µm'. Clean technical illustration, white background, sans-serif labels."</small>
 
 ## 2.11 Coating Structure: Thickness, Porosity, Dimensions, Optics
 
@@ -312,9 +317,11 @@ The post-oxidation stage is chemically the same family as steam blackening (2.8.
 
 No specification reviewed sets a thickness requirement. DIN 50938 is the only one with a coating-mass (mass per unit area) test [SPEC: DIN 50938, as reported].
 
+Four quantities are easily confused: **layer thickness** (µm), **mass per unit area** (g/m²), **substrate metal consumed**, and **net dimensional change** of the part. They are related, but converting one to another needs assumptions about the oxide's density, composition and porosity, and about how much of the layer grew inward. The figures above are thicknesses reported by their sources under their own conditions.
+
 **Smoothness.** A chemically blackened surface measured in one study was relatively smooth, with Ra = 12 ± 1 nm on the tested specimens [LIT: *Surfaces* 2019]. The coating follows the original surface texture rather than levelling it. That is why AMS2485 expects polished surfaces to be lustrous black and other surfaces black or dark grey [SPEC: AMS2485, as reported].
 
-**Dimensions.** Because the oxide is thin and grows partly into the original surface, MIL-DTL-13924F expects no appreciable dimensional change and applies drawing dimensions after coating [SPEC: MIL-DTL-13924F §6.3.1]. This is not true of Class 5. Nitrocarburizing forms a compound layer of new phases, and the effect on dimensions must be established for the specific part and process (Chapter 11) [UNVERIFIED — quantitative data to be sourced].
+**Dimensions.** Because the oxide is thin and grows partly into the original surface, MIL-DTL-13924F says the coatings "should produce no appreciable dimensional change" and applies drawing dimensions after coating [SPEC: MIL-DTL-13924F §6.3.1 *(text-verified)*]. "No appreciable" is guidance, not a guarantee of zero change; for critical fits, check dimensions before and after on qualification parts (14.3.8). This is not true of Class 5. Nitrocarburizing forms a compound layer of new phases, and the effect on dimensions must be established for the specific part and process (Chapter 11) [UNVERIFIED — quantitative data to be sourced].
 
 **Porosity.** The oxide is porous, and this is useful: the pores are the reservoir for the supplementary oil or wax (2.12).
 
@@ -371,7 +378,7 @@ The difference matters:
 
 - Every blackening process except cold blackening aims to produce magnetite, Fe₃O₄, a mixed Fe(II)/Fe(III) oxide. Red defects are over-oxidized Fe(III), mainly hematite.
 - Wüstite becomes stable above about 570 °C; magnetite is the target below it.
-- Hot black baths work because magnetite formation (Schikorr reaction) is fast only well above 100 °C. The boiling point measures bath concentration. Ammonia is a by-product.
+- Hot black baths work because magnetite formation (Schikorr reaction) is fast only well above 100 °C. The boiling point indicates total bath concentration for a given chemistry, but not its composition. Ammonia is a by-product.
 - Stainless steels need special chemistries because of their passive film; Class 4 produces an oxide–sulfide coating.
 - Cold blackening deposits copper selenide. It is not an oxide.
 - Steam blackening forms magnetite and hydrogen; heat bluing colours are interference effects of very thin films.

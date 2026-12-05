@@ -1,5 +1,7 @@
 # Chapter 7 — Mid-Temperature Black Oxide
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 Mid-temperature black oxide systems operate below the boiling point of a conventional hot black bath: about 93–99 °C (200–210 °F) according to the supplier literature reviewed [SUPPLIER: Birchwood Technologies, Tru Temp 2nd Gen]. They are offered as a safer, simpler alternative to the 141–152 °C caustic bath. This chapter covers what the sources say about them, how a line differs from a hot black line, and — most important for a defense or aerospace shop — their specification status.
 
 > ℹ **NOTE — Source base.** At the time of writing, almost all available information about mid-temperature systems comes from a single supplier's product pages and related patents. Claims are tagged [SUPPLIER] and are not repeated as fact. Before adopting such a system, obtain the full operating instructions, the SDS and independent test results (Chapter 14).
@@ -69,9 +71,22 @@ This is the critical question for a shop serving defense and aerospace customers
 
 ## 7.4 Operation, Control and Troubleshooting
 
-The reviewed sources do not give detailed operating, analysis or troubleshooting data for mid-temperature systems [SUPPLIER pages, as noted]. The supplier publishes operating instructions and an SDS on its website [SUPPLIER: Birchwood]. Those documents must be obtained and summarized here before this section can be completed (open question E19).
+**Supplier operating instructions (one product).** Birchwood's operating instructions for TRU TEMP 2nd Gen (document dated 01/2023, product numbers 611451, 611458, 611490) state [SUPPLIER: Birchwood, TRU TEMP 2nd Gen Operating Instructions, 01/2023]:
 
-Until then, apply the general disciplines of this handbook:
+| Item | Instruction |
+|---|---|
+| Bath | 50 % concentrate by volume in tap water; operate at 93–99 °C (200–210 °F) |
+| Equipment | Mild-steel tank, 25–50 mm insulation; 304 stainless immersion heater sized at 200 W per US gallon of bath; mild-steel or polypropylene racks, baskets and barrels; circulation and ventilation "desirable" |
+| Sequence | Clean (supplier cleaner, 10–20 % v/v, ≈ 66 °C, ≈ 8 min) → flowing rinse 30 s → activate (supplier activator, room temperature, 0–10 min) → flowing rinse 30 s → blacken 15–30 min → flowing rinse 30 s → rust-preventive topcoat (solvent-based dry-to-touch, or water-soluble oil at 15 % v/v, ≈ 54 °C) |
+| Control | Add clean water daily, with stirring, to restore level (DI or RO preferred). Check bath strength by **total-alkalinity titration** or the supplier's go/no-go test kit; the result sets replenishment |
+| Contamination | Keep copper, brass, zinc and aluminium out of the bath |
+| Not covered | Titration procedure, numeric control limits, replenishment quantities, analysis frequency, desludging, filtering, tank cleaning — obtain from the supplier (E47) |
+
+The same document lists conformance with MIL-DTL-13924F Class 1, AMS2485L, ASTM D769 and ISO 11408. That is the supplier's statement; for Class 1 the "boiling" requirement of MIL-DTL-13924F §3.4 still applies as discussed in 7.3, and the shop's own OQE is required.
+
+No mid-temperature task in this handbook requires the bath to boil; the maintenance plan for such a line uses the "M" rows of TAB-16-01.
+
+Beyond the supplier's instructions, apply the general disciplines of this handbook:
 
 - Pre-treatment and water-break per Chapter 5, plus the supplier's activation step.
 - Fixed, qualified times and temperatures; calibrated temperature control and recording (Chapters 4 and 16).

@@ -1,5 +1,7 @@
 # Chapter 13 — Cold (Room-Temperature) Blackening
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 Room-temperature blackening — "cold black", "cold blue" — darkens steel at ambient temperature in a few minutes, with simple equipment. It is widely used for touch-up, tooling and low-cost decorative finishing. It is **not black oxide**. The black film is a copper selenide deposit, not a conversion of the steel to magnetite (2.7). This chapter explains the chemistry and products, the procedure, the performance limits, its specification status and the selenium hazards.
 
 > ⚡ **CAUTION — COMPLIANCE NOTICE.** Room-temperature selenium–copper blackening does **not** meet:
@@ -17,7 +19,7 @@ A typical room-temperature blackening solution contains [LIT: EP 0258202 A1]:
 - an inorganic copper salt, such as copper sulfate or copper nitrate;
 - an inorganic acid, such as phosphoric, sulfuric, nitric or hydrochloric acid.
 
-Patents describe variants with organic acids (e.g. sulfamic acid) [LIT: US Patent 4,728,365]. One patent example lists, for a concentrate, 25–35 g/L SeO₂, 10–20 g/L CuSO₄·5H₂O, 5–15 g/L ammonium nitrate and 20–30 g/L sulfamic acid, diluted to 5–20 % by volume for use [LIT: Phase 2 research report, patent formulation — primary to verify].
+Patents describe variants with other acids, for example sulfamic acid (NH₂SO₃H) — an **inorganic** acid, not to be confused with the organic derivatives that IUPAC also groups under "sulfamic acids" [LIT: US Patent 4,728,365; IUPAC Gold Book, "sulfamic acids"; PubChem CID 5987]. One patent example lists, for a concentrate, 25–35 g/L SeO₂, 10–20 g/L CuSO₄·5H₂O, 5–15 g/L ammonium nitrate and 20–30 g/L sulfamic acid, diluted to 5–20 % by volume for use [LIT: Phase 2 research report, patent formulation — primary to verify].
 
 **Film formation** (2.7) [LIT: Zhongcheng, *Plating & Surface Finishing* 2003]:
 
@@ -81,7 +83,7 @@ Touch-up of scratches on black oxide parts with cold black is common practice in
 
 Key hazards:
 
-- **Hydrogen selenide.** Contact of selenium compounds with strong acids can liberate H₂Se, the most toxic selenium compound [LIT: Phase 2 research report]. Selenium is listed as incompatible with acids and strong oxidizers, among others [LIT: NIOSH Pocket Guide, selenium]. **Segregate cold-black solutions from acid tanks and acid waste.**
+- **Hydrogen selenide.** Contact of selenium compounds with strong acids can liberate H₂Se, the most toxic selenium compound [LIT: Phase 2 research report *(secondary)*]. Whether a particular product's selenium species releases H₂Se with a particular acid is a question for that product's SDS; the general warning is kept, and segregation and PPE are **not** relaxed on the basis of this note (open question E46). Selenium is listed as incompatible with acids and strong oxidizers, among others [LIT: NIOSH Pocket Guide, selenium]. **Segregate cold-black solutions from acid tanks and acid waste.**
 - **Reporting.** Selenious acid is reported to be a SARA 313 reportable substance with a reportable quantity of 10 lb (US) [LIT: Phase 2 research report — verify for Israel].
 - **Waste.** Rinse waters and spent solutions contain selenium and copper, both regulated in wastewater. Collect separately and treat or dispose of per local regulation (Chapter 15).
 - **PPE.** Gloves and eye protection; ventilation; no eating or drinking in the area; wash hands. Follow the product SDS.

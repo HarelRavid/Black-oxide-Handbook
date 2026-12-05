@@ -101,7 +101,7 @@ Table I is titled "Materials and processing procedures" and its values are label
 - **Caustic embrittlement caution (6.1):** high-strength steel at 39 HRC or more may crack spontaneously under stress during blackening.
 - **Acquisition requirements (6.2):** specification title, number and date; class; number of samples; acceptance requirements if different; HE test specimen.
 - **Dimensional change (6.3.1):** none appreciable; drawing dimensions apply after coating.
-- **Processing (6.3.2):** per MIL-HDBK-205 or as recommended by the material supplier.
+- **Processing (6.3.2):** per MIL-HDBK-205 or as recommended by the material supplier. Note that MIL-HDBK-205A (1985) is listed by DLA ASSIST as **Inactive** (inactivation notice 2013; validated 2023 — validation does not make it active again) [SPEC: ASSIST record *(metadata only)*, checked 2026-12-05]. Its process descriptions remain useful context; its safety, waste and equipment guidance must be checked separately against current SDS, supplier instructions and law.
 - **Cast/malleable irons and martensitic 400-series (6.3.3):** can be blackened in Class 4 baths but will not meet the austenitic salt-spray requirement.
 - **Class 4 effectiveness (6.3.4):** CRES of minimum composition 17Cr–7Ni.
 - **Rinsing (6.3.5):** spray plus tank rinses, or a properly operated double counter-flow rinse, may help effectiveness and water use.
@@ -138,7 +138,7 @@ Table I is titled "Materials and processing procedures" and its values are label
 
 ### 3.4.1 ISO 11408:1999
 
-*Chemical conversion coatings — Black oxide coating on iron and steel — Specification and test methods.* Current; confirmed 2015 and listed as under review [LIT: research report, BSI record]. It covers cast and wrought iron, carbon, low-alloy and stainless steel.
+*Chemical conversion coatings — Black oxide coating on iron and steel — Specification and test methods.* Current edition 1999 (Edition 1, published 1999-08); no newer technical edition. Its latest review date is **in conflict**: the external review of 2026-12-05 reports reconfirmation on 9 September 2026, while the ISO page fetched for this edition the same day reads "last reviewed and confirmed in 2021" [SPEC: ISO record *(metadata only — conflict)*]. Either way the 1999 text is current; a reconfirmation does not change requirements. It covers cast and wrought iron, carbon, low-alloy and stainless steel.
 
 | Area | ISO 11408 (summary, as reported) |
 |---|---|
@@ -152,15 +152,19 @@ Table I is titled "Materials and processing procedures" and its values are label
 
 ### 3.4.2 DIN 50938
 
-*Black oxide coatings on iron materials* — current edition 2025-06, superseding 2018-01, 2016-10, 2000-04 and earlier [LIT: DIN Media record]. Contents below are from the 2016 edition; the 2025 changes have not been reviewed (open question B10).
+*Black oxide coatings on iron materials* — current edition 2025-06, superseding 2018-01, 2016-10, 2000-04 and earlier [LIT: DIN Media record *(metadata only)*].
 
-- Limited to immersion processes; explicitly **excludes** room-temperature blackening with acidic heavy-metal solutions.
+**Scope of the 2025-06 edition (publisher's description, checked 2026-12-05):** immersion processes; **excludes** room-temperature blackening with acidic heavy-metal solutions, **fasteners** and **semi-finished products** [SPEC: DIN 50938:2025-06 *(metadata only)*]. DIN 50938 is therefore not proposed for screws, bolts, nuts or semi-finished stock; for such orders, ask the customer which specification applies — this handbook does not suggest an alternative.
+
+The bullets below summarize the **2016** edition *(secondary)*. They have not been compared with the 2025 text and must not be treated as 2025 requirements (open question B10).
+
+- Limited to immersion processes; excludes room-temperature blackening with acidic heavy-metal solutions.
 - A designation system covering process group, heat treatment and supplementary treatment (example from the 2000 edition: "DIN 50938 – Fe//A/T5", single-bath process, waxed).
 - Tests on the unsealed coating: appearance; protective value in condensation climate per DIN EN ISO 6270-2 CH; acetic acid test; oxalic acid test; **mass per unit area** by stripping.
 
-DIN 50938 is the only standard reviewed that gives a method for measuring how much coating is present. It is therefore the natural reference when a customer asks for "thickness".
+DIN 50938 is the only standard reviewed that gives a method for measuring how much coating is present — as **mass per unit area**, which is not the same quantity as thickness (14.3.8).
 
-> ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** When a drawing calls for a black oxide "thickness", do not measure with an eddy-current or magnetic gauge and report a number. The coating is around a micrometre or less and those gauges cannot resolve it reliably. Ask the customer which document defines the requirement. If none does, propose coating mass per DIN 50938, or a metallographic cross-section, and agree the method in writing [PRACTICE — method choice to be confirmed by practitioners].
+> ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** When a drawing calls for a black oxide "thickness", ask the customer which document defines the requirement and how it is to be measured. A layer of around a micrometre is at or below the useful range of many magnetic and eddy-current gauges; whether a particular gauge can measure it on a particular substrate is a question of demonstrated measurement capability, not of gauge type. Options to discuss: coating mass per DIN 50938 (a different quantity; its conversion to thickness needs assumptions), metallographic cross-section, or a before/after dimensional check where fits matter. Agree the method and acceptance in writing; do not invent a thickness requirement [PRACTICE — to be confirmed by practitioners].
 
 ## 3.5 Supporting Standards
 
@@ -220,7 +224,7 @@ Because MIL-DTL-13924F defines Class 5 only by appearance, oxalic acid, HE and w
 | SAE AMS2759 | Heat treatment of steel parts — general requirements (parent of the slash series) [SPEC: AMS2759 family, to verify current revision] |
 | SAE AMS2759/12C (Sept 2025) | Automated gaseous nitrocarburizing controlled by potentials: "a continuous compound zone (white layer) with controlled extent of porosity by means of a gaseous process, automatically controlled to maintain nitriding and carburizing potentials" [SPEC: AMS2759/12C scope] |
 | SAE AMS2759/10 | Automated gaseous nitriding controlled by nitriding potential; relates K_N values to white-layer classes [LIT: gas nitriding literature citing AMS2759/10 Table 5 — to verify] |
-| SAE AMS2759/6 | Gas nitriding and heat treatment of low-alloy steel parts [LIT: legacy package — to verify] |
+| SAE AMS2759/6 | Gas nitriding and heat treatment of low-alloy steel parts [UNVERIFIED — from legacy package; check SAE record] |
 | SAE AMS2753D (2019, stabilized) | Liquid salt-bath ferritic nitrocarburizing ("non-cyanide bath"): ε-iron-nitride case by immersion in a low-temperature, agitated, fused salt bath [SPEC: AMS2753D record]; Chapter 11B |
 | SAE AMS2750 | Pyrometry — furnace classes, TUS, SAT, instrumentation (to verify current revision) |
 | Nadcap AC7102 | Heat-treating audit criteria (to verify current revision and slash sheets) |
@@ -229,7 +233,7 @@ Because MIL-DTL-13924F defines Class 5 only by appearance, oxalic acid, HE and w
 
 ### 3.5.5 Steam Treatment
 
-**ASTM B935-20**, *Standard Guide for Steam Treatment of Ferrous Powder Metallurgy (PM) Materials* (approved 1 Oct 2020; first approved 2005) is the only standard found for steam blackening. It is a process guide: batch and continuous procedures, processing at 430–590 °C (typically 540 °C), safety notes and quality checks to be agreed between producer and user [SPEC: ASTM B935-20]. Chapter 10 summarizes it.
+**ASTM B935-20(2024)**, *Standard Guide for Steam Treatment of Ferrous Powder Metallurgy (PM) Materials* (2020 edition, approved 1 Oct 2020, reapproved 2024 [SPEC: ASTM store *(metadata only)*, checked 2026-12-05]; first approved 2005). The content summarized in this handbook was read from the 2020 text is the only standard found for steam blackening. It is a process guide: batch and continuous procedures, processing at 430–590 °C (typically 540 °C), safety notes and quality checks to be agreed between producer and user [SPEC: ASTM B935-20]. Chapter 10 summarizes it.
 
 
 ## 3.6 Commonly Mis-cited Standards and Known Editorial Issues
@@ -238,7 +242,7 @@ Because MIL-DTL-13924F defines Class 5 only by appearance, oxalic acid, HE and w
 
 - **ASTM D769** — *Standard Specification for Black Synthetic Iron Oxide*. It is a **pigment** specification, not a coating specification [LIT: ASTM catalogue]. Drawings that call out "black oxide per ASTM D769" are in error; raise a query with the customer.
 - **ASTM B117 as an acceptance standard** — B117 describes how to *run* a salt-spray cabinet. It does not say how many hours a coating must survive. The requirement always comes from the coating specification or the drawing.
-- **ASTM E140** — hardness conversion tables. It is not a test method for hardness or microhardness [LIT: legacy package note].
+- **ASTM E140** — hardness conversion tables. It is not a test method for hardness or microhardness [UNVERIFIED — from legacy package; check ASTM scope].
 
 ### 3.6.2 Editorial issues in MIL-DTL-13924F
 

@@ -1,5 +1,7 @@
 # Chapter 4 — Facility and Line Design
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 This chapter covers the physical line for the **aqueous** processes: hot alkaline black oxide (Class 1), mid-temperature black oxide and the aqueous stainless processes (Classes 2 and 4). The equipment for steam blackening, for gas nitrocarburizing with post-oxidation (Class 5), and for molten-salt processes (Class 3, nitre bluing) is specific to those processes. It is covered in Chapters 10, 11, 8 and 12. The laboratory and test equipment in 4.10 serves all of them.
 
 > ℹ **NOTE — Suppliers disagree on equipment details.** Several equipment rules below differ between chemistry suppliers and MIL-HDBK-205A. Tank material is the most important example (4.3.2). Where sources disagree, both positions are given and named. The governing rule for a given line is the written instruction of the supplier whose chemistry is used, because MIL-DTL-13924F requires processing "in accordance with the coating manufacturer's recommendations" [SPEC: MIL-DTL-13924F §3.3].
@@ -22,32 +24,39 @@ Before drawing a layout, define these inputs and record them in a design basis d
 
 ## 4.2 Line Layout and Process Flow
 
-### 4.2.1 Typical process sequence (Class 1)
+### 4.2.1 Master process sequence (Class 1) — planning outline
 
-The sequence below combines MIL-HDBK-205A and two supplier process sequences. Optional steps are marked.
+TAB-04-01 is the **single master sequence** for a Class 1 line in this handbook. FIG-04-01, FIG-04-02, FIG-09-01, the sampling points in Chapter 14 and the traveller (FORM-07) are drawn from it. It is a planning outline assembled from MIL-DTL-13924F, MIL-HDBK-205A and supplier literature; the site work instruction follows the instructions of the one product actually used (Chapter 0 §0.1.1).
 
-**TAB-04-01 — Typical Class 1 process sequence**
+The sequence has two branches after the rinse. **Branch A** applies to parts below 39 HRC. **Branch B** applies to steel parts surface- or through-hardened to 39 HRC and above, which need hydrogen-embrittlement relief [SPEC: MIL-DTL-13924F §3.10 *(text-verified)*].
 
-| Step | Operation | Typical conditions | Source |
-|---|---|---|---|
-| 1 | Alkaline soak clean (or electro-clean) | Supplier cleaner; e.g. 66–71 °C (150–160 °F), 5–15 min | [SUPPLIER: Du-Lite]; [SUPPLIER: Hubbard-Hall] 5–10 min |
-| 2 | Rinse | Overflowing; warm or cold per supplier (4.7) | [SUPPLIER: Du-Lite; Hubbard-Hall] |
-| 3 | *Optional:* acid descale/pickle | Inhibited HCl or acid salt; then rinse | [LIT: MIL-HDBK-205A §2.1.7]; [SUPPLIER: Hubbard-Hall] |
-| 4 | *Optional:* rinse after pickle | Overflowing | — |
-| 5 | Black oxide | Rolling boil, 141–152 °C (285–305 °F) per class/supplier; 5–60 min | [SPEC: MIL-DTL-13924F Table I] |
-| 6 | Rinse | Overflowing, bottom-fed; fast transfer | [SPEC: MIL-DTL-13924F §3.4.1]; [SUPPLIER] |
-| 7 | *Optional:* second (warm or cold) rinse; mist spray | Counter-flow or spray + immersion | [SPEC: MIL-DTL-13924F §6.3.5]; [LIT: MIL-HDBK-205A §5.3.2.3] |
-| 8 | Seal / preservative | Water-displacing oil, sealer; chromic dip for Classes 2/3 only | [SPEC: MIL-DTL-13924F §3.4.2, §3.4.3, §3.11] |
-| 9 | *Optional:* dry | Warm air / oven | [LIT: MIL-HDBK-205A §5.3.2.5] |
-| 10 | *If required:* HE relief bake, then preservative | Per AMS2759/9 | [SPEC: MIL-DTL-13924F §3.10, §4.4.4] |
+**TAB-04-01 — Master Class 1 process sequence with HE branch**
 
-When an HE bake is required, the preservative must follow the bake [SPEC: MIL-DTL-13924F §3.10]. The line then needs a drying station and an oven *before* the oil tank, or parts must leave the line dry and return for oiling.
+| Step | Operation | Branch | Surface state at exit | Source |
+|---|---|---|---|---|
+| 0 | Incoming inspection; stress relief before cleaning if required | Both | As received | Ch 5; [SPEC: MIL-DTL-13924F §3.2] |
+| 1 | Alkaline soak clean (or electro-clean) per cleaner TDS (e.g., 66–71 °C, 5–15 min) | Both | Wet, alkaline | [SUPPLIER: Du-Lite; Hubbard-Hall] |
+| 2 | Rinse | Both | Wet | [SUPPLIER: Du-Lite; Hubbard-Hall] |
+| 3 | *Optional:* acid descale/pickle, then rinse | Both | Wet | [LIT: MIL-HDBK-205A §2.1.7]; [SUPPLIER: Hubbard-Hall] |
+| 4 | Black oxide, rolling boil, 141–152 °C (285–305 °F) per class/supplier | Both | Wet, coated | [SPEC: MIL-DTL-13924F Table I] |
+| 5 | Cold rinse, fast transfer; *optional* second rinse or mist spray | Both | Wet, coated | [SPEC: MIL-DTL-13924F §3.4.1, §6.3.5] |
+| 6A | Non-chromated sealer per the sealer manufacturer | A | As sealer TDS | [SPEC: MIL-DTL-13924F §3.4.2] |
+| 6B | **Dry** (blow out cavities) | B | Dry, unoiled | [LIT: MIL-HDBK-205A §5.3.2.5] |
+| 7 | **Sampling point:** pull samples (or test parts) for smut and oxalic-acid tests **before any preservative** | Both | Dry, no preservative | [SPEC: MIL-DTL-13924F §4.4.1–4.4.2]; Ch 14 |
+| 8B | HE relief bake per the invoked bake specification (e.g., AMS2759/9), started within its time limit | B | Dry, unoiled | [SPEC: MIL-DTL-13924F §3.10, §4.4.4] |
+| 9B | Non-chromated sealer — **position relative to the bake is open** (see NOTE) | B | As sealer TDS | [SPEC: MIL-DTL-13924F §3.4.2]; E41 |
+| 10 | Supplementary preservative on clean, dry parts, immediately after the final processing stage or the HE bake | Both | Oiled | [SPEC: MIL-DTL-13924F §3.11] |
+| 11 | Final inspection, records, packing | Both | Oiled | Ch 14 |
 
-[FIG-04-01] Plan view of a straight-line manual Class 1 black oxide line: cleaner → rinse → (acid pickle → rinse) → black oxide tank → cold rinse → (mist/second rinse) → seal/oil tank → drip/dry station → (HE bake oven). Show overhead hoist rail, exhaust hoods on heated and acid tanks, spill bund around the whole line, operator walkway on the front side, and water diffuser on the back wall of the black oxide tank.
-<small>AI prompt: "Top-down plan view technical drawing of an industrial black oxide finishing line, straight row of rectangular tanks left to right labelled: 'Alkaline cleaner', 'Rinse', 'Acid pickle (optional)', 'Rinse', 'Black oxide (boiling)', 'Cold rinse', 'Mist / 2nd rinse', 'Seal / oil', 'Drip-dry', 'HE bake oven (optional)'. Overhead monorail hoist line above the tanks, exhaust hood symbols on cleaner, acid and black oxide tanks, a dashed bund line around all tanks labelled 'spill containment', operator walkway along the front edge, water feed pipe on the back wall of the black oxide tank. Clean CAD-style line drawing, white background, sans-serif labels."</small>
+> ℹ **NOTE — Sealer and preservative are different things.** A *sealer* is a process step required for Class 1 by §3.4.2; a *supplementary preservative* (oil, wax; e.g., MIL-PRF-16173) is the protective film of §3.11. Some water-displacing products are sold as both. MIL-DTL-13924F places the HE bake after the final water rinse and before the preservative; it does **not** say where a Class 1 sealer goes on a part that must be baked. No oiled or sealed part goes into an HE oven unless the sealer manufacturer confirms the product tolerates the bake cycle and the customer accepts the sequence (open question E41).
 
-[FIG-04-02] Process flow diagram (vertical) for Class 1 with decision points: "Scale/rust present?" → pickle; "Part ≥ 39 HRC?" → stress relief before cleaning and HE bake after rinse; "Preservative specified?" → oil.
-<small>AI prompt: "Vertical process flowchart for black oxide Class 1, rounded rectangles for steps and diamonds for decisions. Steps: 'Incoming inspection', 'Stress relief (if ≥39 HRC)', 'Alkaline clean', 'Rinse', diamond 'Scale or rust?' yes→'Inhibited acid pickle'→'Rinse', 'Water-break check', 'Black oxide, rolling boil', 'Cold rinse (fast transfer)', diamond 'Part ≥39 HRC?' yes→'Dry'→'HE relief bake (AMS2759/9)', 'Preservative / seal', 'Final inspection & tests', 'Pack & certify'. Clean flat style, white background, sans-serif."</small>
+> ⚡ **CAUTION — Line layout for Branch B.** Because the bake comes before the preservative, a line that handles hardened parts needs a drying station and access to the oven **before** the oil tank, or parts leave the line dry and come back for oiling.
+
+[FIG-04-01] Plan view of a straight-line manual Class 1 line drawn from TAB-04-01: cleaner → rinse → (acid pickle → rinse) → black oxide tank → cold rinse → (mist/second rinse) → **branch point**. Branch A continues to sealer → preservative tank → drip station. Branch B goes to a dry station → sampling bench → HE bake oven → (sealer, if approved) → preservative tank. Show overhead hoist rail, exhaust hoods on heated and acid tanks, spill bund around the whole line, operator walkway on the front side, and water feed on the back wall of the black oxide tank.
+<small>AI prompt: "Top-down plan view technical drawing of an industrial black oxide finishing line. Straight row of rectangular tanks left to right labelled: 'Alkaline cleaner', 'Rinse', 'Acid pickle (optional)', 'Rinse', 'Black oxide (boiling)', 'Cold rinse', 'Mist / 2nd rinse'. After the last rinse the flow splits: upper path 'A: < 39 HRC' to 'Sealer' then 'Preservative' then 'Drip'; lower path 'B: ≥ 39 HRC' to 'Dry station' then 'Sampling bench' then 'HE bake oven' then back up to 'Preservative'. Overhead monorail hoist line above the tanks, exhaust hood symbols on cleaner, acid and black oxide tanks, dashed bund line labelled 'spill containment', operator walkway along the front edge. Clean CAD-style line drawing, white background, sans-serif labels."</small>
+
+[FIG-04-02] Process flow diagram (vertical) drawn from TAB-04-01, with decision points: "Scale/rust present?" → pickle; "Part ≥ 39 HRC?" → Branch B (dry → sample → HE bake → preservative); else Branch A (sealer → sample → preservative).
+<small>AI prompt: "Vertical process flowchart for black oxide Class 1, rounded rectangles for steps and diamonds for decisions. Steps: 'Incoming inspection', 'Stress relief (if required)', 'Alkaline clean', 'Rinse', diamond 'Scale or rust?' yes→'Inhibited acid pickle'→'Rinse', 'Water-break check', 'Black oxide, rolling boil', 'Cold rinse (fast transfer)', diamond 'Part ≥39 HRC?'. 'No' branch: 'Sealer' → 'Pull test samples (no preservative)' → 'Preservative'. 'Yes' branch: 'Dry' → 'Pull test samples (no preservative)' → 'HE relief bake' → 'Sealer? (only if approved — E41)' → 'Preservative'. Both branches join at 'Final inspection & tests' → 'Pack & certify'. Clean flat style, white background, sans-serif."</small>
 
 ### 4.2.2 Layout principles
 
@@ -138,9 +147,11 @@ A first estimate of the heat-up power:
 
 The operating demand is the load heating plus losses:
 
-  P_operating ≈ m_load,per hour × c_p,steel × ΔT + P_evaporation + P_surface + P_wall          (4.3)
+  P_operating [kW] ≈ ṁ_load [kg/h] × c_p,steel [kJ/(kg·K)] × ΔT [K] / 3600 + P_evaporation [kW] + P_surface [kW] + P_wall [kW]          (4.3)
 
-where c_p,steel ≈ 0.46–0.50 kJ/(kg·K) [LIT — standard property]. The specific heat and boiling behaviour of a concentrated caustic–nitrate solution are not those of water. Obtain them from the chemistry supplier [UNVERIFIED — supplier data needed]. Appendix B provides a worksheet. Open question C3 asks practitioners for real heat-load data.
+where ṁ_load is the mass of parts **and** racks or baskets entering per hour, ΔT is the rise from their entry temperature to the bath temperature, and c_p,steel ≈ 0.46–0.50 kJ/(kg·K) [LIT — standard property]. The factor 3600 converts kJ/h to kJ/s (kW). Equations 4.2 and 4.3 estimate the heat delivered to the bath; the installed burner or heater rating must also cover heater efficiency and a recovery margin, which the heating-equipment supplier sets.
+
+> ℹ **Worked check (illustrative only — not a line design).** Load term only: ṁ_load = 200 kg/h of steel and fixtures, c_p = 0.48 kJ/(kg·K), entry at 20 °C, bath at 141 °C → ΔT = 121 K. P_load = 200 × 0.48 × 121 / 3600 ≈ 3.2 kW. Evaporation, surface and wall losses are not estimated here; they need the supplier's bath data and the tank design (C3). Do not use the specific heat of water for the concentrated bath. The specific heat and boiling behaviour of a concentrated caustic–nitrate solution are not those of water. Obtain them from the chemistry supplier [UNVERIFIED — supplier data needed]. Appendix B provides a worksheet. Open question C3 asks practitioners for real heat-load data.
 
 > ✍ **AUTHOR'S NOTE — GOOD PRACTICE.** The hot black bath is controlled by setting the heat to a gentle rolling boil for the day and adjusting the boiling point with water and salt, not by chasing temperature with the heater [SUPPLIER: Du-Lite]. That only works if the heater has enough reserve to keep the boil under load. Size for recovery under load, not just for heat-up.
 
@@ -157,7 +168,7 @@ All the sources reviewed agree on the principle: water enters at the top, along 
 - Du-Lite: iron (never copper) water supply lines near the top of the black oxide tank [SUPPLIER: Du-Lite].
 
 [FIG-04-03] Cross-section of a hot black oxide tank showing: underfired gas burner and flue path along the walls, insulation, solution level with 15 cm freeboard, perforated water diffuser pipe on the back wall with a thin film running down the wall, thermocouple in a corner away from the wall, parts hanging mid-solution on a mild-steel rack, sludge layer at the bottom, exhaust hood slot along the back edge, operator on the front side.
-<small>AI prompt: "Engineering cross-section of an industrial hot black oxide tank, front view cut. Labelled: 'mild steel tank', 'insulation', 'gas burner below tank', 'flue gases along side walls', 'solution level (boiling)', '15 cm freeboard', 'perforated water diffuser pipe on back wall – water film runs down wall', 'thermocouple in corner', 'parts on mild-steel rack, mid-depth', 'sludge layer', 'lateral exhaust slot hood at back edge', small operator figure on front side with face shield. Clean technical illustration, white background, sans-serif labels."</small>
+<small>AI prompt: "Engineering cross-section of an industrial hot black oxide tank, front view cut. Labelled: 'mild steel tank', 'insulation', 'gas burner below tank', 'flue gases along side walls', 'solution level (boiling)', '15 cm freeboard', 'perforated water diffuser pipe on back wall – water film runs down wall', 'thermocouple in corner', 'parts on mild-steel rack, mid-depth', 'sludge layer', 'lateral exhaust slot hood at back edge', small operator figure on front side wearing chemical splash goggles under a face shield. Clean technical illustration, white background, sans-serif labels."</small>
 
 ### 4.5.2 Automatic boiling-point control
 
@@ -168,7 +179,9 @@ For anything beyond small manual tanks, the sources recommend automatic control:
 
 **Principle.** The heat input is fixed at a rolling boil. As water evaporates, the solution concentrates and the boiling temperature rises. When it rises above the setpoint, the controller opens the water valve and the added water lowers the boiling point. Temperature therefore acts as a concentration signal.
 
-> ⚠ **WARNING — Water into a non-boiling bath.** Water must be added only to a bath that is boiling [SUPPLIER: Du-Lite]. An automatic water valve must be interlocked so that it cannot open when the bath is below its boil — for example at start-up, or after the heater trips — and never with hot water [SUPPLIER: Du-Lite: "never add hot water to a hot tank. It can erupt violently"]. Design the interlock with the supplier [PRACTICE — interlock logic to be confirmed].
+> ⚠ **WARNING — Water into a non-boiling bath.** The suppliers reviewed instruct that water be added only to a bath that is boiling [SUPPLIER: Du-Lite], that the automatic valve stay off until the bath boils at start-up [SUPPLIER: Martech], and never with hot water [SUPPLIER: Du-Lite: "never add hot water to a hot tank. It can erupt violently"]. This handbook does **not** specify interlock logic: what the valve may do in each process state (TAB-06-04) — start-up, production, heater trip, low level, contamination — is designed by the equipment supplier to the chemistry supplier's written instructions for the specific product, and reviewed by the site safety function (open question E43).
+
+> ℹ **NOTE — Temperature is a concentration signal only for a given chemistry.** The boiling point tracks total dissolved salts for one product at one bath age. It does not separate caustic from oxidizer, carbonate or iron build-up, and it shifts with atmospheric pressure (altitude, below). Boiling-point control is the suppliers' operating method, but bath analysis is still required (6.4.3).
 
 ### 4.5.3 Temperature measurement
 
@@ -180,7 +193,7 @@ For anything beyond small manual tanks, the sources recommend automatic control:
 | Reference | Mercury thermometers are referenced in older sources; use a calibrated reference thermometer or thermocouple instead | [LIT: MIL-HDBK-205A; SUPPLIER: Hubbard-Hall] — mercury not recommended [PRACTICE] |
 | Crystal build-up | Check probes for salt crystal build-up, especially at cold start | [SUPPLIER: Du-Lite] |
 | Recording | Recorder or data logger for audit evidence | [GOV-CHECKLIST: PDREP Addendum 1 asks about temperature control **and recording** systems] |
-| Calibration and SAT | Calibrate controller and recorder; system accuracy test (SAT) twice a month per the government checklist | [GOV-CHECKLIST: PDREP Addendum 1]; Chapter 16 |
+| Calibration and SAT | Calibrate controller and recorder. The PDREP checklist asks about SAT twice a month; whether that frequency, or AMS2750 at all, applies to an aqueous bath depends on the invoked documents (Chapter 16, F23) | [GOV-CHECKLIST: PDREP Addendum 1 *(applicability to be confirmed)*]; Chapter 16 |
 
 > ⚡ **CAUTION — Altitude.** The boiling point of water — and therefore of the bath at a given concentration — depends on altitude. Du-Lite advises lowering the operating range by about 1.7 °C (3 °F) where water boils at 98.3 °C (209 °F) or lower [SUPPLIER: Du-Lite]. Most Israeli sites are near enough to sea level for this not to matter, but Jerusalem (≈ 750–800 m) is not [PRACTICE — confirm with supplier].
 
@@ -324,7 +337,7 @@ MIL-DTL-13924F §3.1 requires materials from manufacturers with demonstrated, pr
 - Size the line from the most difficult part and the hourly load; the bath must hold a rolling boil under the heaviest load.
 - Keep 15 cm freeboard. Hang parts mid-solution, and keep load density near the supplier's optimum.
 - Tank material is a supplier conflict (mild steel vs stainless). Never mix stainless and mild steel in contact inside the bath. Use mild-steel, welded, copper-free fixtures.
-- Add water only at the top, along the back wall, to a boiling bath, through an interlocked automatic system.
+- Add water only above the surface (e.g., along the back wall), to a boiling bath, as the product's instructions direct; the automatic-feed control is designed by the equipment supplier (E43).
 - Exhaust outdoors with steel ducts (no aluminium or galvanized steel); separate acid from caustic.
 - Rinse fast, bottom-fed and overflowing; use counter-flow or spray to save water.
 - Calibrate and record bath temperature; government checklists ask for SAT on controllers and recorders.

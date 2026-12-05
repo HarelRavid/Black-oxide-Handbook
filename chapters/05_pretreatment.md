@@ -1,5 +1,7 @@
 # Chapter 5 — Pre-treatment
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 Most black oxide defects start before the part reaches the blackening tank. MIL-DTL-13924F makes preparation a requirement in its own right, separate from the coating [SPEC: MIL-DTL-13924F §3.2]. This chapter covers everything from receiving the part to the moment it is clean, active and ready for the bath. It applies mainly to the aqueous processes. Chapters 10 and 11 add the furnace-specific steps for steam blackening and nitrocarburizing.
 
 ## 5.1 Incoming Inspection
@@ -50,7 +52,7 @@ Two mechanisms make residual stress dangerous in blackening (2.14):
 
 ### 5.2.3 Practical rules
 
-1. **Which threshold applies?** Apply the one in the specification on the order. If the order invokes both MIL-DTL-13924F and AMS2485M (for example through a prime's process spec), apply the more stringent condition in each respect — the lower hardness trigger and the stricter treatment — unless the customer states otherwise in writing [PRACTICE — confirm with customer; open question B4].
+1. **Which threshold applies?** Apply the one in the specification on the order. If the order invokes both MIL-DTL-13924F and AMS2485M (for example through a prime's process spec) and their triggers or treatments differ, **do not combine them yourself**: a "stricter" bake may not exist — two cycles can differ in temperature and time in ways that are not comparable, and a hotter bake can temper the part. Stop at contract review and get a documented decision from the customer and engineering (Chapter 0 §0.2.1; open question B4).
 2. **Do not soften the part.** The stress-relief temperature must stay below the part's tempering temperature. MIL-DTL-13924F forbids reducing hardness below the specified minimum [SPEC: §3.2.1, §3.3]. Obtain the tempering temperature on the order (AMS2759/9E lists it as purchaser information for carburized or carbonitrided parts, and for alloys tempered below 191 °C (375 °F), such as music wire, 52100 or 440C) [SPEC: AMS2759/9E ordering].
 3. **Record it.** Furnace or oven chart, temperature, time, load, operator. The stress-relief oven needs the same calibration discipline as the HE bake oven (Chapter 16).
 4. **The waiver is not a shortcut.** The MIL-DTL-13924F waiver requires a documented HE testing programme at intervals of no more than 90 days of production [SPEC: §3.2.1]. Set it up formally if you intend to use it.

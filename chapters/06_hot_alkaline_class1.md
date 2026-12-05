@@ -1,5 +1,7 @@
 # Chapter 6 — Hot Alkaline Black Oxide: Carbon and Low-Alloy Steel (Class 1)
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 This is the core process of the handbook: the boiling caustic–nitrate bath of MIL-DTL-13924F Class 1, SAE AMS2485M, ISO 11408 and DIN 50938. The chapter takes the reader from an empty tank to a controlled production process: make-up, daily operation, bath control, sludge management, rinsing and sealing, difficult materials, troubleshooting, and stripping and reprocessing.
 
 > ⚠ **WARNING — Read Chapter 15 before working on this process.** A hot black oxide bath is a concentrated caustic solution at about 141–152 °C. It causes severe chemical and thermal burns on contact [LIT: MIL-HDBK-205A §5.1.3]. Water reaching the bath in the wrong way can make it erupt violently [SUPPLIER: Du-Lite; Hubbard-Hall; Martech]. Every step in this chapter that adds water or salt, or puts parts into the bath, carries this hazard.
@@ -50,7 +52,9 @@ The Class 1 sequence is described in Chapter 4 (TAB-04-01, 4.2.1). Supplier sequ
 
 [SUPPLIER: Hubbard-Hall TDS; Martech; Du-Lite]
 
-## 6.2 Bath Make-up — Step by Step
+## 6.2 Bath Make-up — What the Sources Say
+
+> ⚠ **SAFETY GATE — A comparison, not a procedure.** Sections 6.2 and 6.3 compare the instructions of MIL-HDBK-205A (1985, Inactive) and of three suppliers, each for its **own** product. They are not a combined recipe. The site work instruction for make-up, start-up, water addition and replenishment is written from the **current** instructions of the one product actually used, with its revision recorded, and approved before use. Where the sources differ (initial water level, when to switch on heat, wet or dry parts), follow your product's instructions; if they are silent, ask the supplier in writing.
 
 Make-up is the most hazardous single operation in the life of the bath. Dissolving solid caustic salts in water releases a great deal of heat. Adding salts too fast can make the bath erupt or boil over [SUPPLIER: Du-Lite].
 
@@ -63,9 +67,9 @@ Make-up is the most hazardous single operation in the life of the bath. Dissolvi
 5. PPE: goggles **and** face shield, rubber apron, rubber gloves, boots, long sleeves [LIT: MIL-HDBK-205A §5.3.2.1; SUPPLIER: Du-Lite]. Eyewash and safety shower checked. A second person present [PRACTICE].
 6. Clear the area of anyone not involved.
 
-### 6.2.2 Procedure (powdered salts)
+### 6.2.2 Make-up of powdered salts — source comparison
 
-The three sources describe the same principle with small differences: start with cold water, add salt slowly with constant stirring, then alternate water and salt.
+The three sources describe the same principle — start with cold water, add salt slowly with constant stirring, then alternate water and salt — but differ in the details. Each column is one source's sequence; do not mix columns.
 
 | Step | MIL-HDBK-205A §5.3.2.1 | Du-Lite | Martech |
 |---|---|---|---|
@@ -86,12 +90,29 @@ For liquid concentrate products, the tank is filled with the product as received
 
 A newly made bath tends to boil vigorously and splash. MIL-HDBK-205A advises smaller, less frequent loads until the boiling subsides [LIT: MIL-HDBK-205A §5.3.2.2.3]. Du-Lite advises running 1–2 °C (2–4 °F) below the normal range for the first week, then the normal range [SUPPLIER: Du-Lite]. A reddish haze after the cold rinse during the first week indicates the temperature is too high [SUPPLIER: Du-Lite].
 
-[FIG-06-01] Make-up sequence pictogram: (1) tank one-third full of cold water, heat off, exhaust on; (2) salt added slowly with stirring by an operator in full PPE; (3) cold water to half level; (4) heat on, alternating water and salt; (5) rolling boil at operating level, water valve enabled.
-<small>AI prompt: "Five-panel instructional pictogram strip, flat industrial safety-poster style. Panel 1: steel tank one-third filled with blue water, burner icon crossed out, exhaust fan icon on. Panel 2: operator in face shield, apron, gloves pouring salt slowly from a scoop while stirring with a steel paddle. Panel 3: cold water added to half level. Panel 4: burner icon on, alternating arrows 'water' and 'salt'. Panel 5: tank at operating level with gentle bubbles, thermometer showing '~141 °C', valve icon 'auto water ON'. Numbered panels, white background, minimal text, sans-serif."</small>
+[FIG-06-01] Make-up — **principles common to all three sources** (not a procedure): cold water, heat off, exhaust on; salt added slowly with stirring by an operator in full PPE; automatic water valve off until the bath boils. Caption: "Follow your product's instructions for levels, quantities and the point at which heat is switched on."
+<small>AI prompt: "Three-panel instructional pictogram strip, flat industrial safety-poster style. Panel 1: steel tank partly filled with blue water labelled 'cold water', burner icon crossed out, exhaust fan icon on. Panel 2: operator in splash goggles under a face shield, apron and gloves adding salt slowly from a scoop while stirring with a steel paddle, label 'slowly – small portions'. Panel 3: water valve icon with a padlock labelled 'auto water OFF until boiling'. Footer text: 'Principles only – follow your product's instructions'. White background, minimal text, sans-serif."</small>
 
 ## 6.3 Daily Operation
 
-### 6.3.1 Start-up from cold
+### 6.3.0 Process states
+
+What is allowed — water additions in particular — depends on the state of the bath. The table records what the sources say for each state; it is the starting point for the product-specific WI and for the equipment supplier's control design, not a substitute for them.
+
+**TAB-06-04 — Process states of a hot black bath and what the sources say**
+
+| State | Water addition | Salt addition | Parts | Stop / escalate when | Source |
+|---|---|---|---|---|---|
+| Initial make-up (cold) | Cold water only, in the sequence of the product's instructions | Slowly, in portions, stirring | None | Local boiling, splashing, caking | [LIT: MIL-HDBK-205A §5.3.2.1]; [SUPPLIER: Du-Lite; Martech] |
+| Heat-up from cold | **No** automatic water until boiling; crusted salts mixed **before** heating | Not stated as a heat-up step | None | Crust that cannot be broken up; probe crusted | [SUPPLIER: Du-Lite; Martech] |
+| Production, at rolling boil | Room-temperature water, above the surface, to hold the boiling point | Per product; some suppliers: at end of day only | Yes | Boil lost > ≈ 2 min after loading | [SUPPLIER: Du-Lite; Martech; Hubbard-Hall] |
+| Hot but not boiling (load, heater trip) | **None** (all sources reviewed) | — | Will not blacken | Cause of lost boil unknown | [SUPPLIER: Du-Lite] |
+| Idle / end of day | None while boiling stops; desludge with heat off | Some suppliers: salt additions now | None | — | [SUPPLIER: Du-Lite; Martech] |
+| Abnormal (eruption, foaming, contamination, wrong chemical added) | None | None | Remove if safe | Always — stop, clear the area, consult supplier and safety | [PRACTICE]; Ch 15.5 |
+
+Any state not in the product's instructions is a HOLD: ask the supplier in writing.
+
+### 6.3.1 Start-up from cold — source comparison
 
 A bath that has cooled overnight may have crusted or settled salts. Unmixed crusted salts can cause eruption and boil-over on reheating [SUPPLIER: Du-Lite].
 
@@ -103,15 +124,17 @@ A bath that has cooled overnight may have crusted or settled salts. Unmixed crus
 6. Skim the surface and check the sludge level (6.5) before the first load.
 7. Record start-up time, boiling temperature and additions on the bath log (FORM-02).
 
-### 6.3.2 Controlling the boil — the central rule
+### 6.3.2 Controlling the boil — what the boiling point tells you, and what it does not
 
 > ✍ **AUTHOR'S NOTE — GOOD PRACTICE — "Set the heat, don't chase the temperature."** Set the heat source once to a gentle rolling boil for the day. Control the operating temperature only through salt and water additions. Do not turn the heater up or down to change the temperature [SUPPLIER: Du-Lite]. This is the single most important habit in hot black oxide.
 
-**Why it works** (2.4.1): a boiling solution is at its boiling point, and the boiling point is fixed by the concentration. More heat makes it boil harder, not hotter, until enough water evaporates to raise the concentration. To change the temperature, change the concentration:
+**Why it works** (2.4.1): a boiling solution is at its boiling point, and for a given chemistry the boiling point rises with the total dissolved-salt concentration. More heat makes it boil harder, not hotter, until enough water evaporates to raise the concentration. To change the temperature, change the concentration.
+
+**What it does not tell you.** The boiling point is a single physical reading of a multi-component bath. It responds to total dissolved solids, so it cannot separate a loss of oxidizer from a gain of carbonate or dissolved iron, and it shifts with atmospheric pressure (4.5.3). The supplier's setpoint is calibrated for its product; it is not transferable to another chemistry or to an aged bath with different contaminants. Water additions correct concentration; they do not restore a depleted component — that is what salt additions guided by analysis (6.4.3) are for.
 
 | Observation | Action | Source |
 |---|---|---|
-| Boiling point **above** range | Add room-temperature water — slowly, via the wall diffuser, only to a boiling bath | [SUPPLIER: Du-Lite; Martech; Hubbard-Hall] |
+| Boiling point **above** range | Add room-temperature water — slowly, above the surface (e.g., via the wall diffuser), only to a boiling bath | [SUPPLIER: Du-Lite; Martech; Hubbard-Hall] |
 | Boiling point **below** range | Add salt slowly, sprinkled over the surface while stirring; or let the bath evaporate | [SUPPLIER: Martech; Du-Lite]; [LIT: MIL-HDBK-205A §5.3.2.2.1] |
 | Level low | Add water to restore level, then salt to restore the boiling point | [SUPPLIER: Martech] |
 | Bath hot but **not boiling** | **Will not blacken.** Increase heat to a rolling boil; check load size | [SUPPLIER: Du-Lite] |
@@ -119,8 +142,8 @@ A bath that has cooled overnight may have crusted or settled salts. Unmixed crus
 
 Du-Lite describes how to recognise a true boil: look for slight eruptions in one corner or along a side wall [SUPPLIER: Du-Lite].
 
-[FIG-06-02] Boiling-point control loop: concentration ↔ boiling temperature. Graph of boiling temperature (y) vs salt concentration (x), rising curve, with the operating window shaded (e.g. 141–143 °C). Arrows: "evaporation → concentration up → temperature up"; "add water → down"; "add salt → up". Inset: controller opening the water valve above setpoint.
-<small>AI prompt: "Engineering control diagram: left, a rising curve 'boiling temperature (°C)' vs 'salt concentration (g/L)', schematic, no numeric scale except a shaded horizontal band labelled 'operating window ≈141–143 °C'. Arrows along the curve: 'evaporation ↑', 'add water ↓', 'add salt ↑'. Right inset: block diagram 'thermocouple → controller → motorised water valve → diffuser on back wall', with a note 'valve enabled only when boiling'. Clean vector style, white background, sans-serif."</small>
+[FIG-06-02] Boiling-point control — schematic only. Rising curve of boiling temperature (y) vs total salt concentration (x), **no numeric axis values**, labelled "one product, one bath age — the curve shifts as the bath ages and with altitude". Arrows: "evaporation → concentration up → temperature up"; "add water → down"; "add salt → up". A side note: "boiling point ≠ full composition — analysis still required".
+<small>AI prompt: "Schematic engineering diagram: a rising curve 'boiling temperature' vs 'total salt concentration', no numbers on either axis, with a faint second curve slightly offset labelled 'aged bath / different altitude'. A shaded horizontal band labelled 'supplier's operating window'. Arrows along the curve: 'evaporation ↑', 'add water ↓', 'add salt ↑'. Side box: 'Boiling point tracks total concentration only – bath analysis still required'. Clean vector style, white background, sans-serif."</small>
 
 ### 6.3.3 Loading and immersion
 
@@ -228,14 +251,14 @@ Du-Lite advises against a hot-water boil-out tank, because it deposits residual 
 
 - MIL-DTL-13924F: Class 1 is sealed with **non-chromated** sealers per the sealer manufacturer [SPEC: §3.4.2]. The chromic-acid dip of §3.4.3 is for Classes 2 and 3 only.
 - The supplementary preservative is applied to clean, dry parts immediately after the final processing stage, or after the HE bake if one is required [SPEC: §3.11, §3.10].
-- With a water-displacing sealer, parts need not be dried first; the displaced water collects at the bottom of the oil tank and is drained off [SUPPLIER: Du-Lite]. Supplier example: 1 min immersion [SUPPLIER: Hubbard-Hall TDS].
+- With a water-displacing sealer, parts need not be dried first; the displaced water collects at the bottom of the oil tank and is drained off [SUPPLIER: Du-Lite]. Supplier example: 1 min immersion [SUPPLIER: Hubbard-Hall TDS]. This applies to Branch A only (TAB-04-01); parts that need an HE bake are dried and baked first, and the sealer's position relative to the bake is open (E41).
 - Preservative selection is covered in Chapter 9.
 
 > ℹ **NOTE — Older sequences used dichromate.** Older Class 1 sequences (MIL-C-13924C era) included a sodium dichromate "neutralize" dip after rinsing [LIT: Altmayer 1999, quoting MIL-C-13924C Table 2], and MIL-HDBK-205A describes a chromate rinse [LIT: MIL-HDBK-205A §5.3.1]. **MIL-DTL-13924F requires Class 1 to be chrome-free** ("boiling chrome-free alkaline oxidizing solution" and non-chromated sealers) [SPEC: §3.4, §3.4.2]. Do not copy old sequences into a current work instruction.
 
 ### 6.6.3 HE relief bake
 
-For parts at 39 HRC and above, the bake follows the final water rinse and precedes the preservative [SPEC: MIL-DTL-13924F §3.10], per AMS2759/9 Table 1 unless otherwise specified [SPEC: §4.4.4]. The parts must therefore be dried, baked and only then oiled. The bake must start within the time limit set by AMS2759/9. A 1999 training article gave "within 4 h of black oxide application" [LIT: Altmayer 1999]. Confirm the limit from the current AMS2759/9 (open question E14). Chapter 9 covers the bake in detail.
+For parts at 39 HRC and above, the bake follows the final water rinse and precedes the preservative [SPEC: MIL-DTL-13924F §3.10], per AMS2759/9 Table 1 unless otherwise specified [SPEC: §4.4.4]. The parts must therefore be dried, baked and only then oiled (TAB-04-01, Branch B). The bake must start within the time limit set by AMS2759/9. A 1999 training article gave "within 4 h of black oxide application" [LIT: Altmayer 1999]. Confirm the limit from the current AMS2759/9 (open question E14). Chapter 9 covers the bake in detail.
 
 ## 6.7 Difficult Materials and Parts
 
@@ -282,8 +305,8 @@ For parts at 39 HRC and above, the bake follows the final water rinse and preced
 | Poor salt-spray / corrosion results | Missing or poor preservative; poor cleaning; delayed or missing bake; bare storage | Check preservative application; water-break; bake timing; packaging | [LIT: Altmayer 1999] |
 | Oxalic test borderline/poor | Thin or defective coating — time, temperature, cleaning | Review the parameters above; reprocess per 6.9 | [SPEC: MIL-DTL-13924F §4.4.2] |
 
-[FIG-06-03] Defect atlas (photo plate): good charcoal-black finish; loose red film; tenacious red film; splotchy red-brown; green cast; brown-green with specks; blotchy finish; smut on white cloth. Each tile captioned with symptom and table reference.
-<small>AI prompt: "Photographic reference plate, 8 square tiles in a 4×2 grid, each a close-up of a small machined steel part with a different black-oxide surface condition: 1 uniform charcoal-black satin 'GOOD'; 2 powdery loose red film; 3 adherent reddish film; 4 splotchy red-brown patches on grey-black; 5 greenish cast; 6 brown-green with black specks; 7 blotchy uneven black; 8 white cloth with black and reddish smut streaks. Neutral studio lighting, grey background, small caption under each tile, documentary style."</small>
+[FIG-06-03] Defect atlas — **real photographs only** (route P in IMAGE_PLAN.md), from deliberately produced defects on scrap coupons of the shop's own materials: good charcoal-black finish; loose red film; tenacious red film; splotchy red-brown; green cast; brown-green with specks; blotchy finish; smut on white cloth. Each tile captioned with the observed symptom and the **possible** causes in TAB-06-03 — a colour suggests causes to check; it does not diagnose them. Until real photos exist, the figure is a grey grid marked "PLACEHOLDER — NOT FOR INSPECTION".
+<small>No AI prompt — evidence figure. Photographing instructions: fixed distance, diffuse daylight-balanced light, grey card and scale bar in frame, coupon ID, material and bath conditions recorded.</small>
 
 ## 6.9 Stripping and Reprocessing
 
@@ -303,11 +326,11 @@ MIL-DTL-13924F classifies spottiness or streaking as unsatisfactory and grounds 
 ## Chapter 6 — Key Points
 
 - Class 1 requires a **boiling**, chrome-free alkaline oxidizing bath; Table I guidance is 141–152 °C, 5–60 min. Supplier windows are typically 141–146 °C.
-- Make up with cold water first, add salt slowly with stirring, heat off at the start, exhaust on, and never add salt as a solution.
+- Sections 6.2–6.3 compare sources; the WI follows one product's current instructions. The common principles: cold water first, salt added slowly with stirring, heat off at the start, exhaust on, never add salt as a solution.
 - Set the heat to a rolling boil and control temperature only with water and salt. A hot bath that is not boiling will not blacken.
-- Add water only to a boiling bath, via the wall diffuser. Mix crusted salts before reheating.
+- Add water only to a boiling bath, above the surface (e.g., via the wall diffuser), as the product's instructions direct (TAB-06-04). Mix crusted salts before reheating.
 - Desludge and skim regularly; sludge under gas firing can cause eruption.
-- Transfer to the rinse immediately; most red defects come from slow transfer or loss of boil.
+- Transfer to the rinse immediately; the suppliers link red defects to slow transfer and loss of boil (colour suggests causes, it does not diagnose them).
 - Class 1 is sealed with non-chromated sealers; old dichromate sequences do not meet Rev F.
 - Bath analysis methods and limits must come from the supplier; boiling point alone does not show drift in ratio, carbonate or iron.
 - Reprocessing is controlled, recorded and repeats HE controls on hardened parts.

@@ -1,5 +1,7 @@
 # Chapter 12 — Traditional Bluing: Rust, Nitre and Heat Bluing (Overview)
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 Traditional bluing methods are older than the industrial caustic bath, and they are still used by gunsmiths, restorers and toolmakers. They produce the same target oxide family as black oxide (2.8–2.9), but by different routes. They are slow, manual or both, and none is covered by MIL-DTL-13924F, AMS2485M, ISO 11408 or DIN 50938. Per the agreed scope, this chapter is at overview level. It explains what each method is, its main controls and hazards, and where it does and does not fit against specifications.
 
 > ℹ **NOTE — Sources.** Authoritative modern sources for these methods are scarce. The best technical source found is the US National Bureau of Standards Letter Circular LC630, *Bluing of Iron and Steel* (c. 1941) [LIT: NBS LC630]. The classic practitioner reference is R. H. Angier, *Firearm Blueing and Browning*, described in the trade press as having "hundreds of recipes" [LIT: *Shooting Sportsman*]. Most other material is from gunsmithing and hobby publications [LIT — secondary]. Open question C5 remains open.
@@ -44,11 +46,11 @@ Clean, dry steel is immersed in a molten mixture of nitrate (or nitrite) salts. 
 
 | Bath | Composition (parts by weight) | Temperature |
 |---|---|---|
-| A | KNO₃ 100, NaNO₃ 100 | ≈ 330 °C (650 °F) |
-| B | KNO₃ 100, NaNO₃ 100, MnO₂ 5–10 | ≈ 330 °C (625 °F as printed) |
-| C (nitrite) | KNO₂ 110, NaNO₂ 90 | ≈ 350 °C (660 °F) |
+| A | KNO₃ 100, NaNO₃ 100 | Extracted as "330 °C" and "650 °F" — these do **not** agree (650 °F ≈ 343 °C) |
+| B | KNO₃ 100, NaNO₃ 100, MnO₂ 5–10 | Extracted as "330 °C" and "625 °F" (625 °F ≈ 329 °C) |
+| C (nitrite) | KNO₂ 110, NaNO₂ 90 | Extracted as "350 °C" and "660 °F" (660 °F ≈ 349 °C) |
 
-[LIT: NBS LC630 — OCR; values as extracted]
+[LIT: NBS LC630 — OCR; values as extracted]. Which figure the original prints, and in which unit, must be checked against a clean scan of the source before any value is used (open question E49). The table is not corrected by conversion, because a conversion cannot tell which number the OCR misread.
 
 The same source notes that:
 
@@ -104,7 +106,7 @@ None of these may be substituted for a specified MIL-DTL-13924F class or AMS2485
 ## Chapter 12 — Key Points
 
 - Rust bluing repeatedly rusts the steel and converts the rust to black oxide in boiling distilled water, with carding in between. It is slow but durable, and safe for soldered assemblies.
-- Nitre bluing uses molten nitrate/nitrite salts at about 330–350 °C. It is a serious oxidizer and spatter hazard, and is covered here at overview level only.
+- Nitre bluing uses molten nitrate/nitrite salts at roughly 330–350 °C (historical source; exact values to be checked, E49). It is a serious oxidizer and spatter hazard, and is covered here at overview level only.
 - Heat bluing colours are interference colours of a thin oxide; temperature and time set the colour. It softens hardened steel.
 - None of these methods meets MIL-DTL-13924F, AMS2485M, ISO 11408 or DIN 50938.
 

@@ -1,13 +1,15 @@
 # Phase 7 — Figures and Illustrations: Production Plan
 
-**Date:** 2026-12-05. **Scope:** the 28 figures already placed in Chapters 1–14, plus 12 proposed additions. **Goal:** technically correct, consistent, licence-clean figures that a reviewer can approve.
+**Date:** 2026-12-05 (updated v0.3 after external reviews). **Scope:** the 28 figures already placed in Chapters 1–14, plus 14 proposed additions. **Goal:** technically correct, consistent, licence-clean figures that a reviewer can approve.
 
 ## 1. Principles
 
 1. **Accuracy before beauty.** Every figure in this handbook carries technical content: temperatures, phases, flows, sequences. AI image models still mis-render text. One benchmark that required exact strings found that only 11 of 26 models rendered every required string exactly [img.ly GenAI benchmark, "AI text rendering: close is not shippable"]. Therefore:
    - **Charts, diagrams and flowcharts are drawn with code** (exact numbers, editable, vector).
    - **AI image models are used only for illustrative artwork**, and **all labels are added afterwards in a vector editor**, never left to the model.
-2. **Inspection references must be real photographs.** The oxalic-acid reference panel and the defect atlas are used to accept or reject parts. AI-generated "photos" of coatings would be fabricated evidence. They may be used only as clearly marked placeholders until real photos exist.
+2. **Inspection references must be real photographs.** The oxalic-acid reference panel and the defect atlas are used to accept or reject parts. AI-generated "photos" of coatings would be fabricated evidence. **No AI prompt exists for these figures in the chapters** (removed in v0.3); until real photos exist, the chapters show a grey placeholder marked "PLACEHOLDER — NOT FOR INSPECTION".
+5. **No figure before its claim is closed.** A scientific diagram (e.g., FIG-02-05 Lehrer diagram) is produced only after the claim it shows has been verified and approved; quantitative diagrams are drawn from published data with permission, never freehand or by an image model.
+6. **Explanatory vs evidence figures** are kept apart: every sidecar records which one a figure is.
 3. **One house style** for all figures (§5).
 4. **Every figure is reviewed** against the text by a technical reviewer before it is accepted (§6).
 
@@ -25,30 +27,30 @@ Routes:
 | FIG-01-02 | Timeline of technology and standards | **C** | Dates must be exact |
 | FIG-01-03 | Process family on temperature axis | **C** | Exact ranges from TAB-01-01 |
 | FIG-01-04 | Process selection decision tree | **C** (Graphviz/Mermaid) | Text-heavy |
-| FIG-02-01 | Three iron oxides swatches | C or AI+V | Swatch colours + labels |
+| FIG-02-01 | Three iron oxides swatches | C or AI+V | v0.3: wüstite shown as Fe(II) + some Fe(III), no fixed % bar |
 | FIG-02-02 | Fe–O stability diagram (570 °C) | **C** | Schematic but quantitatively oriented; mark "schematic" |
 | FIG-02-03 | Hot-bath mechanism at the surface | AI+V | Equations added as vector text |
 | FIG-02-04 | Thin-film interference + temper colours | **C** (ray diagram + colour strip) | Colours from NBS LC630 sequence |
-| FIG-02-05 | Lehrer diagram (schematic) | **C** | Mark "schematic, after Lehrer" |
-| FIG-02-06 | Nitrocarburized + post-oxidized cross-section | AI+V now; **P later** | Replace with real etched micrograph from qualification coupons |
+| FIG-02-05 | Lehrer diagram (Fe–N, pure iron) | **C from published data** | HOLD until metallurgist approval (E45); permission for redrawn data |
+| FIG-02-06 | Nitrocarburized + post-oxidized cross-section | AI+V (explanatory) + **P** (evidence) | v0.3: no phase order inside compound layer; micrograph shown beside it when available |
 | FIG-02-07 | HE vs caustic embrittlement | AI+V | Two-panel concept art |
-| FIG-04-01 | Line plan view | **C** (SVG) or V | Dimensions schematic |
-| FIG-04-02 | Class 1 process flow with decisions | **C** | — |
+| FIG-04-01 | Line plan view with HE branch | **C** (SVG) or V | Drawn from master TAB-04-01 |
+| FIG-04-02 | Class 1 process flow with HE branch | **C** | Drawn from master TAB-04-01 |
 | FIG-04-03 | Hot black tank cross-section | AI+V | Many callouts → vector labels |
 | FIG-04-04 | Double counter-flow rinse | **C** | — |
 | FIG-05-01 | Water-break pass/fail | AI+V now; **P later** | Easy to photograph at commissioning |
-| FIG-06-01 | Make-up sequence pictograms | AI+V | Safety-poster style, consistent icon set |
-| FIG-06-02 | Boiling-point control | **C** | Qualitative curve + loop block diagram |
-| FIG-06-03 | **Defect atlas** | **P only** | AI placeholder allowed, watermarked "ILLUSTRATIVE — NOT FOR INSPECTION" |
+| FIG-06-01 | Make-up — principles common to all sources | AI+V | v0.3: 3 panels, not a procedure |
+| FIG-06-02 | Boiling-point control (schematic) | **C** | No numeric axes; "analysis still required" |
+| FIG-06-03 | **Defect atlas** | **P only** | Grey placeholder; no AI stand-in |
 | FIG-07-01 | Hot vs mid-temperature line | **C** | — |
-| FIG-09-01 | Post-treatment timeline (< 39 / ≥ 39 HRC) | **C** | — |
+| FIG-09-01 | Post-treatment timeline (Branch A / B) | **C** | Drawn from master TAB-04-01; sealer position for Branch B open (E41) |
 | FIG-10-01 | Batch steam furnace schematic | AI+V or C | — |
 | FIG-10-02 | Steam cycle chart | **C** | Values from ASTM B935-20 |
 | FIG-11-01 | Gas FNC line P&ID-style | **C** (SVG) | — |
 | FIG-11-02 | Class 5 cycle chart + atmosphere bands | **C** | "per recipe" labels, no invented numbers |
 | FIG-11B-01 | QPQ line flow | **C** | — |
 | FIG-13-01 | Hot black vs cold black cross-section | AI+V or C | — |
-| FIG-14-01 | **Oxalic acid reference panel** | **P only** | Must match the MIL Figures 1–3 categories; AI placeholder watermarked |
+| FIG-14-01 | **Oxalic acid reference panel** | **P only** | Judged against the invoked spec's own Figures 1–3; grey placeholder; no AI stand-in |
 
 **Totals:**
 
@@ -59,7 +61,7 @@ Routes:
 | Photographs (P) — inspection-critical | 2 |
 | Photographs (P) — to replace AI later | 2 |
 
-## 3. Proposed Additional Figures (12)
+## 3. Proposed Additional Figures (14)
 
 | New ID | Chapter | Content | Route |
 |---|---|---|---|
@@ -72,9 +74,11 @@ Routes:
 | FIG-12-01 | 12 | Rust-bluing cycle (rust → boil → card → repeat) | AI+V |
 | FIG-14-02 | 14 | Lot / traveller flow with time stamps | C |
 | FIG-14-03 | 14 | Salt-spray cabinet schematic (15–30° specimens, collectors) | AI+V |
-| FIG-15-01 | 15 | Emergency layout: hot black tank, eyewash/shower ≤ 10 s, Diphoterine station, segregated acid area | C (plan) |
+| FIG-15-01 | 15 | Emergency layout: hot black tank, eyewash/shower ≤ 10 s, portable decontamination station (per approved procedure), segregated acid area | C (plan) |
 | FIG-15-02 | 15 | PPE matrix pictograms | AI+V (icon set) |
 | FIG-16-01 | 16 | SAT set-up on a bath controller (reference probe next to control TC) | AI+V |
+| FIG-05-02 | 5 | Racking tilt: parts hung at an angle so that air and solution drain from blind holes and cavities (from the GPT/Gemini brief) | AI+V |
+| FIG-02-08 | 2 | Conversion layer and preservative: oxide grown partly into the original surface, pores filled by oil (explanatory; no thickness values) | C (SVG) |
 
 ## 4. Which Model for Which Job
 
@@ -115,7 +119,7 @@ The image-model field changes every few months, so the choice below is a routing
 | Formats | Master: SVG (vector) or layered source; delivery: SVG + PNG 300 dpi; photos: JPEG/TIFF ≥ 300 dpi at print size |
 | Units | °C first; °F only where a spec states it (as in text) |
 | Labels | Exactly as in the text (same names, same numbers); "schematic — not to scale" where applicable |
-| Watermark for placeholders | "ILLUSTRATIVE — NOT FOR INSPECTION" on any AI stand-in for FIG-06-03 / FIG-14-01 |
+| Placeholders | FIG-06-03 / FIG-14-01: grey box "PLACEHOLDER — NOT FOR INSPECTION"; no AI stand-in |
 
 **AI prompt template** (prepend to each figure's prompt in the chapters):
 > "Clean technical illustration for an engineering handbook, flat vector style, white background, muted industrial palette (steel grey, charcoal, steel blue accents), no text, no labels, no numbers, no logos, no people's faces, consistent line weight, isometric/cross-section as described: …"
@@ -131,7 +135,7 @@ The image-model field changes every few months, so the choice below is a routing
    - Nothing invented (no extra equipment, no extra steps, no fake brand names)?
    - Safety depiction correct (PPE worn, water feed at back wall, etc.)?
    - Style guide followed?
-5. **Record.** For each figure, a sidecar file `figures/FIG-CC-NN.yml` with: route, model and version (if AI), prompt, seed, date, editor, reviewer, approval date, licence/terms note.
+5. **Record.** For each figure, a sidecar file `figures/FIG-CC-NN.yml` with: type (explanatory / evidence), claims it supports and their verification status, route, model and version (if AI), prompt, seed, date, editor, reviewer, approval date, source and licence/terms note.
 6. **Integrate.** Replace the placeholder in the chapter with the image reference and caption. Keep the prompt in the sidecar, not in the printed book.
 
 **Repository layout:**

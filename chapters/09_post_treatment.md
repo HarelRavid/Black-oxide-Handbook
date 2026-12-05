@@ -1,21 +1,25 @@
 # Chapter 9 — Post-Treatment
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 Post-treatment turns a freshly blackened part into a finished, protected, compliant product. It includes rinsing, sealing or dipping, drying, hydrogen-embrittlement relief, the supplementary preservative, and handling and packaging. Because black oxide alone protects poorly (2.12), the steps in this chapter decide most of the part's corrosion performance in service.
 
 ## 9.1 Sequence and Timing Rules
 
-The order of post-treatment steps is fixed by MIL-DTL-13924F:
+The order of post-treatment steps is set by MIL-DTL-13924F. The full line sequence, with its two branches, is the master table TAB-04-01; this section explains the rules behind it.
 
 1. **Rinse** in ambient water — all classes [SPEC: §3.4.1].
-2. **Seal or dip** — Class 1: non-chromated sealer [SPEC: §3.4.2]; Classes 2 and 3: chromic-acid dip, then dry without rinsing [SPEC: §3.4.3]; Class 4: per supplier [SPEC: §3.6].
+2. **Seal or dip** — Class 1: non-chromated sealer per the sealer manufacturer [SPEC: §3.4.2]; Classes 2 and 3: chromic-acid dip, then dry without rinsing [SPEC: §3.4.3]; Class 4: per supplier [SPEC: §3.6].
 3. **Test before preservative** — smut, oxalic acid and salt spray are performed before the preservative is applied (or after degreasing to remove it) [SPEC: §4.4.1–§4.4.3].
-4. **HE relief** (if ≥ 39 HRC) — follows the final water rinse and **precedes** the supplementary preservative [SPEC: §3.10].
+4. **HE relief** (steel at ≥ 39 HRC) — "shall follow the final water rinse" and "precedes the supplementary preservative treatment" [SPEC: §3.10 *(text-verified)*].
 5. **Supplementary preservative** — on clean, dry parts, **immediately** after the final processing stage or the HE relief [SPEC: §3.11].
 
-[FIG-09-01] Post-treatment timeline for a Class 1 part at ≥ 39 HRC versus a part below 39 HRC. Top lane (< 39 HRC): rinse → non-chromated seal/preservative → inspect. Bottom lane (≥ 39 HRC): rinse → dry → sample for oxalic/smut tests → HE bake (AMS2759/9) → preservative → inspect. Mark "start bake within the AMS2759/9 time limit" and "preservative immediately after bake".
-<small>AI prompt: "Two-lane horizontal timeline infographic. Lane 1 'Part < 39 HRC': 'Cold rinse' → 'Non-chromated seal / water-displacing preservative' → 'Final inspection'. Lane 2 'Part ≥ 39 HRC': 'Cold rinse' → 'Dry' → 'Pull test samples (oxalic, smut)' → 'HE relief bake per AMS2759/9' (oven icon, clock icon labelled 'start within time limit') → 'Preservative immediately' → 'Final inspection'. Flat style, white background, sans-serif, muted blue and grey."</small>
+A *sealer* (step 2) and a *supplementary preservative* (step 5) are different steps, even when one product is sold for both. For Class 1 parts that need a bake, the specification does not say whether the sealer goes before or after the bake. Do not bake sealed or oiled parts unless the sealer manufacturer confirms compatibility with the bake cycle and the customer accepts the sequence (open question E41).
 
-> ⚡ **CAUTION — The sequence conflict for hardened parts.** Water-displacing sealers let parts go straight from the rinse into oil without drying [SUPPLIER: Du-Lite]. For parts that need an HE bake, that convenience is **not allowed**: the bake must come before the preservative [SPEC: §3.10]. Parts at ≥ 39 HRC must leave the rinse, be dried, be baked, and only then be oiled. Write this branch into the work instruction and the traveller.
+[FIG-09-01] Post-treatment timeline drawn from TAB-04-01. Top lane, Branch A (< 39 HRC): rinse → sealer → pull test samples → preservative → inspect. Bottom lane, Branch B (≥ 39 HRC): rinse → dry → pull test samples → HE bake (AMS2759/9) → sealer only if approved (E41) → preservative → inspect. Mark "start bake within the AMS2759/9 time limit" and "preservative immediately after bake".
+<small>AI prompt: "Two-lane horizontal timeline infographic. Lane 1 'A: Part < 39 HRC': 'Cold rinse' → 'Non-chromated sealer' → 'Pull test samples (no oil)' → 'Preservative' → 'Final inspection'. Lane 2 'B: Part ≥ 39 HRC': 'Cold rinse' → 'Dry' → 'Pull test samples (no oil)' → 'HE relief bake per AMS2759/9' (oven icon, clock icon labelled 'start within time limit') → dashed box 'Sealer – only if approved' → 'Preservative immediately' → 'Final inspection'. Flat style, white background, sans-serif, muted blue and grey."</small>
+
+> ⚡ **CAUTION — The sequence conflict for hardened parts.** Water-displacing sealers let parts go straight from the rinse into oil without drying [SUPPLIER: Du-Lite]. For parts that need an HE bake, that convenience is **not allowed**: the bake must come before the preservative [SPEC: §3.10]. Parts at ≥ 39 HRC must leave the rinse, be dried, be baked, and only then be oiled (TAB-04-01, Branch B). Write this branch into the work instruction and the traveller.
 
 ## 9.2 Rinsing (Summary)
 

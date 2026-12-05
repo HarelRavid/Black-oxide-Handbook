@@ -1,5 +1,7 @@
 # Chapter 14 — Quality Assurance and Testing
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 This chapter turns the requirements of Chapter 3 into a working quality system: how lots are defined and traced, what is controlled during processing, how each test is carried out step by step, how samples are chosen and lots accepted or rejected, how nonconformances are handled, and what records must be kept. It applies to all processes. Process-specific tests for Class 5 (metallography, microhardness) are summarized here, with details in Chapters 11A and 11B.
 
 > ℹ **NOTE.** MIL-DTL-13924F makes the contractor responsible for all inspections and requires every result to be recorded as Objective Quality Evidence (OQE) [SPEC: MIL-DTL-13924F §4.1, §4.1.1]. The government reserves the right to perform or review any inspection [SPEC: §4.1]. Design the quality system on the assumption that an auditor will ask to see the evidence for any lot.
@@ -17,7 +19,7 @@ This chapter turns the requirements of Chapter 3 into a working quality system: 
 | Bath logs (FORM-02) and analysis worksheets (FORM-03) | Bath condition and additions | Production / Laboratory |
 | Inspection and test records (FORM-04 onwards) | OQE for each test | Quality |
 | Calibration records | Measuring equipment status (Chapter 16) | Quality |
-| Training records | Operator and inspector qualification (Chapter 15.5) | Quality / HR |
+| Training records | Operator and inspector qualification (Chapter 15.6) | Quality / HR |
 
 ### 14.1.2 Lot definition and traceability
 
@@ -92,25 +94,27 @@ The procedures below follow the specification text. Where a standard is paid (AS
 
 **Applies to:** MIL-DTL-13924F Classes 1, 2, 3 and 5 [SPEC: §3.8]; AMS2485M [SPEC]; ISO 11408 optional [SPEC]; DIN 50938 [SPEC: as reported].
 
-**Reagent:** 5 % oxalic acid solution [SPEC: MIL §4.4.2]. ISO 11408 specifies 50 g/L in distilled or deionized water [SPEC: as reported]. Prepare fresh to a written recipe, label with date, and define a shelf life [PRACTICE].
+**Reagent:** "a five percent solution of oxalic acid" [SPEC: MIL §4.4.2 *(text-verified)*]. ISO 11408 specifies 50 g/L in distilled or deionized water [SPEC: ISO 11408 *(secondary)*]. MIL does not state whether 5 % is by mass or mass/volume, nor whether the anhydrous acid or the dihydrate is meant; the two specifications are therefore **not** assumed to be the same reagent, and no average or "equivalent" is used. Each is prepared to its own text, from a licensed copy where the standard is paid (open question E39).
+
+> ⚠ **SAFETY GATE — Not yet a work instruction.** Until E39 is closed for the specification actually invoked (reagent basis, hydrate form, water quality, drop volume, observation window, rinse, acceptance images), this test is described for understanding only. A signed test sheet that matches the invoked revision is required before it is used to accept product.
 
 **Procedure (MIL-DTL-13924F §4.4.2):**
 
 1. Test **before** any preservative is applied.
 2. Handle samples with **clean cotton gloves** or equivalent.
 3. Choose **one flat spot** on the coated surface.
-4. Deposit **three drops** (0.2 mL per drop) of the oxalic acid solution on the spot. (The ISO 11408 drop volume is reported as ≈ 0.2 mL; whether that is per drop or in total must be verified — E39. Use the volume of the governing specification.)
+4. Deposit **three drops** — the text reads "three drops (0.00676 oz. (0.2 ml per drop))" [SPEC: MIL §4.4.2 *(text-verified)*]. The ISO 11408 drop volume is reported as ≈ 0.2 mL; whether that is per drop or in total is not verified (E39). Use the volume of the governing specification; do not correct it by intuition about drop size.
 5. Observe the reaction from **30 s** up to **8 min**.
 6. After 8 min, **rinse** with water.
-7. **Compare** with the specification's Figures 1–3:
+7. **Compare** with the specification's own Figures 1–3 (the reference images of the invoked document — not a redrawn or AI-generated version):
    - Figure 1, **poor**: light grey centre with a lighter border;
    - Figure 2, **borderline / marginal**: grey-black centre with a light border;
    - Figure 3, **good**: black or dark-brown centre with a light border.
 8. **Only "good" is acceptable.** A good coating may show a light border where metal is exposed around the drops; judge **only on the colour and exposure of the metal under the drops**.
 9. Photograph the spot next to a colour reference and record.
 
-[FIG-14-01] Oxalic acid spot test — reference panel: three circular spots on black oxide test panels showing (1) poor: light grey centre, lighter border; (2) marginal: grey-black centre, light border; (3) good: black/dark-brown centre, light border. Include a scale bar and a dropper icon "3 drops × 0.2 mL, 5 % oxalic acid, 30 s – 8 min".
-<small>AI prompt: "Three close-up photographs side by side of round test spots on matte black-oxided steel panels. Left labelled 'POOR': spot with light grey centre and paler ring. Middle labelled 'MARGINAL': grey-black centre with light ring. Right labelled 'GOOD': black to dark-brown centre with thin light ring. Small dropper icon and caption '3 drops × 0.2 mL 5% oxalic acid, observe 30 s–8 min, rinse'. Neutral grey background, documentary lab-photo style, sans-serif labels."</small>
+[FIG-14-01] Oxalic acid spot test — **real photographs only** (route P in IMAGE_PLAN.md). Three spots on actual black-oxide test panels from the shop's own qualification, photographed under controlled lighting next to a colour reference, each labelled with the specification's category (poor / borderline / good) **as judged against the specification's Figures 1–3**. Until real panels exist, the figure is a grey box marked "PLACEHOLDER — NOT FOR ACCEPTANCE". No AI-generated or retouched image may represent a test result.
+<small>No AI prompt — evidence figure. Photographing instructions: fixed camera distance, diffuse daylight-balanced light, grey card and scale bar in frame, panel ID and date visible.</small>
 
 > ⚡ **CAUTION — The oxalic test is destructive at the spot.** Government checklists note that it is destructive [GOV-CHECKLIST: PDREP Addendum 1]. Agree with the customer whether production parts or process test panels are used. If panels are used, they must be of the same material and condition, processed in the same load.
 
@@ -120,14 +124,16 @@ The procedures below follow the specification text. Where a standard is paid (AS
 
 **Cabinet conditions (ASTM B117 outline):**
 
+> ⚠ **SAFETY GATE — Not yet a test procedure.** The values below are assembled from third-party guides and older edition excerpts *(secondary)*. Before a cabinet is run for acceptance, a checklist must be built from a licensed copy of the edition invoked: solution preparation, pH measurement temperature, specimen preparation and position, collection, monitoring, interruptions and records (E42). Exposure time and acceptance come from the coating specification or drawing, not from B117.
+
 | Parameter | Value | Source |
 |---|---|---|
 | Solution | 5 % NaCl in distilled or deionized water | [LIT: CASRAI guide to ASTM B117; Wikipedia] |
-| pH of collected solution | 6.5–7.2 (measured at the collection temperature) | [SPEC: ASTM B117 — via CASRAI guide and edition excerpts] |
+| pH of collected solution | 6.5–7.2; the temperature at which pH is measured is **to be confirmed** against the invoked edition (E42) | [SPEC: ASTM B117 *(secondary)* — via CASRAI guide and older edition excerpts] |
 | Chamber temperature | 35 °C ± 2 °C | [LIT: CASRAI guide] |
 | Fog collection rate | 1–2 mL per hour per 80 cm² horizontal collection area | [LIT: CASRAI guide; Wikipedia] |
 | Specimen position | Unless otherwise specified, 15–30° from the vertical; unobstructed exposure; no dripping from one specimen to another | [SPEC: ASTM B117-03 / B117-07 excerpts] |
-| Current edition | B117-26 listed on the ASTM store as of November 2026 | [LIT: CASRAI guide] |
+| Latest published edition | B117-26a, Active, last updated 22 Sep 2026 *(metadata only)*. The edition **invoked on the order** governs; a new edition does not change an accepted process without impact review and customer agreement | [SPEC: ASTM store, B117-26a page, checked 2026-12-05] |
 
 **Procedure outline:**
 
@@ -146,10 +152,17 @@ See 5.5. Record pass/fail and the clock time for every load [SPEC: MIL §3.2, §
 ### 14.3.7 Hydrogen-embrittlement relief and HE test
 
 - **Bake record:** oven chart showing temperature, time at temperature, load ID and start time [SPEC: MIL §3.10, §4.4.4; AMS2759/9].
+- **Sampling point:** smut and oxalic samples are pulled **after drying and before the bake and before any preservative** (TAB-04-01, step 7).
 - **HE test:** ASTM F519, standard notched round bar under load control, unless otherwise specified [SPEC: MIL §4.4.4.1]. Specimens are processed with the production parts. Any crack or fracture rejects the lot [SPEC: MIL §4.4.4.1].
 - In practice, F519 testing is usually done by an accredited external laboratory, on a schedule agreed with the customer [PRACTICE].
 
-### 14.3.8 Coating mass (DIN 50938)
+### 14.3.8 Coating mass (DIN 50938) — and why it is not thickness
+
+Coating **mass per unit area** (g/m²), coating **thickness** (µm), **metal consumed** from the substrate and **dimensional change** of the part are four different quantities. Converting mass to thickness needs an assumed density and composition of the layer, and an assumption about porosity; none of these is fixed for black oxide. A conversion coating partly consumes the substrate and partly grows outward, so "no dimensional change" is an approximation, not a guarantee (Ch 2 §2.11).
+
+- Where a drawing specifies **thickness**, the measuring method must be agreed with the customer and its capability (range, substrate, uncertainty) demonstrated for the application. Mass per area is not substituted for thickness without the customer's written agreement.
+- Where fits are critical, a **before/after dimensional check** on the same features of the same parts is the direct evidence.
+- Do not invent a thickness requirement that the order does not contain.
 
 Where DIN 50938 applies, the coating mass per unit area is determined by weighing a specimen, stripping the coating in the solution specified by DIN, and weighing again [SPEC: DIN 50938, as reported]. Details of the stripping solution and the acceptance values must be taken from the licensed standard (B10).
 
@@ -159,7 +172,7 @@ Protective value in condensation climate per DIN EN ISO 6270-2 CH, and an acetic
 
 ### 14.3.10 Class 5 layer tests
 
-- **Metallography** of coupons: compound-layer thickness and porosity, oxide layer [LIT: Surface Combustion; SPEC: AMS2753 Table 3, as reported].
+- **Metallography** of coupons: compound-layer thickness and porosity, oxide layer [SUPPLIER: Surface Combustion; SPEC: AMS2753 Table 3, as reported].
 - **Microhardness profile** and surface hardness per the heat-treat specification or drawing.
 - Details: 11.9 and 11B.7.
 
@@ -192,12 +205,23 @@ MIL-DTL-13924F does **not** set sample sizes. The procuring activity defines the
 | Step | Action | Record |
 |---|---|---|
 | 1. Identify | Tag and segregate the rejected lot (red tag / quarantine area) | NCR opened (FORM-08) |
-| 2. Contain | Check other lots processed under the same conditions (same bath day, same oven load) | NCR |
+| 2. Contain | Define the **suspect period**: from the last control that was proven good (last passing test, last in-tolerance calibration, last bath analysis in limits) to the moment of detection. Identify every lot processed in that period on the affected bath, oven or instrument — it may span days. Include lots already shipped (notify the customer per contract) | NCR; suspect-lot list |
 | 3. Disposition (MRB) | Reprocess (6.9) / scrap / use-as-is (customer approval only) / return | MRB decision; customer approval where required |
 | 4. Reprocess | Strip, re-clean, reprocess, HE controls repeated if ≥ 39 HRC | Traveller (cycle number) |
 | 5. Re-test | Treat as a new lot | Test records |
 | 6. Root cause | e.g. troubleshooting matrix (TAB-06-03), 5-why | CAPA (FORM-09) |
 | 7. Corrective action | Change WI, bath control, training, equipment | CAPA; effectiveness check |
+
+**Containment by failure type** [PRACTICE — proposed quality procedure; binding requirements come from the applicable contract and quality-system documents]:
+
+| Failure found | Suspect period starts at | Linked evidence to check |
+|---|---|---|
+| Final test fails (oxalic, smut, salt spray) | Last lot from the same bath that passed the same test | Bath logs, analyses, additions since then |
+| Instrument found out of tolerance at calibration | Last calibration at which it was in tolerance | Every lot whose acceptance or process control used that instrument (FORM-06) |
+| HE bake chart out of limits / oven TUS or SAT failure | Last passing TUS/SAT or last in-limit chart | Every bake load in the period; HE test results |
+| Bath analysis out of limits | Last in-limit analysis | Lots processed since; their test results |
+
+Resuming production requires: cause identified, the control restored and shown good (e.g., re-analysis, re-calibration, a passing test lot), and release by the person authorized in the quality system. "Calibrate and carry on" is not a containment.
 
 > ⚡ **CAUTION — "Use as is" is not the shop's decision** for specification parts. The customer (and, for government contracts, the government representative where applicable) must approve any acceptance of nonconforming product [PRACTICE].
 

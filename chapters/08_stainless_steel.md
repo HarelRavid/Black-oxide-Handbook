@@ -1,6 +1,11 @@
 # Chapter 8 — Black Oxide on Stainless Steel (Classes 2, 3 and 4)
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 Stainless steels resist ordinary black oxide baths because of their chromium-rich passive film (2.6). MIL-DTL-13924F provides three classes for them, each with a different chemistry. This chapter explains how to choose the class, then covers each process, the chromic-acid dip and its chrome-free alternatives, and salt-spray compliance. Per the agreed scope, Class 3 (fused salt) is covered at overview level.
+
+
+> ⚠ **SAFETY GATE — Classes 2 and 3 and the chromic dip are planning information only.** They involve hexavalent chromium and, for Class 3, molten salt. The make-up, operating and waste details in this chapter explain the process; they are not an operating procedure. Before operation: the supplier's current instructions and SDS for the specific product, a Cr(VI) exposure assessment under the law that applies (15.9.3), an approved waste route (TAB-15-04) and an approved emergency procedure.
 
 ## 8.1 Selecting the Class
 
@@ -78,7 +83,7 @@ Operating details for Class 2 (make-up, control, troubleshooting) were not found
 > - A Class 3 bath solidifies at room temperature. When reheated, the liquid erupts through the top crust at about 232 °C (450 °F). Keep the furnace door closed until this happens, and open it only to insert or remove work.
 > - Cold salts must be handled as toxic hexavalent chromium compounds.
 > - For disposal, the molten salt is ladled into shallow trays to cool in thin layers. "THE SOLID SALT SHOULD NEVER BE STRUCK WITH A TOOL."
-> - Wear an apron, long sleeves, gloves and a hood-type face shield.
+> - Wear an apron, long sleeves, gloves and a hood-type face shield over primary eye protection.
 >
 > Class 3 is included at overview level only. Setting up a Class 3 line requires the chemistry supplier's full instructions, a specific risk assessment and regulatory approval for Cr(VI).
 

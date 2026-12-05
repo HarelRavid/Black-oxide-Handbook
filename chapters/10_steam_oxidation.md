@@ -1,8 +1,10 @@
 # Chapter 10 — Gas / Steam Oxidation: Steam Blackening
 
+> 🛈 **Draft status:** study and engineering-planning content, not an approved work instruction. Sequences and values are inputs to a product-specific site WI, written from the supplier's current instructions and approved on site (Chapter 0).
+
 Steam blackening — "steam treatment" — oxidizes iron and steel in superheated steam to form black magnetite on the surface and, in porous parts, inside the interconnected pores. It is the established secondary operation for sintered powder-metallurgy (P/M) iron parts [SUPPLIER: powdermetallurgy.com; LIT: ASTM B935-20]. This chapter covers the process window, the equipment, the batch and continuous cycles, the effect on properties, quality control and troubleshooting.
 
-> ℹ **NOTE — There is a standard for this process.** ASTM B935, *Standard Guide for Steam Treatment of Ferrous Powder Metallurgy (PM) Materials*, gives guidance for establishing and maintaining a steam-treatment ("steam blackening") procedure for sintered ferrous P/M materials. The current edition is B935-20, approved 1 October 2020; earlier editions date back to 2005 [SPEC: ASTM B935-20, front matter]. It is a *guide*, not an acceptance specification: it tells you how to run the process, not what the part must achieve. Acceptance criteria are agreed between producer and user [SPEC: ASTM B935-20]. No military or aerospace coating specification for steam blackening was found.
+> ℹ **NOTE — There is a standard for this process.** ASTM B935, *Standard Guide for Steam Treatment of Ferrous Powder Metallurgy (PM) Materials*, gives guidance for establishing and maintaining a steam-treatment ("steam blackening") procedure for sintered ferrous P/M materials. The latest published edition is B935-20(2024): the 2020 edition, reapproved in 2024 [SPEC: ASTM store *(metadata only)*, checked 2026-12-05]. The content summarized here was read from the 2020 text [SPEC: ASTM B935-20, front matter]; earlier editions date back to 2005. Use the edition invoked on the order. It is a *guide*, not an acceptance specification: it tells you how to run the process, not what the part must achieve. Acceptance criteria are agreed between producer and user [SPEC: ASTM B935-20]. No military or aerospace coating specification for steam blackening was found.
 
 ## 10.1 Applications
 

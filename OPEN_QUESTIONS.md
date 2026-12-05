@@ -70,7 +70,7 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E16 | 6.3.3 | Immersion timing convention: from immersion or from return to boil? | OPEN |
 | E17 | 6.9 | Max number of strip/reprocess cycles; customer approval practice | OPEN |
 | E18 | 7.1 | Mid-temperature coating thickness: supplier page shows "0.000020 in (1 micron)" (0.000020 in ≈ 0.5 µm) | OPEN |
-| E19 | 7.4 | Obtain Birchwood Tru Temp operating instructions + SDS; control/analysis and troubleshooting for mid-temp | OPEN |
+| E19 | 7.4 | Obtain Birchwood Tru Temp operating instructions + SDS; control/analysis and troubleshooting for mid-temp | PARTLY ANSWERED: 2nd Gen instructions (01/2023) summarized in 7.4; remaining gaps in E47; SDS still to file |
 | E20 | 8.3 | Class 2 alkaline-chromate operating data (make-up, control) — supplier source needed | OPEN |
 | E21 | 8.5 | Martech Blackon SS-C replenishment text cites 285 °F vs stated 120–126 °C range — confirm | OPEN |
 | E22 | 10.2 | ASTM B935-20 allows processing up to 590 °C (above the ~570 °C wüstite boundary). Practitioner practice for upper limit? | OPEN |
@@ -90,4 +90,20 @@ Questions that cannot be answered from sources in hand. Each needs a practitione
 | E36 | 14.4 | Standard sampling plans actually used by customers (Z1.4 / ISO 2859-1 / ISO 4519 / fixed counts) | OPEN (links B5) |
 | E37 | 14.6 | Required record-retention period per customer contracts | OPEN |
 | E38 | 15.9 | Business-licensing item for a metal-finishing/blackening line; whether a uniform specification exists; Clean Air Law emission-permit applicability | OPEN |
-| E39 | 3.4.1/14.3.4 | ISO 11408 oxalic test: "3 drops (≈0.2 mL)" — per drop (as MIL) or total? | OPEN |
+| E39 | 3.4.1/14.3.4 | Oxalic test, per invoked spec: ISO 11408 "3 drops (≈0.2 mL)" per drop or total? MIL "five percent" — mass or mass/volume, anhydrous or dihydrate? Water quality, rinse, reference images. Test is not a WI until closed | OPEN |
+
+## F. Raised by the external reviews (v0.3, 2026-12-05)
+
+| # | Ref | Question | Who can answer | Status |
+|---|---|---|---|---|
+| E40 | 15.5.1 | Site first-aid procedure for caustic, acid, oxidizer and salt splashes, including whether and where Diphoterine® is used first and how long rinsing continues — approval by an occupational physician | Occupational physician | OPEN |
+| E41 | 4.2.1 / 9.1 | Class 1 parts needing HE relief: is the non-chromated sealer applied before or after the bake? Does the chosen sealer tolerate the bake cycle? | Sealer manufacturer; customer | OPEN |
+| E42 | 14.3.5 | ASTM B117-26a cabinet checklist from a licensed copy: pH measurement temperature, solution and specimen preparation, collection, interruptions, records | Quality lab with licensed copy | OPEN |
+| E43 | 4.5.2 / 6.3.0 | Water-feed control per process state (start-up, production, heater trip, low level, contamination) for the selected product — equipment design and permissives | Equipment supplier + chemistry supplier; safety officer | OPEN |
+| E44 | 11B.2 | TF-GR slides: owner, revision, page numbers; meaning of the 480–630 °C range vs "not below 540 °C" | Licensor | OPEN |
+| E45 | 2.10 / 11A.1 | Metallurgist review: Lehrer-diagram figure and wording; which temperature keeps a given steel's nitrocarburized surface zone in the intended condition; post-oxidation oxide phase | Metallurgist | OPEN |
+| E46 | 13 | Does the selected cold-black product's selenium species release H₂Se with the acids used on site? (SDS) — warning and controls kept meanwhile | Supplier SDS; safety officer | OPEN |
+| E47 | 7.4 / 16.1 | TRU TEMP 2nd Gen: titration procedure, control limits, replenishment quantities, analysis frequency, desludging/filtering/tank cleaning | Birchwood | OPEN |
+| E48 | 16.3 | Which pyrometry/SAT requirements apply to each bath, oven and furnace under the invoked documents; AMS2750 rule for "±X or ±Y %" tolerances | Quality / metrology with licensed AMS2750 | OPEN |
+| E49 | 12.2.2 | NBS LC630 nitre-bath temperatures: °C and °F values as extracted disagree — check against a clean scan | Archive copy | OPEN |
+| E50 | App. B | Boiling point vs concentration for the selected hot black product (requested by the GPT/Gemini brief as an Appendix A table). Not to be estimated; supplier data only | Chemistry supplier | OPEN |
